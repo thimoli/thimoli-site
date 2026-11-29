@@ -1,51 +1,70 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#173954">
-  <meta name="color-scheme" content="light">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'none'; upgrade-insecure-requests">
-  <meta name="description" content="Visite guidée de la nouvelle expérience Thimoli.">
-  <title>Thimoli — Visite guidée</title>
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/baloo-2-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../media/screens-v2/accueil.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=20260923-1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff9f2" />
+  <meta name="description" content="Thimoli, l'application ludique et bienveillante pour apprendre le tamoul un peu chaque jour." />
+  <meta name="color-scheme" content="light" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src 'self' data:; media-src 'self' blob:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; form-action 'none'; upgrade-insecure-requests" />
+  <script src="theme-init.js?v=20260923-dark"></script>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Thimoli" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="manifest" href="manifest.webmanifest?v=20261005-mobile" />
+  <link rel="apple-touch-icon" href="assets/branding/thimoli-apple-touch-icon.png" />
+  <title>Thimoli — Apprendre le tamoul</title>
+  <link rel="preload" href="assets/fonts/baloo-2-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/noto-sans-tamil.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/mascot/mascot-welcome.webp" as="image" type="image/webp" />
+  <link rel="stylesheet" href="styles.css?v=20261116-tester" />
+  <link rel="stylesheet" href="foundations.css?v=20261116-themes" />
+  <link rel="stylesheet" href="kural-practice.css?v=20260923-kural-practice" />
+  <link rel="stylesheet" href="learning.css?v=20261116-conjug" />
+  <link rel="stylesheet" href="village-games.css?v=20261116-chiffres" />
+  <link rel="stylesheet" href="village-adventure.css?v=20261014-valar" />
+  <link rel="stylesheet" href="stats.css?v=20260923-stats" />
+  <link rel="stylesheet" href="profile.css?v=20260923-v1-check" />
+  <link rel="stylesheet" href="dark-mode.css?v=20261010-claude-hick-polish" />
+  <link rel="stylesheet" href="connectivity.css?v=20260924" />
+  <link rel="stylesheet" href="vocabulary-visuals.css?v=20261112-coverage" />
+  <link rel="stylesheet" href="sister-feedback.css?v=20260926-sister" />
+  <link rel="stylesheet" href="alphabet-review.css?v=20260926-sister" />
+  <link rel="stylesheet" href="responsive-layout.css?v=20261110-device-layout" />
+  <link rel="stylesheet" href="cloud-sync.css?v=20261112" />
 </head>
 <body>
-  <header class="tour-header">
-    <a class="brand" href="../" aria-label="Retour au site Thimoli"><span>அ</span> thimoli</a>
-    <a class="back-link" href="../">← Retour au site</a>
-  </header>
-
-  <main>
-    <section class="tour-copy">
-      <p class="eyebrow">NOUVELLE VERSION</p>
-      <h1>Découvre Thimoli,<br><em>écran par écran.</em></h1>
-      <p>Une visite fidèle à la nouvelle logique de l’application. Sur iPhone, fais simplement glisser les écrans.</p>
-    </section>
-
-    <nav class="screen-tabs" aria-label="Choisir un écran">
-      <button type="button" data-slide="0" aria-current="true">Niveau zéro</button>
-      <button type="button" data-slide="1">Villages</button>
-      <button type="button" data-slide="2">Tirukkural</button>
-      <button type="button" data-slide="3">Statistiques</button>
-    </nav>
-
-    <section class="tour-slider" aria-label="Visite des écrans" tabindex="0">
-      <article class="tour-slide" data-index="0"><div class="phone"><img src="../media/screens-v2/accueil.webp" alt="Niveau zéro avec 18 quêtes" width="780" height="1688"></div><div class="slide-copy"><span>01</span><h2>Commencer sans se perdre</h2><p>Le niveau zéro rassemble 18 quêtes et 54 activités pour installer les premiers repères.</p></div></article>
-      <article class="tour-slide" data-index="1"><div class="phone"><img src="../media/screens-v2/villages.webp" alt="Village avec la prochaine mission" width="780" height="1688"></div><div class="slide-copy"><span>02</span><h2>Avancer de village en village</h2><p>Chaque village propose 10 quêtes et indique clairement la prochaine mission à accomplir.</p></div></article>
-      <article class="tour-slide" data-index="2"><div class="phone"><img src="../media/screens-v2/kural.webp" alt="Atelier mémoire Tirukkural" width="780" height="1688"></div><div class="slide-copy"><span>03</span><h2>Mémoriser le Tirukkural</h2><p>Lis, reconstruis les deux lignes puis évalue ta récitation, parmi 1 330 Kurals et 133 chapitres.</p></div></article>
-      <article class="tour-slide" data-index="3"><div class="phone"><img src="../media/screens-v2/stats.webp" alt="Statistiques d’apprentissage" width="780" height="1688"></div><div class="slide-copy"><span>04</span><h2>Voir son rythme réel</h2><p>Les séances, la précision et le temps d’apprentissage restent lisibles et faciles à retrouver.</p></div></article>
-    </section>
-
-    <div class="tour-controls" aria-label="Navigation des écrans"><button type="button" id="previous" aria-label="Écran précédent">←</button><div class="dots" aria-hidden="true"><i class="active"></i><i></i><i></i><i></i></div><button type="button" id="next" aria-label="Écran suivant">→</button></div>
-
-    <aside class="tour-note"><strong>Une visite sans collecte</strong><span>Cette démo ne demande aucun compte et n’envoie aucune donnée personnelle.</span></aside>
-  </main>
-  <script src="app.js?v=20260923-1" defer></script>
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none"><defs><filter id="village-clean-edge" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="0.8" result="trimmed"/><feGaussianBlur in="trimmed" stdDeviation="0.2" result="softEdge"/><feComposite in="SourceGraphic" in2="softEdge" operator="in"/></filter></defs></svg>
+  <noscript><p>Thimoli a besoin de JavaScript pour ses exercices. / Please enable JavaScript. / Bitte aktiviere JavaScript.</p></noscript>
+  <div id="splash" class="splash" aria-hidden="true"><img class="splash-icon" src="assets/branding/thimoli-app-icon-512.png" alt="" width="128" height="128"><strong class="splash-name">Thimoli</strong><span class="splash-tagline" lang="ta">தமிழ் கற்போம்</span><span class="splash-dots"><i></i><i></i><i></i></span></div>
+  <main id="app" class="phone-shell" aria-live="polite"></main>
+  <audio id="tamil-audio" preload="none" playsinline hidden data-status="idle"></audio>
+  <script src="release-config.js?v=20260923-release"></script>
+  <script src="boot-guard.js?v=20260923-release"></script>
+  <script src="connectivity.js?v=20260924"></script>
+  <script src="assets/audio/commercial-base-index.js?v=20261015-meera"></script>
+  <script src="assets/audio/commercial-syllables-index.js?v=20261015-meera"></script>
+  <script src="assets/audio/commercial-words-index.js?v=20261129-carotte"></script>
+  <script src="assets/audio/commercial-phrases-index.js?v=20261112-phrases"></script>
+  <script src="curriculum.js?v=20261113-tamil"></script>
+  <script src="learning-engine.js?v=20261116-illustrations"></script>
+  <script src="learning-ui.js?v=20261116-conjug"></script>
+  <script src="village-games.js?v=20261129-hier"></script>
+  <script src="vocabulary-visuals.js?v=20261129-temps"></script>
+  <script src="preschool-themes.js?v=20261129-temps"></script>
+  <script src="foundations.js?v=20261129-melange"></script>
+  <script src="alphabet-review.js?v=20260926-sister"></script>
+  <script src="kural-practice.js?v=20261110-i18n"></script>
+  <script src="village-adventure.js?v=20261129-fren"></script>
+  <script src="i18n-updates.js?v=20261112-en2"></script>
+  <script src="i18n-exercises.js?v=20261110-i18n"></script>
+  <script src="supabase-config.js?v=20261112-off"></script>
+  <script src="cloud-sync.js?v=20261112-off"></script>
+  <script src="app.js?v=20261129-legal"></script>
+  <script src="bug-report.js?v=20261116-bug"></script>
 </body>
 </html>
+

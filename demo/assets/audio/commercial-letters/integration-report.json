@@ -1,0 +1,334 @@
+{
+  "provider": "ElevenLabs",
+  "modelId": "eleven_v4",
+  "voiceId": "gCr8TeSJgJaeaIoV4RWH",
+  "voiceName": "Meera - Conversational Tamil Voice",
+  "promptStyle": "\"[calm] <sign>\" for short signs, \"[calm] [drawn out] <sign>\" for long vowels; tags are delivery directions, not spoken (checked by transcription on samples).",
+  "postProcessing": "Best of 2 takes chosen by measured duration; trimmed to speech (50 ms lead, 120 ms tail), 10/40 ms fades, loudness -16 LUFS, 44.1 kHz mono.",
+  "paidAtGeneration": true,
+  "commercialUseBasis": "Generated on the owner's paid ElevenLabs plan; keep the invoice with this report.",
+  "pedagogicalStatus": "Synthetic pronunciation; native-speaker review remains recommended.",
+  "integratedOn": "2026-10-15T07:34:46Z",
+  "scope": "31 Tamil base signs used by the application",
+  "count": 31,
+  "records": [
+    {
+      "sign": "அ",
+      "file": "assets/audio/commercial-letters/b85.wav",
+      "bytes": 42414,
+      "sha256": "6403d4b4ff1514a7d967e7126241812152c22ee7920af3adc8b13b2e9578fe72",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "ஆ",
+      "file": "assets/audio/commercial-letters/b86.wav",
+      "bytes": 55644,
+      "sha256": "d422645b9d35d2d31526957d65652006d7b12dad3880cf07eb98c0f3ea88747e",
+      "longVowelDirection": true,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "இ",
+      "file": "assets/audio/commercial-letters/b87.wav",
+      "bytes": 43296,
+      "sha256": "ca8df5a5c120361dcf412272b6dd166ad6898186d2e577b4a6003efdedb66c57",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "ஈ",
+      "file": "assets/audio/commercial-letters/b88.wav",
+      "bytes": 56526,
+      "sha256": "a364065e888df69ff25377f78493484a42827fbdcda52d34feb3f50f1808bd9c",
+      "longVowelDirection": true,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "உ",
+      "file": "assets/audio/commercial-letters/b89.wav",
+      "bytes": 34442,
+      "sha256": "dd22e7e92af6d5355f4f1ad0d3b2029f409d43727b8ef4b8423fbb84ef5de53a",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-11-10T00:00:00Z",
+      "source": "Owner's own voice recording (10 Nov 2026, recording 25), converted to the Meera voice with ElevenLabs Voice Changer (eleven_multilingual_sts_v2), take B of 2 chosen by the owner; cut close to the voice (30 ms lead, 60 ms tail, 8/25 ms fades), loudness matched to the bank, 44.1 kHz mono 16-bit.",
+      "previousSha256": "7e9aa653beec693c490d37036fc70bf7cd283b52f01890ec21ccf59735b4e38c",
+      "replacedOn": "2026-11-10"
+    },
+    {
+      "sign": "ஊ",
+      "file": "assets/audio/commercial-letters/b8a.wav",
+      "bytes": 69722,
+      "sha256": "d3f6bd8621e395b86dadd1d986fa57089c66373ccf1ab1e4ad4ece4c2c626d6f",
+      "longVowelDirection": true,
+      "regeneratedOn": "2026-11-10T00:00:00Z",
+      "source": "Owner's own voice recording (10 Nov 2026, recording 25), converted to the Meera voice with ElevenLabs Voice Changer (eleven_multilingual_sts_v2), take B of 2 chosen by the owner; cut close to the voice (30 ms lead, 60 ms tail, 8/25 ms fades), loudness matched to the bank, 44.1 kHz mono 16-bit.",
+      "previousSha256": "3632c1113e683d24564d75ad68ccf4a68a44e7a03db601e92ec6a33ad415441f",
+      "replacedOn": "2026-11-10"
+    },
+    {
+      "sign": "எ",
+      "file": "assets/audio/commercial-letters/b8e.wav",
+      "bytes": 32638,
+      "sha256": "474c18bcbeff82c024e7afba68424238f82a47add140c626df61f63c715b070d",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-11-10T00:00:00Z",
+      "source": "Owner's own voice recording (10 Nov 2026, recording 5), converted to the Meera voice with ElevenLabs Voice Changer (eleven_multilingual_sts_v2), take B of 2 chosen by the owner; cut close to the voice (30 ms lead, 60 ms tail, 8/50 ms fades), loudness matched to the bank, 44.1 kHz mono.",
+      "previousSha256": "27accdb2a99dcd229ee25ac1fd60f263f70ef764787c3f3c849f73fbaddc4924",
+      "replacedOn": "2026-11-10"
+    },
+    {
+      "sign": "ஏ",
+      "file": "assets/audio/commercial-letters/b8f.wav",
+      "bytes": 83834,
+      "sha256": "dd09e8a5bb4da8fb5e683b287ac50fd97c84a544f74e9115aae7829d3cd800be",
+      "longVowelDirection": true,
+      "regeneratedOn": "2026-11-10T00:00:00Z",
+      "source": "Owner's own voice recording (10 Nov 2026, recording 24), converted to the Meera voice with ElevenLabs Voice Changer (eleven_multilingual_sts_v2), take A of 2 chosen by the owner; cut close to the voice (30 ms lead, 60 ms tail, 8/25 ms fades), loudness matched to the bank, 44.1 kHz mono 16-bit.",
+      "previousSha256": "df260df34a65987069751c7c1255cbce63cf0f75cb7b436eb8509f835b4592be",
+      "replacedOn": "2026-11-10"
+    },
+    {
+      "sign": "ஐ",
+      "file": "assets/audio/commercial-letters/b90.wav",
+      "bytes": 40650,
+      "sha256": "a9872a68e978284a478110487561d255c24da8a3fa1c0b1480953f99fc90432f",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "ஒ",
+      "file": "assets/audio/commercial-letters/b92.wav",
+      "bytes": 43296,
+      "sha256": "7aaca0ec6de7b5967b3ebfde72231f9faf04aa5ec023601cdb0d672b888a48fa",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "ஓ",
+      "file": "assets/audio/commercial-letters/b93.wav",
+      "bytes": 56526,
+      "sha256": "7b1c7dc3c74faea20fde677c7ccd3124051302793c92a4612731759120bdc89d",
+      "longVowelDirection": true,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "ஔ",
+      "file": "assets/audio/commercial-letters/b94.wav",
+      "bytes": 41532,
+      "sha256": "9bbfecc09ec18afbc10826dc5a0765f729fb00f36d39252e520bcd385b386112",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T05:20:00Z",
+      "source": "voice-changer-2026-10-20"
+    },
+    {
+      "sign": "க்",
+      "file": "assets/audio/commercial-letters/b95-bcd.mp3",
+      "bytes": 10075,
+      "sha256": "ea3b696225786130237d053c7aec3b2f3ccf42ac56b049c1bb81c68f4869eecc",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ங்",
+      "file": "assets/audio/commercial-letters/b99-bcd.mp3",
+      "bytes": 10911,
+      "sha256": "908bf7cc6d0301a0e2add6f61033062285779c795125de805ef96eefe49dcd2b",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ச்",
+      "file": "assets/audio/commercial-letters/b9a-bcd.mp3",
+      "bytes": 10493,
+      "sha256": "ace77b57bbde98960a0fe0ebf24a81ca9041cd56f16ce7a1fed4514e62132659",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "note": "Kept from the 5 October 2026 bank (voice Nila): the new voice produced near-silent takes for this isolated consonant.",
+      "previousRecord": {
+        "sign": "ச்",
+        "kind": "consonant",
+        "file": "assets/audio/commercial-letters/b9a-bcd.mp3",
+        "bytes": 34316,
+        "sha256": "9fdc25b0e1f404feefd16a0f4bb2a815b29a7484b3571c9e239153a2c28b0575",
+        "generatedOn": "2026-10-05T15:54:57.026Z",
+        "modelId": "eleven_v4",
+        "voiceId": "C2RGMrNBTZaNfddRPeRH",
+        "paidAtGeneration": true
+      },
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ஞ்",
+      "file": "assets/audio/commercial-letters/b9e-bcd.mp3",
+      "bytes": 11746,
+      "sha256": "f0619f2e07250c8ab139b7b4aa61f1a81f58133ad936b99ee260cbaa9d826e68",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ட்",
+      "file": "assets/audio/commercial-letters/b9f-bcd.mp3",
+      "bytes": 11328,
+      "sha256": "3fb412bea0931cdb1376ca6792279adc732ad29320844088dbd6718e25104ab4",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ண்",
+      "file": "assets/audio/commercial-letters/ba3-bcd.mp3",
+      "bytes": 10075,
+      "sha256": "51def38955c1825b80722a828aa11eb2fc5683a97536cf9d9c4ae36495e9030b",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "த்",
+      "file": "assets/audio/commercial-letters/ba4-bcd.mp3",
+      "bytes": 11746,
+      "sha256": "2b3b1bd2b14625864f3eff4ea0e2bf17adea481f5468084b7b5658c6386f8755",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ந்",
+      "file": "assets/audio/commercial-letters/ba8-bcd.mp3",
+      "bytes": 10493,
+      "sha256": "ac65d21b93e1b6c7c38f59269bf6d45322ed76b38b791140d3cccc7c6e428bdc",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ப்",
+      "file": "assets/audio/commercial-letters/baa-bcd.mp3",
+      "bytes": 10911,
+      "sha256": "c743aa23a6bdecba53bac3240381b3f3afc8a3868059bed53ce47b40f9ead211",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ம்",
+      "file": "assets/audio/commercial-letters/bae-bcd.mp3",
+      "bytes": 10493,
+      "sha256": "defbadcb537c43b088144aa1e9f011c398864146160507e32fc10eaaefbf6919",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ய்",
+      "file": "assets/audio/commercial-letters/baf-bcd.mp3",
+      "bytes": 9239,
+      "sha256": "5de73ff5e4654cffe4b9fe8ab8fd7e6d4170a5bfaf69a44376ea0a8112f5b6a5",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ர்",
+      "file": "assets/audio/commercial-letters/bb0-bcd.mp3",
+      "bytes": 8821,
+      "sha256": "b29e9f829adfbed3794a367b255a8fc5ef6298febcec9b3f21bf5ddf89ca9a4a",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ல்",
+      "file": "assets/audio/commercial-letters/bb2-bcd.mp3",
+      "bytes": 9657,
+      "sha256": "a145e91fbf76a1950ce2cf1117c09f04fae3c5198aae72ca207cb1588bae285d",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "வ்",
+      "file": "assets/audio/commercial-letters/bb5-bcd.mp3",
+      "bytes": 10493,
+      "sha256": "a3b5c4007e9e5c94ddaf7042b53be74ab7e86f03666c16a9bd81384756d98259",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ழ்",
+      "file": "assets/audio/commercial-letters/bb4-bcd.mp3",
+      "bytes": 10911,
+      "sha256": "a8fbe47e6e119a4835fb593a6f901626025db43fab0e8ab9e8c5e77a9c2a1cfb",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ள்",
+      "file": "assets/audio/commercial-letters/bb3-bcd.mp3",
+      "bytes": 8821,
+      "sha256": "60cc9910e919f6eed9a901b7328cb9f99bb5a9fa52edb414c3f1b2b2142f5412",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ற்",
+      "file": "assets/audio/commercial-letters/bb1-bcd.mp3",
+      "bytes": 10075,
+      "sha256": "814f755440b26e6b140b96ba23a0efa9f1dc65370f3407adb1519e94a6d4570b",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ன்",
+      "file": "assets/audio/commercial-letters/ba9-bcd.mp3",
+      "bytes": 8403,
+      "sha256": "d122cd0aa0d7cf9b1e577831c6d3836b7df7c51fbcc1a28a3f9fa488259ac893",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-10-20T16:45:00Z",
+      "source": "voice-changer-2026-10-20-consonants"
+    },
+    {
+      "sign": "ஃ",
+      "file": "assets/audio/commercial-letters/b83.mp3",
+      "bytes": 13792,
+      "sha256": "73f6b23346c2bf5365b409392f536280154d0a1a7740fa5a97a900a5ce39f357",
+      "longVowelDirection": false,
+      "regeneratedOn": "2026-11-10T00:00:00Z",
+      "replacedOn": "2026-11-10",
+      "source": "Owner's own voice recording (10 Nov 2026, recording 4), converted to the Meera voice with ElevenLabs Voice Changer (eleven_multilingual_sts_v2), take A of 2 chosen by the owner; the first ~1 s (phone-handling noise before the voice) cut out; trimmed 50 ms lead / 120 ms tail, 10/40 ms fades, loudness matched to the bank, 44.1 kHz mono MP3 128 kb/s.",
+      "previousSha256": "a69cc7029015a8d4fbfd35ff9d84b4dfa8d216199a310d331f1352cb648a67b3"
+    }
+  ],
+  "vowelReplacement2026-10-20": {
+    "signs": "அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ (12 independent vowels; records marked source=voice-changer-2026-10-20)",
+    "method": "Owner's own voice reciting the vowels, recorded as a screen capture while the YouTube video 'Tamil Vowels - 12' (channel Learn Entry) was on screen only to show the letters to read (clarified by the owner on 10 Nov 2026). ElevenLabs Voice Isolator first to remove the background music, then ElevenLabs Voice Changer (eleven_multilingual_sts_v2) to the Meera voice; 4 takes, take A chosen by the owner after listening. A first attempt that converted before isolating (music leaked into the conversion) was rejected.",
+    "elevenLabsFlow": "c8jbZSxfnZgb9A1coP26 (isolator mRlnJaH6Pf8VmyzEnHdr, voice changer take A 9NjDy3ZxtTZFqOZyHdTw)",
+    "postProcessing": "Cut per vowel (50 ms lead, 120 ms tail), 10/40 ms fades, loudness -16 LUFS, 44.1 kHz mono 16-bit WAV. File names unchanged.",
+    "rightsNote": "The voice is the owner's own; the video only displayed the letters (owner's statement, 10 Nov 2026). No third-party voice is used. Since 10 Nov 2026, உ ஊ எ ஏ come from later owner recordings.",
+    "integratedOn": "2026-10-20T05:20:00Z"
+  },
+  "consonantReplacement2026-10-20": {
+    "signs": "க் ங் ச் ஞ் ட் ண் த் ந் ப் ம் ய் ர் ல் வ் ழ் ள் ற் ன் (18 pure consonants; records marked source=voice-changer-2026-10-20-consonants)",
+    "method": "Owner-supplied video 'Tamil Learning - Tamil Consonants - Tamil Alphabets - Mei Eluthugal' (flashcards, one consonant per card, clean audio). Each consonant cut at its card, assembled into one file, converted to the Meera voice with ElevenLabs Voice Changer (eleven_multilingual_sts_v2); 4 takes, take B chosen by the owner after listening. No voice isolation needed (no background music).",
+    "elevenLabsFlow": "c8jbZSxfnZgb9A1coP26 (source asset p5Gw8BtG9vi4qzARlBAr, voice changer take B 3ebuE51cDom2t1SbgK5j)",
+    "postProcessing": "Cut per consonant (50 ms lead, 120 ms tail), 10/40 ms fades, loudness -16 LUFS, 44.1 kHz mono MP3 128 kb/s. File names unchanged.",
+    "rightsNote": "The voice is the owner's own (owner's statement, 10 Nov 2026); no third-party voice is used. Conversion to Meera on the owner's paid ElevenLabs plan (keep the invoice).",
+    "integratedOn": "2026-10-20T16:45:00Z",
+    "voiceSource": "The voice on this video is the owner's own (owner's statement, 10 Nov 2026)."
+  }
+}

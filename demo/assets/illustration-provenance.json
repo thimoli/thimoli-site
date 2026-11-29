@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-11-16",
+  "scope": "Illustrations shipped in the Thimoli V1 mobile bundle",
+  "ownershipBasis": {
+    "provider": "OpenAI",
+    "terms": "https://openai.com/policies/eu-terms-of-use/",
+    "note": "OpenAI's EU terms assign any rights OpenAI has in generated output to the user, subject to applicable law. The publisher remains responsible for inputs, third-party rights, similarity checks and the final use."
+  },
+  "masters": [
+    {
+      "id": "mascot-master",
+      "path": "deck_assets/mascotte-thimoli-v1.png",
+      "sha256": "2C25F704547FDDA55218D0F690ABC52FB514066FCD8142122C397FD37C5CAD0E",
+      "provenance": "Embedded OpenAI software-agent/content-credential metadata",
+      "derivatives": "assets/mascot/mascot-*.webp",
+      "shipping": "Only the five optimized WebP poses are shipped"
+    },
+    {
+      "id": "villages-master",
+      "path": "assets/thimoli-villages-flat-v2.png",
+      "sha256": "6B0C3E132938F871AD49A1D363D75B85637F88F801988330064CFB862A794D5C",
+      "provenance": "Embedded OpenAI software-agent/content-credential metadata",
+      "derivatives": "assets/villages/optimized/*.webp and assets/villages/thumbs/*.webp",
+      "shipping": "Only optimized and thumbnail WebP derivatives are shipped"
+    },
+    {
+      "id": "app-icon-master",
+      "path": "assets/branding/thimoli-app-icon-source.png",
+      "sha256": "C1896FF5F2F246ECB881A23BF2AC07B36379F155782C0589E64FAC010ADE31F5",
+      "provenance": "Original OpenAI ImageGen generation documented in REGISTRE_DROITS_ASSETS.md",
+      "derivatives": "assets/branding/thimoli-app-icon-*.png and thimoli-apple-touch-icon.png",
+      "shipping": "Only required app icons are shipped",
+      "androidDerivatives": "android/app/src/main/res/mipmap-*/ic_launcher*.png and drawable*/splash.png, resized from the same original app icon"
+    }
+  ],
+  "codeAuthoredIllustrations": {
+    "path": "vocabulary-visuals.js",
+    "format": "Inline SVG assembled from original paths and shapes",
+    "externalImageDependencies": false,
+    "redrawnAt": "2026-11-12",
+    "illustrationCount": 145,
+    "style": "Original outlined vector illustrations, warm colours, distinct silhouettes, no embedded answer text",
+    "review": "modifications/2026-11-12-illustrations/index.html",
+    "refinements": [
+      {
+        "date": "2026-11-13",
+        "illustration": "கால்",
+        "description": "Redrawn as a whole bare foot with five connected toes and a rounded heel; reviewed at 48, 72, 120 and 160 pixels.",
+        "review": "modifications/2026-11-13-body-illustrations/index.html"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "50 additional concrete vocabulary entries illustrated across the villages and reference cards. The game engine now consults the active shared inventory, while social formulas and relative dates keep written context.",
+        "review": "modifications/2026-11-16-illustrations/index.html",
+        "reference": "https://www.metmuseum.org/art/collection/search/505819",
+        "referenceUse": "Veena shape reference only; original vector paths, no external image embedded or copied."
+      }
+    ],
+    "footRefinement": {
+      "date": "2026-11-16",
+      "illustration": "கால்",
+      "description": "Refined dorsal foot silhouette: shorter toes on a gentler arc, longer midfoot, shallow inner arch and rounded heel; no sole crease.",
+      "review": "modifications/2026-11-16-foot-refinement/index.html",
+      "reviewedSizes": [48, 64, 112, 160]
+    },
+    "gameIllustrationCount": 11,
+    "coverageAudit": "7230 generated lesson and exercise questions, every analogy glossary entry and every game-specific figure reference audited"
+  },
+  "excludedFromRelease": [
+    "assets/reference-villages-official.jpg",
+    "assets/thimoli-villages.png",
+    "assets/thimoli-villages-flat-v2.png",
+    "assets/villages/*.png",
+    "assets/mascot/*.png"
+  ],
+  "caveat": "This register is technical provenance, not a legal opinion or a guarantee that generative output is unique."
+}

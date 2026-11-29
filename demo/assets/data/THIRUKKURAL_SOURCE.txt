@@ -1,0 +1,26 @@
+tirukuRaL of tiruvaLLuvar:
+(in Tamil Script, unicode/UTF-8 format)
+
+திருவள்ளுவர் அருளிய திருக்குறள்
+
+The Etext file was initially prepared in Mylai format during 1998 release.
+The content subsequently converted to Unicode encoding (utf-8 format).
+Preparation of HTML and PDF versions: Dr. K. Kalyanasundaram, Lausanne, Switzerland.
+© Project Madurai 1998-2000
+Project Madurai is an open, voluntary, worldwide initiative devoted to preparation of
+electronic texts of tamil literary works and to distribute them free on the Internet.
+Details of Project Madurai are available at the website
+https://www.projectmadurai.org/
+You are welcome to freely distribute this file, provided this header page is kept intact.
+
+Source edition used for the Tamil text in Thimoli:
+https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html
+
+Thimoli stores the 1,330 couplets in assets/data/thirukkural.txt, with the two lines
+of each couplet separated by a dollar sign for display purposes. Chapter headings are
+stored separately in assets/data/thirukkural-chapters.txt. This sidecar retains the
+source header and must be distributed with those extracted data files.
+
+Local extraction SHA-256 (6 October 2026):
+thirukkural.txt D52960E4C758E16953BA9BD4A66CCCB91FBDEF7F5C7E9F748B61744836C88CDD
+thirukkural-chapters.txt 96AD389E0B1C04AC38E6AC6A5DDBD559A47A6C3D42B47ACE4ADC3AF3A2AF036E

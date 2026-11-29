@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://thimoli.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://thimoli.com/demo/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://thimoli.com/privacy.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://thimoli.com/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://thimoli.com/demo/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thimoli.com/support.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://thimoli.com/legal-notice.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://thimoli.com/privacy.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://thimoli.com/terms.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
 </urlset>

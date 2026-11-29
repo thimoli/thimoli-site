@@ -8,59 +8,132 @@ const legalCopy = {
       "terms": "Conditions d’utilisation",
       "notice": "Mentions légales et crédits"
     },
-    "date": "Mis à jour le 12 novembre 2026",
+    "date": "Mis à jour le 29 novembre 2026",
     "privacy": [
       [
         "En bref",
-        "Dans l’app installée, ta progression et tes réglages restent sur cet appareil. Dans la version web, ils restent dans ce navigateur. Aucun compte ni synchronisation entre appareils n’est proposé dans la V1. N’écris pas d’informations personnelles dans les exercices."
+        "Dans l’app installée, ta progression et tes réglages restent sur cet appareil ; dans la démo web, ils restent dans ce navigateur. Thimoli n’a ni compte, ni serveur, ni publicité, ni outil de statistiques : l’éditeur ne reçoit aucune donnée d’apprentissage. Les seules données personnelles qu’il peut recevoir sont celles d’un e-mail que tu choisis de lui envoyer. N’écris pas d’informations personnelles dans les exercices."
+      ],
+      [
+        "Responsable du traitement",
+        "Kandasamy Abinash Anushan, entrepreneur individuel (EI), 18 rue Honoré de Balzac, 95140 Garges-lès-Gonesse, France — contact.thimoli@gmail.com. Il n’y a pas de délégué à la protection des données : ce contact traite toutes les demandes."
+      ],
+      [
+        "Données restant sur ton appareil",
+        [
+          "Contenu : réglages (langue, thème, sons, rappel), tranche d’âge, niveau scolaire et objectif choisis au premier lancement, progression, réponses et tentatives, brouillons d’écriture, durées d’apprentissage, cœurs, révisions Kural et texte du poème scanné.",
+          "But : reprendre les activités et afficher ton bilan. Ces données ne sont jamais envoyées à Thimoli et l’éditeur n’y a pas accès ; ce n’est donc pas un traitement réalisé par l’éditeur.",
+          "Durée : jusqu’à ce que tu les effaces (outils ci-dessous), que tu supprimes l’app ou que le navigateur les efface. Aucun nom ni date de naissance n’est demandé.",
+          "Appareil photo : utilisé seulement si tu scannes ton poème ; la photo est lue sur l’appareil, ni envoyée ni conservée. Rappel quotidien : notification programmée par le téléphone lui-même, sans serveur. Pas de microphone ni de géolocalisation."
+        ]
+      ],
+      [
+        "E-mails : aide et « Signaler un bug »",
+        [
+          "Données : ton adresse e-mail, ton message et, pour un signalement de bug, les informations que l’app ajoute et que tu vois avant l’envoi : dernier exercice ouvert, type d’appareil et version du système, taille d’écran, langue et thème. Aucune donnée n’est envoyée automatiquement : c’est toi qui envoies l’e-mail depuis ta messagerie.",
+          "But : répondre à ta demande et corriger le problème. Base légale : intérêt légitime de l’éditeur à assister les personnes et à améliorer l’app (article 6.1.f du RGPD).",
+          "Durée : jusqu’au traitement de la demande, puis au plus 3 ans après le dernier échange, ensuite supprimés.",
+          "Accès : l’éditeur seul. La boîte contact.thimoli@gmail.com est fournie par Google (Gmail) ; Google peut traiter ces e-mails aux États-Unis, encadré par le cadre de protection des données UE–États-Unis (Data Privacy Framework) et les clauses contractuelles types de la Commission européenne."
+        ]
+      ],
+      [
+        "Visite du site thimoli.com",
+        [
+          "Le site et la démo web sont hébergés par GitHub Pages (GitHub, Inc., États-Unis). Comme tout hébergeur, GitHub reçoit l’adresse IP et les informations techniques de chaque requête (navigateur, page demandée, date) et peut les conserver dans ses journaux de sécurité.",
+          "But : afficher le site et le protéger. Base légale : intérêt légitime (article 6.1.f du RGPD). L’éditeur n’a pas accès à ces journaux.",
+          "Transfert hors UE : États-Unis, encadré par le Data Privacy Framework UE–États-Unis, auquel GitHub adhère. Le site ne dépose aucun cookie et ne charge aucun script, police ou image d’un autre service."
+        ]
+      ],
+      [
+        "Cookies et stockage local",
+        [
+          "Thimoli ne dépose aucun cookie, ni dans l’app ni sur le site. Il n’y a ni traceur publicitaire, ni outil de mesure d’audience, ni bouton de réseau social, ni vidéo intégrée.",
+          "Le stockage local du navigateur ou de l’app ne sert qu’au fonctionnement demandé : langue choisie sur le site (thimoli-language), progression et réglages (thimoli-v1.1-premium-state), profil d’apprentissage local (thimoli-profile-v1) et poèmes (thimoli-poems-v1). Ces éléments sont strictement nécessaires au service que tu utilises : ils ne demandent pas de consentement et aucun bandeau cookies n’est donc affiché. Ils restent jusqu’à leur effacement."
+        ]
+      ],
+      [
+        "Prestataires et services tiers",
+        [
+          "GitHub, Inc. (États-Unis) : hébergement du site et de la démo web.",
+          "Apple : distribution de l’app par l’App Store ; Apple traite les données de téléchargement, de compte Apple et de sauvegarde iCloud selon ses propres conditions.",
+          "Google (Gmail) : réception des e-mails envoyés à contact.thimoli@gmail.com.",
+          "OVHcloud (France) : gestion du nom de domaine thimoli.com, sans accès aux données des visiteurs.",
+          "ElevenLabs a servi à créer les voix enregistrées à l’avance ; il ne reçoit aucune donnée des utilisateurs."
+        ]
       ],
       [
         "Enfants et familles",
-        "Thimoli est pensé pour pouvoir être utilisé par des enfants. Dans Thimoli, la progression, les réponses et les réglages sont enregistrés dans ce navigateur. Les données techniques transmises lors du chargement sont décrites dans la rubrique « Connexion et prestataires ». Un parent ou tuteur peut à tout moment consulter, exporter ou effacer ces données locales avec les outils proposés plus bas sur cette page."
+        "Thimoli peut être utilisé par des enfants. Comme rien n’est envoyé à un serveur, aucun compte ni consentement parental n’est nécessaire pour utiliser l’app. Un enfant de moins de 15 ans ne doit pas écrire seul à Thimoli : un parent ou tuteur peut envoyer l’e-mail. Si un enfant écrit quand même, la réponse est adressée en invitant un adulte à prendre le relais et le message est supprimé une fois la demande traitée. Un parent peut à tout moment consulter, exporter ou effacer les données locales avec les outils ci-dessous."
       ],
       [
-        "Ce que Thimoli enregistre",
-        "Le stockage local contient les réglages, la progression, les réponses et tentatives, les brouillons d’écriture, les sessions et durées d’apprentissage, les cœurs et les révisions Kural. Ils servent à reprendre les activités et afficher ton bilan, pas à établir un profil public."
+        "Tes droits",
+        [
+          "Tu disposes des droits d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité sur les données que l’éditeur détient (en pratique, tes e-mails). Écris à contact.thimoli@gmail.com ; une réponse est apportée dans un délai d’un mois.",
+          "Les données locales sont déjà entre tes mains : tu peux les exporter ou les effacer toi-même avec les outils ci-dessous. Thimoli n’en détient pas de copie et ne peut pas les récupérer à distance.",
+          "Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la CNIL (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07 — www.cnil.fr)."
+        ]
       ],
       [
-        "Conservation et effacement",
-        "Les données locales restent jusqu’à leur effacement par toi, l’appareil ou le navigateur. Il n’y a pas de délai automatique d’expiration. Elles sont séparées entre l’app installée et les différentes adresses web de Thimoli. Les outils de cette page agissent uniquement sur la version ouverte à cette adresse : pour gérer les données de l’app installée, ouvre sa page Confidentialité depuis ses paramètres. L’export porte sur la progression, les réponses et les réglages ; les poèmes et le profil local séparé ne sont pas inclus dans cet export. Sur un appareil partagé, les autres personnes utilisant la même app ou le même profil de navigateur peuvent accéder aux données locales."
-      ],
-      [
-        "Connexion et prestataires",
-        "Dans l’application iPhone, les leçons, illustrations et audios sont intégrés au paquet. La progression et les réponses ne sont pas envoyées à Thimoli, Supabase ou ElevenLabs. Il n’y a ni compte ni sauvegarde en ligne dans la V1. Le site thimoli.com est hébergé sur GitHub Pages, un service de GitHub, Inc. aux États-Unis ; son chargement transmet à cet hébergeur l’adresse IP et les informations techniques de la requête. Le domaine est géré auprès d’OVHcloud. Apple traite séparément les données liées au téléchargement, aux éventuelles sauvegardes système et à l’App Store selon ses propres conditions."
-      ],
-      [
-        "Publicité, microphone et statistiques",
-        "Le code actuel n’intègre pas de publicité, de suivi marketing ou d’outil externe de mesure d’audience. Les statistiques d’apprentissage sont locales. Il ne demande pas d’accès au microphone ni à la géolocalisation. L’appareil photo n’est utilisé que si tu choisis de scanner le poème de ton livre (« Mon poème ») : la photo est lue sur l’appareil, n’est ni envoyée ni conservée, et seul le texte du poème reste enregistré localement. Au premier lancement, l’app demande seulement une tranche d’âge, un niveau scolaire et un objectif, conservés sur l’appareil ; aucun nom ni date de naissance. Le rappel quotidien, si tu l’actives, est une notification programmée par le téléphone lui-même, sans serveur. Tout autre ajout de ce type exigera une nouvelle information et, lorsque nécessaire, un consentement distinct."
-      ],
-      [
-        "Tes données et tes demandes",
-        "Tu peux exporter puis effacer les données locales avec les outils ci-dessous. Sans sauvegarde personnelle, supprimer l’application ou ses données peut entraîner la perte de la progression. Thimoli ne détient pas de copie de tes réponses sur un serveur et ne peut donc pas les récupérer à distance. Pour une question ou une demande concernant tes données, écris à contact.thimoli@gmail.com, sans joindre de contenu sensible ni de réponses d’enfant. Pour les traitements du site, tu peux demander des informations et exercer tes droits auprès de ce contact ; tu peux aussi saisir la CNIL. Pour un enfant, demande l’aide d’un parent ou tuteur."
-      ],
-      [
-        "Site public et visite guidée",
-        "Le site public et sa visite guidée ne créent pas de compte et n’envoient pas de progression personnelle à Thimoli. Le site peut conserver la langue choisie dans le navigateur ; cette préférence peut être effacée dans ses réglages. Les données locales du site et de l’app installée restent séparées. Aucun cookie publicitaire ni outil d’analyse tiers n’est intégré. Un e-mail que tu nous envoies pour obtenir de l’aide est traité uniquement pour répondre à ta demande."
+        "Évolution de cette politique",
+        "Si Thimoli ajoute un jour un compte, une sauvegarde en ligne, un achat ou une publicité, cette page sera mise à jour avant la sortie de la version concernée et, lorsque c’est nécessaire, ton accord sera demandé dans l’app."
       ]
     ],
     "terms": [
       [
-        "À quoi sert Thimoli ?",
-        "Thimoli est une application gratuite d’apprentissage du tamoul. Les leçons, jeux et évaluations sont des aides à l’entraînement, pas une certification ni un remplacement des cours d’un enseignant."
+        "Objet",
+        "Ces conditions encadrent l’utilisation de l’application Thimoli, de sa démo web et du site thimoli.com, édités par Kandasamy Abinash Anushan EI (voir les mentions légales). Thimoli est une application d’apprentissage du tamoul : ses leçons, jeux et évaluations sont des aides à l’entraînement, pas une certification ni un remplacement des cours d’un enseignant."
       ],
       [
-        "Limites de la V1",
-        "Des contenus, traductions ou prononciations peuvent comporter des erreurs. Les niveaux avancés restent à relire. Aucun abonnement, achat intégré ou compte utilisateur n’est proposé dans cette version."
+        "Accès et prix",
+        "Thimoli est gratuit. Il n’y a ni compte, ni abonnement, ni achat intégré, ni publicité dans cette version. L’app fonctionne sans connexion une fois installée. Utiliser l’app vaut acceptation de ces conditions."
       ],
       [
-        "Utilisation et contenus",
-        "Utilise l’application pour apprendre, sans y inscrire d’informations privées. Ne présente pas ses résultats comme un diplôme officiel. Les contenus tiers restent soumis à leurs propres licences ; ces conditions ne donnent aucun droit supplémentaire de copie ou d’exploitation commerciale. L’éditeur et son contact figurent dans les mentions légales."
+        "Règles d’utilisation",
+        "Utilise Thimoli pour apprendre, sans y inscrire d’informations privées. Ne présente pas tes résultats comme un diplôme officiel. Il est interdit de copier, extraire ou revendre les contenus de l’app (textes, illustrations, sons) ou de chercher à contourner ses protections."
+      ],
+      [
+        "Propriété intellectuelle",
+        "Les exercices, textes, illustrations, la mascotte, les sons et le nom Thimoli appartiennent à l’éditeur ou sont utilisés avec autorisation. Les contenus tiers (texte du Tirukkural de Project Madurai, polices sous licence SIL OFL) restent soumis à leurs propres licences, détaillées dans les mentions légales. Ce que tu écris dans l’app reste à toi et sur ton appareil."
+      ],
+      [
+        "Contenus et responsabilité",
+        "Les contenus sont préparés avec soin mais des contenus, traductions ou prononciations peuvent comporter des erreurs, et les niveaux avancés restent à relire. Signale toute erreur avec « Signaler un bug ». L’éditeur ne peut être tenu responsable d’une perte de progression liée à la suppression de l’app ou des données de l’appareil, puisqu’il n’en détient aucune copie."
+      ],
+      [
+        "Disponibilité et évolutions",
+        "L’éditeur peut faire évoluer l’app, en corriger ou en retirer des contenus, ou en arrêter la distribution. Les mises à jour passent par l’App Store."
+      ],
+      [
+        "Mineurs",
+        "Un enfant peut utiliser Thimoli sous la responsabilité d’un parent ou tuteur, qui l’accompagne notamment pour tout contact avec l’éditeur."
+      ],
+      [
+        "Modification des conditions",
+        "Ces conditions peuvent être mises à jour ; la date en haut de page indique la dernière version. En cas de changement important (compte, achat, publicité), il sera présenté dans l’app avant de s’appliquer."
+      ],
+      [
+        "Droit applicable et litiges",
+        "Ces conditions sont soumises au droit français. En cas de difficulté, écris d’abord à contact.thimoli@gmail.com pour chercher une solution amiable. À défaut, le litige relève des tribunaux compétents ; si tu es un consommateur, tu conserves la protection des règles impératives de ton pays de résidence."
       ]
     ],
     "notice": [
       [
         "Éditeur",
-        "Thimoli est publié par une personne physique, en son nom propre, depuis la France. Contact : contact.thimoli@gmail.com. L’application fonctionne sur l’appareil, sans compte ni serveur Thimoli. Le domaine thimoli.com est géré auprès d’OVHcloud."
+        [
+          "Kandasamy Abinash Anushan, entrepreneur individuel (EI) sous le régime de la micro-entreprise.",
+          "SIRET : 981 541 881 00026.",
+          "Adresse : 18 rue Honoré de Balzac, 95140 Garges-lès-Gonesse, France.",
+          "E-mail : contact.thimoli@gmail.com — téléphone : [À COMPLÉTER].",
+          "Directeur de la publication : Kandasamy Abinash Anushan."
+        ]
+      ],
+      [
+        "Hébergement",
+        [
+          "Site thimoli.com et démo web : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — +1 877 448 4820.",
+          "Application iPhone : distribuée par l’App Store d’Apple (Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irlande). Elle fonctionne sur l’appareil, sans compte ni serveur Thimoli.",
+          "Nom de domaine : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France."
+        ]
       ],
       [
         "Sons et droits",
@@ -89,67 +162,140 @@ const legalCopy = {
       "terms": "Terms of use",
       "notice": "Legal notice and credits"
     },
-    "date": "Updated 12 November 2026",
+    "date": "Updated 29 November 2026",
     "privacy": [
       [
-        "In brief",
-        "In the installed app, your progress and settings stay on this device. In the web version, they stay in this browser. V1 offers no account or cross-device synchronisation. Do not enter personal information in exercises."
+        "In short",
+        "In the installed app, your progress and settings stay on this device; in the web demo, they stay in this browser. Thimoli has no account, no server, no advertising and no analytics: the publisher receives no learning data. The only personal data the publisher can receive is an email you choose to send. Don’t write personal information in the exercises."
+      ],
+      [
+        "Data controller",
+        "Kandasamy Abinash Anushan, sole trader (EI), 18 rue Honoré de Balzac, 95140 Garges-lès-Gonesse, France — contact.thimoli@gmail.com. There is no data protection officer: this contact handles every request."
+      ],
+      [
+        "Data that stays on your device",
+        [
+          "Content: settings (language, theme, sounds, reminder), the age range, school level and goal chosen at first launch, progress, answers and attempts, writing drafts, learning time, hearts, Kural reviews and the text of a scanned poem.",
+          "Purpose: resume activities and show your summary. This data is never sent to Thimoli and the publisher cannot access it, so it is not processing carried out by the publisher.",
+          "Duration: until you erase it (tools below), delete the app or the browser clears it. No name or date of birth is asked.",
+          "Camera: used only if you scan your poem; the photo is read on the device, never sent or kept. Daily reminder: a notification scheduled by the phone itself, without a server. No microphone or location."
+        ]
+      ],
+      [
+        "Emails: help and “Report a bug”",
+        [
+          "Data: your email address, your message and, for a bug report, the details the app adds and that you see before sending: last exercise opened, device type and system version, screen size, language and theme. Nothing is sent automatically: you send the email yourself from your mail app.",
+          "Purpose: answer your request and fix the problem. Legal basis: the publisher’s legitimate interest in helping people and improving the app (GDPR Article 6(1)(f)).",
+          "Duration: until the request is handled, then at most 3 years after the last exchange, then deleted.",
+          "Access: the publisher only. The contact.thimoli@gmail.com mailbox is provided by Google (Gmail); Google may process these emails in the United States under the EU–US Data Privacy Framework and the European Commission’s standard contractual clauses."
+        ]
+      ],
+      [
+        "Visiting thimoli.com",
+        [
+          "The site and the web demo are hosted by GitHub Pages (GitHub, Inc., United States). Like any host, GitHub receives the IP address and technical details of each request (browser, page, date) and may keep them in its security logs.",
+          "Purpose: display and protect the site. Legal basis: legitimate interest (GDPR Article 6(1)(f)). The publisher has no access to these logs.",
+          "Transfer outside the EU: United States, under the EU–US Data Privacy Framework, which GitHub has joined. The site sets no cookie and loads no script, font or image from another service."
+        ]
+      ],
+      [
+        "Cookies and local storage",
+        [
+          "Thimoli sets no cookie, in the app or on the site. There is no advertising tracker, audience measurement tool, social button or embedded video.",
+          "The browser’s or app’s local storage is only used for what you ask for: the language chosen on the site (thimoli-language), progress and settings (thimoli-v1.1-premium-state), the local learning profile (thimoli-profile-v1) and poems (thimoli-poems-v1). These are strictly necessary for the service you use: they need no consent, so no cookie banner is shown. They stay until erased."
+        ]
+      ],
+      [
+        "Service providers",
+        [
+          "GitHub, Inc. (United States): hosting of the site and web demo.",
+          "Apple: distribution of the app through the App Store; Apple processes download, Apple Account and iCloud backup data under its own terms.",
+          "Google (Gmail): receiving emails sent to contact.thimoli@gmail.com.",
+          "OVHcloud (France): management of the thimoli.com domain name, without access to visitor data.",
+          "ElevenLabs was used to create the pre-recorded voices; it receives no user data."
+        ]
       ],
       [
         "Children and families",
-        "Thimoli is designed to be usable by children. In Thimoli, learning progress, answers and settings are stored in this browser. Technical data sent when loading the app is described under “Connections and providers”. A parent or guardian can view, export or delete this local data at any time using the tools further down this page."
+        "Children may use Thimoli. Since nothing is sent to a server, no account or parental consent is needed to use the app. A child under 15 should not write to Thimoli alone: a parent or guardian can send the email. If a child writes anyway, the reply invites an adult to take over and the message is deleted once the request is handled. A parent can view, export or erase the local data at any time with the tools below."
       ],
       [
-        "What Thimoli stores",
-        "Local storage contains settings, progress, answers and attempts, writing drafts, learning sessions and durations, hearts and Kural practice. These support resuming activities and showing your progress, not a public profile."
+        "Your rights",
+        [
+          "You have the rights of access, rectification, erasure, restriction, objection and portability over the data the publisher holds (in practice, your emails). Write to contact.thimoli@gmail.com; you will get an answer within one month.",
+          "Local data is already in your hands: you can export or erase it yourself with the tools below. Thimoli has no copy of it and cannot recover it remotely.",
+          "If you think your rights are not respected, you can complain to the CNIL, the French data protection authority (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07 — www.cnil.fr), or to the authority of your country."
+        ]
       ],
       [
-        "Retention and deletion",
-        "Local data remains until you, the device or the browser erase it. There is no automatic expiry. Data is separate between the installed app and the different Thimoli web addresses. The tools on this page affect only the version open at this address: to manage installed-app data, open its Privacy page from its settings. Export includes progress, answers and settings; poems and the separate local profile are not included in that export. On a shared device, people using the same app or browser profile may access local data."
-      ],
-      [
-        "Connections and providers",
-        "In the iPhone app, lessons, illustrations and audio are bundled with the app. Progress and answers are not sent to Thimoli, Supabase or ElevenLabs. V1 has no account or online backup. The thimoli.com website is hosted on GitHub Pages, a service of GitHub, Inc. in the United States; loading it sends the IP address and technical request information to that host. The domain is managed through OVHcloud. Apple separately processes data relating to downloads, any system backups and the App Store under its own terms."
-      ],
-      [
-        "Advertising, microphone and analytics",
-        "The current code contains no advertising, marketing tracking or external audience analytics. Learning statistics are local. It does not request microphone or location access. The camera is used only if you choose to scan the poem in your book (“My poem”): the photo is read on the device, never sent or kept, and only the poem text is stored locally. On first launch the app asks only for an age band, a school level and a goal, kept on the device; never a name or a birth date. The daily reminder, if you turn it on, is a notification scheduled by the phone itself, with no server. Any other such feature will require updated information and separate consent where necessary."
-      ],
-      [
-        "Your data and requests",
-        "You can export and erase local data using the tools below. Without a personal backup, deleting the app or its data may erase progress. Thimoli has no server copy of your answers and cannot recover them remotely. For a question or request about your data, email contact.thimoli@gmail.com without attaching sensitive content or a child’s answers. For website processing, contact us for information and to exercise your rights; you may also contact the CNIL. Children should ask a parent or guardian for help."
-      ],
-      [
-        "Public website and guided tour",
-        "The public website and its guided tour do not create accounts or send personal learning progress to Thimoli. The site may store the chosen language in the browser; clear this preference in browser settings. Website data and installed-app data remain separate. No advertising cookies or third-party analytics are integrated. An email you send for help is used only to handle your request."
+        "Changes to this policy",
+        "If Thimoli ever adds an account, online backup, purchase or advertising, this page will be updated before that version is released and, where needed, your agreement will be asked in the app."
       ]
     ],
     "terms": [
       [
-        "What is Thimoli for?",
-        "Thimoli is a free Tamil-learning app. Lessons, games and assessments are practice tools, not qualifications or a substitute for a teacher."
+        "Purpose",
+        "These terms govern the use of the Thimoli app, its web demo and the thimoli.com site, published by Kandasamy Abinash Anushan EI (see the legal notice). Thimoli is a Tamil learning app: its lessons, games and assessments are practice aids, not a certification or a replacement for a teacher."
       ],
       [
-        "V1 limitations",
-        "Content, translations and pronunciation may contain errors. Advanced levels still require review. This version offers no subscription, in-app purchase or user account."
+        "Access and price",
+        "Thimoli is free. This version has no account, subscription, in-app purchase or advertising. The app works offline once installed. Using the app means accepting these terms."
       ],
       [
-        "Use and content",
-        "Use the app to learn without entering private information. Do not present its results as an official qualification. Third-party content remains subject to its own licences; these terms grant no additional copying or commercial rights. The publisher and contact are listed in the legal notice."
+        "Rules of use",
+        "Use Thimoli to learn, without entering private information. Don’t present your results as an official diploma. Copying, extracting or reselling the app’s content (texts, illustrations, sounds) or trying to bypass its protections is not allowed."
+      ],
+      [
+        "Intellectual property",
+        "The exercises, texts, illustrations, mascot, sounds and the Thimoli name belong to the publisher or are used with permission. Third-party content (Project Madurai’s Tirukkural text, SIL OFL fonts) remains under its own licences, listed in the legal notice. What you write in the app is yours and stays on your device."
+      ],
+      [
+        "Content and liability",
+        "Content is prepared with care, but content, translations or pronunciation may contain errors, and advanced levels still need review. Report any mistake with “Report a bug”. The publisher cannot be held liable for lost progress caused by deleting the app or the device’s data, since it keeps no copy."
+      ],
+      [
+        "Availability and changes",
+        "The publisher may update the app, correct or remove content, or stop distributing it. Updates are delivered through the App Store."
+      ],
+      [
+        "Minors",
+        "A child may use Thimoli under the responsibility of a parent or guardian, who in particular handles any contact with the publisher."
+      ],
+      [
+        "Changes to these terms",
+        "These terms may be updated; the date at the top shows the latest version. Any significant change (account, purchase, advertising) will be presented in the app before it applies."
+      ],
+      [
+        "Governing law and disputes",
+        "These terms are governed by French law. If something goes wrong, first write to contact.thimoli@gmail.com to find an amicable solution. Otherwise, the competent courts have jurisdiction; as a consumer, you keep the protection of the mandatory rules of your country of residence."
       ]
     ],
     "notice": [
       [
         "Publisher",
-        "Thimoli is published by an individual, in their own name, from France. Contact: contact.thimoli@gmail.com. The app runs on the device, with no Thimoli account or server. The thimoli.com domain is managed through OVHcloud."
+        [
+          "Kandasamy Abinash Anushan, sole trader (entrepreneur individuel, EI) under the French micro-enterprise scheme.",
+          "SIRET: 981 541 881 00026.",
+          "Address: 18 rue Honoré de Balzac, 95140 Garges-lès-Gonesse, France.",
+          "Email: contact.thimoli@gmail.com — phone: [TO BE COMPLETED].",
+          "Publication director: Kandasamy Abinash Anushan."
+        ]
       ],
       [
-        "Audio and rights",
-        "All letter, syllable and word sounds use the Meera voice, generated or converted with ElevenLabs during a paid subscription, from speech synthesis or from the publisher’s own voice; the evidence is retained. Older free-plan banks are not distributed. Tirukkural passages without a sound are shown without audio."
+        "Hosting",
+        [
+          "thimoli.com site and web demo: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States — +1 877 448 4820.",
+          "iPhone app: distributed through Apple’s App Store (Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Ireland). It runs on the device, without a Thimoli account or server.",
+          "Domain name: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France."
+        ]
+      ],
+      [
+        "Sounds and rights",
+        "All letter, syllable and word sounds use the Meera voice, generated or converted with ElevenLabs under a paid subscription, from speech synthesis or the publisher’s own voice; the records are kept. The former free audio banks are not distributed. Tirukkural passages without sound remain presented without audio."
       ],
       [
         "Texts, illustrations and fonts",
-        "Thimoli activities are original creations: they reproduce no textbook and no exam paper. Thimoli is an independent project, not linked to any association or school. The Tamil Tirukkural text comes from Project Madurai’s Unicode edition (work no. 1, https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html); its header and redistribution condition are retained in the bundle. The mascot, villages, app icon and their derivatives are recorded in the project provenance register; old working references are not distributed. SIL OFL licence files for Nunito, Baloo 2 and Noto Sans Tamil are retained with the project."
+        "Thimoli exercises are original creations: they do not reproduce any school textbook or exam paper. Thimoli is an independent project, not affiliated with any association or school. The Tamil text of the Tirukkural comes from Project Madurai’s Unicode edition (work no. 1, https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html); its header and redistribution condition are kept in the package. The mascot, villages, icon and their derivatives are documented in the project’s provenance register; former working references are not distributed. The SIL OFL licences of the Nunito, Baloo 2 and Noto Sans Tamil fonts are kept with the project."
       ]
     ],
     "export": "Export my local progress",
@@ -161,87 +307,6 @@ const legalCopy = {
     "failed": "Cannot access this browser’s storage.",
     "tools": "Manage my data",
     "cnil": "Information and complaints: CNIL"
-  },
-  "de": {
-    "back": "Zurück zu den Einstellungen",
-    "language": "Sprache",
-    "titles": {
-      "privacy": "Datenschutz",
-      "terms": "Nutzungsbedingungen",
-      "notice": "Impressum und Quellen"
-    },
-    "date": "Aktualisiert am 12. November 2026",
-    "privacy": [
-      [
-        "Kurz erklärt",
-        "In der installierten App bleiben Fortschritt und Einstellungen auf diesem Gerät. In der Webversion bleiben sie in diesem Browser. V1 bietet weder Konto noch geräteübergreifende Synchronisierung. Trage keine persönlichen Informationen in Übungen ein."
-      ],
-      [
-        "Kinder und Familien",
-        "Thimoli ist so gestaltet, dass es von Kindern genutzt werden kann. In Thimoli werden Lernfortschritt, Antworten und Einstellungen in diesem Browser gespeichert. Welche technischen Daten beim Laden übertragen werden, steht im Abschnitt „Verbindungen und Dienstleister“. Ein Elternteil oder Erziehungsberechtigter kann diese lokalen Daten jederzeit mit den weiter unten auf dieser Seite angebotenen Werkzeugen einsehen, exportieren oder löschen."
-      ],
-      [
-        "Was Thimoli speichert",
-        "Lokal gespeichert werden Einstellungen, Fortschritt, Antworten und Versuche, Schreibentwürfe, Lerneinheiten und Lernzeiten, Herzen und Kural-Übungen. Sie ermöglichen das Fortsetzen von Aufgaben und deine Fortschrittsübersicht, kein öffentliches Profil."
-      ],
-      [
-        "Speicherung und Löschung",
-        "Lokale Daten bleiben erhalten, bis du, das Gerät oder der Browser sie löscht. Es gibt keine automatische Ablauffrist. Daten der installierten App und verschiedener Thimoli-Webadressen bleiben getrennt. Die Werkzeuge auf dieser Seite betreffen nur die unter dieser Adresse geöffnete Version. Für App-Daten öffne Datenschutz in den Einstellungen der installierten App. Der Export enthält Fortschritt, Antworten und Einstellungen; Gedichte und das getrennte lokale Profil sind nicht enthalten. Auf gemeinsam genutzten Geräten können Personen mit derselben App oder demselben Browserprofil lokale Daten einsehen."
-      ],
-      [
-        "Verbindungen und Dienstleister",
-        "In der iPhone-App sind Lektionen, Bilder und Audio im App-Paket enthalten. Fortschritt und Antworten werden nicht an Thimoli, Supabase oder ElevenLabs gesendet. V1 bietet weder Konto noch Online-Sicherung. Die Website thimoli.com wird über GitHub Pages bereitgestellt, einen Dienst von GitHub, Inc. in den USA; beim Laden werden die IP-Adresse und technische Anfragedaten an diesen Anbieter übertragen. Die Domain wird bei OVHcloud verwaltet. Apple verarbeitet Daten zu Downloads, möglichen Systemsicherungen und zum App Store separat nach seinen eigenen Bedingungen."
-      ],
-      [
-        "Werbung, Mikrofon und Analysen",
-        "Der aktuelle Code enthält keine Werbung, kein Marketing-Tracking und keine externe Besucheranalyse. Lernstatistiken bleiben lokal. Es wird kein Zugriff auf Mikrofon oder Standort angefordert. Die Kamera wird nur genutzt, wenn du das Gedicht aus deinem Buch scannst („Mein Gedicht“): Das Foto wird auf dem Gerät gelesen, weder gesendet noch gespeichert, und nur der Text des Gedichts bleibt lokal gespeichert. Beim ersten Start fragt die App nur nach Altersgruppe, Schulstufe und Ziel, die auf dem Gerät bleiben; nie nach Namen oder Geburtsdatum. Die tägliche Erinnerung, falls aktiviert, ist eine vom Telefon selbst geplante Mitteilung, ohne Server. Weitere Funktionen dieser Art erfordern aktualisierte Informationen und gegebenenfalls eine gesonderte Einwilligung."
-      ],
-      [
-        "Deine Daten und Anfragen",
-        "Du kannst lokale Daten mit den Werkzeugen unten exportieren und löschen. Ohne eigene Sicherung kann das Löschen der App oder ihrer Daten den Fortschritt entfernen. Thimoli hat keine Serverkopie deiner Antworten und kann sie nicht aus der Ferne wiederherstellen. Bei Fragen oder Anfragen zu deinen Daten: contact.thimoli@gmail.com. Sende keine sensiblen Inhalte oder Antworten eines Kindes mit. Bei Datenverarbeitung auf der Website kannst du über diesen Kontakt Informationen und die Ausübung deiner Rechte anfragen; du kannst dich auch an die CNIL wenden. Kinder sollten einen Elternteil oder eine sorgeberechtigte Person um Hilfe bitten."
-      ],
-      [
-        "Öffentliche Website und Führung",
-        "Die öffentliche Website und ihre Führung erstellen keine Konten und senden keinen persönlichen Lernfortschritt an Thimoli. Die Website kann die gewählte Sprache im Browser speichern; diese Einstellung lässt sich in den Browsereinstellungen löschen. Daten der Website und der installierten App bleiben getrennt. Es gibt keine Werbecookies oder externe Analysewerkzeuge. Eine von dir gesendete Support-E-Mail wird nur zur Bearbeitung deiner Anfrage verwendet."
-      ]
-    ],
-    "terms": [
-      [
-        "Wozu dient Thimoli?",
-        "Thimoli ist eine kostenlose App zum Tamil-Lernen. Lektionen, Spiele und Prüfungen dienen dem Üben. Sie sind keine anerkannten Abschlüsse und ersetzen keine Lehrkraft."
-      ],
-      [
-        "Grenzen der V1",
-        "Inhalte, Übersetzungen und Aussprache können Fehler enthalten. Die höheren Stufen müssen noch geprüft werden. Diese Version bietet kein Abonnement, keinen In-App-Kauf und kein Benutzerkonto."
-      ],
-      [
-        "Nutzung und Inhalte",
-        "Nutze die App zum Lernen und gib keine privaten Informationen ein. Stelle Ergebnisse nicht als offiziellen Abschluss dar. Inhalte Dritter unterliegen ihren eigenen Lizenzen; diese Bedingungen gewähren keine zusätzlichen Kopier- oder kommerziellen Nutzungsrechte. Herausgeber und Kontakt stehen im Impressum."
-      ]
-    ],
-    "notice": [
-      [
-        "Herausgeber",
-        "Thimoli wird von einer Privatperson in eigenem Namen von Frankreich aus veröffentlicht. Kontakt: contact.thimoli@gmail.com. Die App läuft auf dem Gerät, ohne Thimoli-Konto oder -Server. Die Domain thimoli.com wird über OVHcloud verwaltet."
-      ],
-      [
-        "Audios und Rechte",
-        "Alle Buchstaben-, Silben- und Wortaudios verwenden die Stimme Meera und wurden während eines kostenpflichtigen ElevenLabs-Abonnements erzeugt oder umgewandelt, aus Sprachsynthese oder aus der eigenen Stimme des Herausgebers; die Nachweise werden aufbewahrt. Ältere kostenlose Audiobanken werden nicht verteilt. Tirukkural-Texte ohne Audio werden ohne Ton angezeigt."
-      ],
-      [
-        "Texte, Illustrationen und Schriftarten",
-        "Die Thimoli-Aufgaben sind eigene Inhalte: Sie geben kein Schulbuch und keine Prüfungsaufgabe wieder. Thimoli ist ein unabhängiges Projekt ohne Verbindung zu einem Verein oder einer Schule. Der tamilische Tirukkural-Text stammt aus der Unicode-Ausgabe von Project Madurai (Werk Nr. 1, https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html); Kopfzeile und Weitergabebedingung bleiben im App-Paket erhalten. Maskottchen, Dörfer, App-Symbol und Ableitungen sind im Herkunftsregister des Projekts dokumentiert; alte Arbeitsreferenzen werden nicht verteilt. Die SIL-OFL-Lizenzdateien für Nunito, Baloo 2 und Noto Sans Tamil werden im Projekt aufbewahrt."
-      ]
-    ],
-    "export": "Meinen lokalen Fortschritt exportieren",
-    "erase": "Meine lokalen Daten löschen",
-    "confirm": "Thimoli-Fortschritt, Antworten und Einstellungen für diese Adresse in diesem Browser endgültig löschen? Exportiere sie vorher, wenn du sie behalten möchtest. Schließe andere Thimoli-Tabs, damit ältere Sitzungen nicht erneut gespeichert werden.",
-    "empty": "Keine lokalen Daten zum Exportieren vorhanden.",
-    "exported": "Export heruntergeladen. Er kann deine Antworten enthalten: Bewahre ihn privat auf.",
-    "deleted": "Lokale Daten für diese Adresse gelöscht. Andere Adressen und Geräte sind nicht betroffen.",
-    "failed": "Kein Zugriff auf den Browserspeicher möglich.",
-    "tools": "Meine Daten verwalten",
-    "cnil": "Informationen und Beschwerden: CNIL"
   }
 };
 
@@ -252,7 +317,7 @@ const cloudNotices = {
  en: ['Optional cloud backup', 'Without signing in, progress stays on this device. When an adult creates an account, Supabase processes their email, password for authentication and technical connection data. Thimoli does not save the password on the device. Choosing Back up sends a copy of progress, answers, writing drafts, sessions and settings to the Supabase database hosted in Paris. Scanned poems, photos and the separate local profile are not included. Each account can only access its own backups. There are no automatic uploads or public tracking. Cloud copies remain until deleted; to export account data or request account and backup deletion, contact contact.thimoli@gmail.com. Erasing local data does not delete the account or cloud copies. A local safety copy is kept before a restore and can be recovered from settings.'],
  de: ['Optionale Cloud-Sicherung', 'Ohne Anmeldung bleibt der Fortschritt auf diesem Gerät. Erstellt ein Erwachsener ein Konto, verarbeitet Supabase seine E-Mail, sein Passwort zur Authentifizierung und technische Verbindungsdaten. Thimoli speichert das Passwort nicht auf dem Gerät. Sichern sendet eine Kopie von Fortschritt, Antworten, Schreibentwürfen, Sitzungen und Einstellungen an die Supabase-Datenbank in Paris. Gescannte Gedichte, Fotos und das separate lokale Profil sind nicht enthalten. Jedes Konto sieht nur seine eigenen Sicherungen. Keine automatischen Uploads oder öffentliche Verfolgung. Cloud-Kopien bleiben bis zur Löschung erhalten. Für einen Export oder die Löschung des Kontos und der Sicherungen: contact.thimoli@gmail.com. Das Löschen lokaler Daten löscht weder Konto noch Cloud-Kopien. Vor einer Wiederherstellung bleibt eine lokale Sicherheitskopie erhalten, die in den Einstellungen wiederhergestellt werden kann.']
 };
-if (CLOUD_BACKUP_ENABLED) for (const language of ['fr','en','de']) {
+if (CLOUD_BACKUP_ENABLED) for (const language of ['fr','en']) {
  const notice = cloudNotices[language], entry = legalCopy[language];
  entry.privacy[0] = notice;
  entry.terms[1][1] = {fr:'Des contenus, traductions ou prononciations peuvent comporter des erreurs. Un compte adulte facultatif permet de sauvegarder et récupérer la progression. Aucun abonnement ni achat intégré.',en:'Content, translations or pronunciation may contain errors. An optional adult account allows progress backup and recovery. No subscription or in-app purchase.',de:'Inhalte, Übersetzungen oder Aussprache können Fehler enthalten. Ein optionales Konto für Erwachsene ermöglicht Sicherung und Wiederherstellung. Kein Abonnement oder In-App-Kauf.'}[language];
@@ -260,13 +325,13 @@ if (CLOUD_BACKUP_ENABLED) for (const language of ['fr','en','de']) {
  entry.date = {fr:'Mis à jour le 12 novembre 2026',en:'Updated 12 November 2026',de:'Aktualisiert am 12. November 2026'}[language];
 }
 
-const params=new URLSearchParams(location.search),lang=['fr','en','de'].includes(params.get('lang'))?params.get('lang'):'fr',copy=legalCopy[lang],fileView=((location.pathname||'').split('/').pop()||'').replace(/\.html$/,'').replace('legal-notice','notice'),requestedView=params.get('view')||fileView,view=['privacy','terms','notice'].includes(requestedView)?requestedView:'privacy';
+const params=new URLSearchParams(location.search),lang=['fr','en'].includes(params.get('lang'))?params.get('lang'):'fr',copy=legalCopy[lang],fileView=((location.pathname||'').split('/').pop()||'').replace(/\.html$/,'').replace('legal-notice','notice'),requestedView=params.get('view')||fileView,view=['privacy','terms','notice'].includes(requestedView)?requestedView:'privacy';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// Publisher: an individual in their own name (confirmed by the owner, 10 Nov 2026).
+// Publisher: Kandasamy Abinash Anushan EI, micro-entrepreneur, SIRET 981 541 881 00026 (legal review 29 Nov 2026; phone still to complete).
 document.documentElement.lang=lang;document.title=`Thimoli — ${copy.titles[view]}`;
 const isPublicLegalPage=['privacy','terms','notice'].includes(fileView),backHref=isPublicLegalPage?'./':'./?page=settings',backLabel=isPublicLegalPage?'Thimoli':copy.back,publicFiles={privacy:'privacy.html',terms:'terms.html',notice:'legal-notice.html'},legalHref=(id,language)=>isPublicLegalPage?`${publicFiles[id]}?lang=${language}`:`?view=${id}&lang=${language}`;
-document.querySelector('#legal').innerHTML=`<a href="${backHref}">← ${backLabel}</a><nav aria-label="${copy.language}">${['fr','en','de'].map(l=>`<a href="${legalHref(view,l)}" lang="${l}" ${l===lang?'aria-current="true"':''}>${{fr:'Français',en:'English',de:'Deutsch'}[l]}</a>`).join('')}</nav><h1>${copy.titles[view]}</h1><small>${copy.date}</small><nav>${Object.entries(copy.titles).map(([id,title])=>`<a href="${legalHref(id,lang)}" ${id===view?'aria-current="page"':''}>${title}</a>`).join('')}</nav>${copy[view].map(([h,p])=>`<section><h2>${esc(h)}</h2><p>${esc(p)}</p></section>`).join('')}${view==='privacy'?`<section><h2>${copy.tools}</h2><button id="export">${copy.export}</button><button id="erase" class="danger">${copy.erase}</button><p id="message" role="status"></p><a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener noreferrer">${copy.cnil}</a></section>`:''}`;
-const contactText={fr:['Contacter Thimoli','Pour toute question sur l’application ou sur vos données, écrivez à :'],en:['Contact Thimoli','For any question about the app or your data, write to:'],de:['Thimoli kontaktieren','Bei Fragen zur App oder zu deinen Daten schreib an:']}[lang];
+document.querySelector('#legal').innerHTML=`<a href="${backHref}">← ${backLabel}</a><nav aria-label="${copy.language}">${['fr','en'].map(l=>`<a href="${legalHref(view,l)}" lang="${l}" ${l===lang?'aria-current="true"':''}>${{fr:'Français',en:'English',de:'Deutsch'}[l]}</a>`).join('')}</nav><h1>${copy.titles[view]}</h1><small>${copy.date}</small><nav aria-label="${lang==='en'?'Legal pages':'Pages légales'}">${Object.entries(copy.titles).map(([id,title])=>`<a href="${legalHref(id,lang)}" ${id===view?'aria-current="page"':''}>${title}</a>`).join('')}</nav>${copy[view].map(([h,p])=>`<section><h2>${esc(h)}</h2>${Array.isArray(p)?`<ul>${p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p>${esc(p)}</p>`}</section>`).join('')}${view==='privacy'?`<section><h2>${copy.tools}</h2><button id="export">${copy.export}</button><button id="erase" class="danger">${copy.erase}</button><p id="message" role="status"></p><a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener noreferrer">${copy.cnil}</a></section>`:''}`;
+const contactText={fr:['Contacter Thimoli','Pour toute question sur l’application ou sur vos données, écrivez à :'],en:['Contact Thimoli','For any question about the app or your data, write to:']}[lang];
 document.querySelector('#legal').innerHTML+=`<section><h2>${contactText[0]}</h2><p>${contactText[1]}</p><a href="mailto:contact.thimoli@gmail.com">contact.thimoli@gmail.com</a></section>`;
 const storageKey='thimoli-v1.1-premium-state';
 document.querySelector('#export')?.addEventListener('click',()=>{const message=document.querySelector('#message');try{const raw=localStorage.getItem(storageKey);if(!raw){message.textContent=copy.empty;return;}const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='thimoli-personal-data.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);message.textContent=copy.exported;}catch{message.textContent=copy.failed;}});

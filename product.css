@@ -63,7 +63,7 @@
 .screens-track figure:hover img { transform: translateY(-8px); }
 .screens-track .featured { transform: translateY(-20px); }
 .screens-track figcaption { margin-top: 18px; color: #c7d3da; font-weight: 800; font-size: 13px; }
-.screens-track figcaption b { color: var(--coral); margin-right: 8px; }
+.screens-track figcaption b { color: var(--coral-text); margin-right: 8px; }
 
 .store-badges { display: flex; gap: 10px; margin-top: 25px; }
 .store-badges span {
@@ -199,7 +199,7 @@
 .launch-card strong { display: block; font: 800 20px "Baloo 2"; }
 .launch-card p { margin: 4px 0 0; color: #fff7f2; line-height: 1.5; }
 .launch-card .button { grid-column: 1 / -1; width: 100%; }
-.launch-card small { grid-column: 1 / -1; color: #71331f; line-height: 1.45; }
+.launch-card small { grid-column: 1 / -1; color: #ffffff; line-height: 1.45; }
 .dark-button { background: var(--ink); box-shadow: none; }
 .dark-button:hover { background: #102b40; }
 

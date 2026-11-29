@@ -1,0 +1,4301 @@
+{
+  "source": "ElevenLabs eleven_v4, voice Meera (gCr8TeSJgJaeaIoV4RWH), prompt [calm], paid plan",
+  "createdOn": "2026-11-12",
+  "note": "Sentences said aloud by the redesigned games (Écoute et remets la phrase, Traduis la phrase, La phrase déchirée). Cut per sentence by silence and expected length; owner approved.",
+  "count": 477,
+  "records": [
+    {
+      "text": "அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு",
+      "file": "assets/audio/commercial-phrases/1f85a99e5e1c.mp3",
+      "bytes": 47647,
+      "sha256": "671336e2443a9a8e534e55293726ac5348d8343438fc2986cf7c489e73a93373",
+      "seconds": 3.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அக்கம்பக்கம் பார்த்துச் சாலையைக் கடந்தான்",
+      "file": "assets/audio/commercial-phrases/7b89d975f62e.mp3",
+      "bytes": 29153,
+      "sha256": "7ffb0f51944b21199d7bfd4aca81fd989dbfa8743d6bb47efd30d35454b3dd4e",
+      "seconds": 2.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அக்கா நன்றாகப் பாடுவாள் ஆனால் ஆட மாட்டாள்",
+      "file": "assets/audio/commercial-phrases/f776fac5965d.mp3",
+      "bytes": 39497,
+      "sha256": "8fb26c4250cdd063a3c081131eb372640b5161b61702c57228bc1cd99492541e",
+      "seconds": 3.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அக்கா வந்தான் பால்வழு",
+      "file": "assets/audio/commercial-phrases/85bf10d62944.mp3",
+      "bytes": 21943,
+      "sha256": "c77df26410fe323123552103f01f5b70e22b9149420873c8970fe6609de57029",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அடுக்குத்தொடர் ஓடு ஓடு",
+      "file": "assets/audio/commercial-phrases/29036fd5ee0f.mp3",
+      "bytes": 21943,
+      "sha256": "1be04f2cda8e9b3d3890714672435068f137acbd51ede4f550958569beba0425",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அதியமான் ஔவையாருக்கு நெல்லிக்கனி கொடுத்தான்",
+      "file": "assets/audio/commercial-phrases/4ef54f37cef7.mp3",
+      "bytes": 34482,
+      "sha256": "e8a5d6eb73a23c531909e0e30e67ef5612e15bb68fb8382c5e5e54247e424bf0",
+      "seconds": 2.84,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அது சென்றது",
+      "file": "assets/audio/commercial-phrases/fdf2ed523e36.mp3",
+      "bytes": 13166,
+      "sha256": "73e760691d9841b394a59168284d7d3b97a99941804aef333a020198a2121720",
+      "seconds": 1.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அது வந்தது ஒன்றன்பால்",
+      "file": "assets/audio/commercial-phrases/a898a63e7929.mp3",
+      "bytes": 21943,
+      "sha256": "6f6a358741ecfd0077cf9a05203dcb74b2d725336d3acd1ba64474d24b34eb0d",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அன்னை தென்னை",
+      "file": "assets/audio/commercial-phrases/8bd06294e718.mp3",
+      "bytes": 14106,
+      "sha256": "3ece74e79da6324606bb43cfd4921ff89fd7d0a3e5d159f21c394be5dc2394ef",
+      "seconds": 1.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அபிசேகம் திருமுழுக்கு",
+      "file": "assets/audio/commercial-phrases/7d4d5a09f0ec.mp3",
+      "bytes": 21943,
+      "sha256": "36106e4f9cdbdc1cd2096d5808fbf88bc388785d48b995b2466ea0259bf296e9",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அப்பா கடையிலிருந்து பழம் வாங்கி வந்தார்",
+      "file": "assets/audio/commercial-phrases/4c815101f9a3.mp3",
+      "bytes": 30093,
+      "sha256": "a084c7a5714144ad29015ee8457b019dc46000882db0ce07f3afe69a103d5802",
+      "seconds": 2.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அம்மா என்னை அழைத்தாள்",
+      "file": "assets/audio/commercial-phrases/d55251413442.mp3",
+      "bytes": 19435,
+      "sha256": "852d09c920f773683af0028349a1c85dd5d09d5c6429e62c58e89d1be4062f54",
+      "seconds": 1.58,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அம்மா எழுவாய்",
+      "file": "assets/audio/commercial-phrases/2e7714f836d2.mp3",
+      "bytes": 16614,
+      "sha256": "0002caf2abd29c7beead2780864035611451ce80b33ede5b76cb2c075e406e8b",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அம்மா கத்தியால் காய் வெட்டினாள்",
+      "file": "assets/audio/commercial-phrases/c6c9023f7ce8.mp3",
+      "bytes": 26018,
+      "sha256": "688848a3ff6716ad90c0dd4dceb0fab19c2466efcfa57638a0bb04f50931e224",
+      "seconds": 2.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அம்மா குழந்தைக்குத் தாலாட்டுப் பாடினாள்",
+      "file": "assets/audio/commercial-phrases/3aac8ce17ef8.mp3",
+      "bytes": 29466,
+      "sha256": "50571c5274789390e4181bc4a42da889ad491ce44f76d16e232086248c17f5f7",
+      "seconds": 2.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அம்மா சுடச்சுட தோசை சுட்டாள்",
+      "file": "assets/audio/commercial-phrases/5fe359457bdd.mp3",
+      "bytes": 25705,
+      "sha256": "231f2050b8b3b72bdfd39814bb26c9f2b7e5bbef7cd0e4ffbd57d3a5a63f30d4",
+      "seconds": 2.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அரங்கம் மேடை",
+      "file": "assets/audio/commercial-phrases/75bb709baef6.mp3",
+      "bytes": 16614,
+      "sha256": "b0730176389387759e23de150123f433af3fda487cb94d85368c6ae50765c8ea",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அரசன் அரசி",
+      "file": "assets/audio/commercial-phrases/0f92027c7ce8.mp3",
+      "bytes": 16614,
+      "sha256": "4d3263b92f7414985081864c032709f7c1b7711b3b7af951c05e77a127b2f4cc",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அரசன் புலவரைப் பாராட்டினான்",
+      "file": "assets/audio/commercial-phrases/dec6f40da269.mp3",
+      "bytes": 25078,
+      "sha256": "c5c5854901edf39d7d7e5b0ca1cdb6cd7d1cbf89256188c45244fd3855251afe",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அறிவியல் நம் வாழ்க்கையை எளிதாக்குகிறது",
+      "file": "assets/audio/commercial-phrases/65ca0e231b7a.mp3",
+      "bytes": 32601,
+      "sha256": "d50f46c20c40deed2ec263b7e481a0962b871068f007985451929bba313e4188",
+      "seconds": 2.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அல்வழித்தொகை மொத்தம் ஐந்து வகை",
+      "file": "assets/audio/commercial-phrases/c0ce95ede6f9.mp3",
+      "bytes": 28839,
+      "sha256": "955efda1cd6348c55f4a337c15964b4ae048b9e32616dfc50673ca717de3ca1c",
+      "seconds": 2.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவனுக்கு நல்ல மனம்",
+      "file": "assets/audio/commercial-phrases/e6e1afef1736.mp3",
+      "bytes": 19122,
+      "sha256": "5094d72b780125c573d4742c7169780c7c1eadac7573b935ea5a72173191ac13",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் அல்லும் பகலும் உழைத்தான்",
+      "file": "assets/audio/commercial-phrases/cc30fa700f73.mp3",
+      "bytes": 25705,
+      "sha256": "908d99dc9b0483d857254866c34624aff3b9d3afbfa37070bc4d301c38a3044e",
+      "seconds": 2.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் எழுதுகிறான்",
+      "file": "assets/audio/commercial-phrases/0764ecde2e9a.mp3",
+      "bytes": 14733,
+      "sha256": "09ab2e793867c8f220923636c991b85ef3813ccc67b8f3055cb45c01e7af7095",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் ஏழைக்கு உணவு கொடுத்தான்",
+      "file": "assets/audio/commercial-phrases/e7ee309a4414.mp3",
+      "bytes": 25078,
+      "sha256": "4b6eb455b2f2460471fd31bfb675ea96f6d1877b946ba4fe14ae99e5396d2c97",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் தண்ணீரை மடமட என்று குடித்தான்",
+      "file": "assets/audio/commercial-phrases/0f84cfc3c812.mp3",
+      "bytes": 30407,
+      "sha256": "a3ff9df0d146021bf38c29e1dd2e23124cfbddec14b2870cd50264d83625271c",
+      "seconds": 2.5,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் பணத்தை அள்ளி இறைத்தான்",
+      "file": "assets/audio/commercial-phrases/0fa4d976093f.mp3",
+      "bytes": 25078,
+      "sha256": "fa5aef6eef07914a7573cc8274abd9f9cd6b8026e180ecc9cddc6f08a8c25cdd",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் மரத்தில் ஏறி பழம் பறித்தான்",
+      "file": "assets/audio/commercial-phrases/e43138780a5b.mp3",
+      "bytes": 26958,
+      "sha256": "4a73a92e142059fd79ebbb20e33f8ca4ed0151c7172707798a73d2253804a7fc",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் வந்தான்",
+      "file": "assets/audio/commercial-phrases/910d1ad4e1fe.mp3",
+      "bytes": 12539,
+      "sha256": "c7571cb79d6f756ca55dc0b14090fd05a2d817a9e49884e037c6fbf22b7c0a54",
+      "seconds": 1.0,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் வந்தான் ஆண்பால்",
+      "file": "assets/audio/commercial-phrases/46ea8ebd9260.mp3",
+      "bytes": 20376,
+      "sha256": "9c741ebb1c37ccaaee1fd5cebd5000dc36712e7ee2f2fbcbaef0d29a97d39040",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் வந்தான் தனிச் சொல்லியம்",
+      "file": "assets/audio/commercial-phrases/cd0ac751c740.mp3",
+      "bytes": 22883,
+      "sha256": "562d37077493d1052f94cbbc39be32cac2e22af5d0a1667890a0d107a754ba22",
+      "seconds": 1.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் வந்தான் நான் சென்றேன் கூட்டுச் சொல்லியம்",
+      "file": "assets/audio/commercial-phrases/2415e88fbb3b.mp3",
+      "bytes": 33855,
+      "sha256": "b2f560abd868db3c4961f43563cb60e14515e2529cf1253c1c2d38e7c74f66e1",
+      "seconds": 2.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் வரவில்லை எதிர்மறைச் சொல்லியம்",
+      "file": "assets/audio/commercial-phrases/103ce2bc9d45.mp3",
+      "bytes": 29153,
+      "sha256": "f815184c9dca14cbfe8d5f3b3b4e41f28150b7f790e7ef25dc147a69b9dd5580",
+      "seconds": 2.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் வரவில்லை ஏனெனில் அவனுக்குக் காய்ச்சல்",
+      "file": "assets/audio/commercial-phrases/9658abdef2d2.mp3",
+      "bytes": 35736,
+      "sha256": "185ac91e16cc2828e96591a5c6fa63e5874db51a4a1f9746d94c15f3ba46ad65",
+      "seconds": 2.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவன் வீரமாகப் போராடினான்",
+      "file": "assets/audio/commercial-phrases/756fd4e9b733.mp3",
+      "bytes": 22883,
+      "sha256": "ead9fc19a711542796b818cd3869e48e64c5eddd2c6795f543b9e52d72f43b77",
+      "seconds": 1.86,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவர் தமிழுக்குத் தொண்டு செய்தார்",
+      "file": "assets/audio/commercial-phrases/9bcdfdd9c094.mp3",
+      "bytes": 22883,
+      "sha256": "635417987c0f2c4057999e99ab6fa09f367c2c588858677d1e2beeb0aa96e272",
+      "seconds": 1.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவர்கள் எழுதுகிறார்கள்",
+      "file": "assets/audio/commercial-phrases/4c13827bc8ba.mp3",
+      "bytes": 17868,
+      "sha256": "c9a35dc64a52aa6140c75279f5abecceaabecde5e35cb3bb7edbc1939910dc01",
+      "seconds": 1.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவர்கள் கரும்புத் தோட்டங்களில் உழைத்தார்கள்",
+      "file": "assets/audio/commercial-phrases/e2e21f8e8750.mp3",
+      "bytes": 28526,
+      "sha256": "45d0d13b8a7e7bbdb45072468860504bd1cec419e37d592da012e3b47228b6ba",
+      "seconds": 2.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவர்கள் சென்றார்கள்",
+      "file": "assets/audio/commercial-phrases/c2479d0b48d2.mp3",
+      "bytes": 15673,
+      "sha256": "4a871499eafde3464d2b367a04fb9f694fe2294420eb38132ea508e0bc1f0313",
+      "seconds": 1.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவர்கள் படர்க்கை",
+      "file": "assets/audio/commercial-phrases/f1026ba45622.mp3",
+      "bytes": 17554,
+      "sha256": "4284dd3f4df531c9ebd5ab5a4263e9337d9e9f7a82486c04ad9fa3030bf3dfa9",
+      "seconds": 1.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவர்கள் வந்தார்கள்",
+      "file": "assets/audio/commercial-phrases/7c579ea928fa.mp3",
+      "bytes": 15987,
+      "sha256": "949a12dedf1a166cf374797adc102b7df06bcb5c56c85f110e3d01c371ebd7e3",
+      "seconds": 1.3,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவர்கள் வந்தார்கள் பலர்பால்",
+      "file": "assets/audio/commercial-phrases/f6fbc19e2e3f.mp3",
+      "bytes": 24451,
+      "sha256": "40edddaa5e5386f398eb84c9376d8547c8f758cb1c4c17e4ea96c75bcf6e89a3",
+      "seconds": 2.0,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் இரவுபகல் பாராமல் உழைத்தாள்",
+      "file": "assets/audio/commercial-phrases/c193824b7536.mp3",
+      "bytes": 30093,
+      "sha256": "02c3144b866ef9c9d6c862a0dc4f5adb0090b638661f2f13e33c2a8b99ad5f5c",
+      "seconds": 2.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் கண்ணும் கருத்துமாகப் படித்தாள்",
+      "file": "assets/audio/commercial-phrases/a68e1ac55a37.mp3",
+      "bytes": 26645,
+      "sha256": "1fded7d11bb25abadf51762aad997864bbd0567b7d7a72d08123763aa9da9618",
+      "seconds": 2.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் நண்பனுக்குக் கடிதம் எழுதினாள்",
+      "file": "assets/audio/commercial-phrases/2dcc4317093a.mp3",
+      "bytes": 25705,
+      "sha256": "00295ebb79d69bd136511d4f75570218eba389f96f21b407d6601b857db6a3e7",
+      "seconds": 2.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் நேற்று நூலகத்துக்குச் சென்றாள்",
+      "file": "assets/audio/commercial-phrases/05ee57ecbe7e.mp3",
+      "bytes": 25078,
+      "sha256": "15f4792d8ba19b5183830453ea25a0d242f48527f86489c95d594f8aff3562f5",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் பாட்டு பாடுகிறாள்",
+      "file": "assets/audio/commercial-phrases/2aa4b6570ba8.mp3",
+      "bytes": 19122,
+      "sha256": "3274c50b6d872ad48c32268c8887417ba3dd0b25e4a78a7bb3453789d8ad99a8",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் பேனாவால் எழுதினாள்",
+      "file": "assets/audio/commercial-phrases/fc3ff61e5745.mp3",
+      "bytes": 21629,
+      "sha256": "5e8fb0cb6ddced7e0311c7930c28ca32c3de6f34e28ec1ee053e533fc0daf8ff",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் மல்லிகை சூடினாள் பொருளாகுபெயர்",
+      "file": "assets/audio/commercial-phrases/50d3cde29f58.mp3",
+      "bytes": 32914,
+      "sha256": "992366d134a5020a24fe3ed6b48556395c3dd3df1a611a7edd97eca8bd9fcf02",
+      "seconds": 2.7,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "அவள் வந்தாள் பெண்பால்",
+      "file": "assets/audio/commercial-phrases/8184579c2aa2.mp3",
+      "bytes": 20062,
+      "sha256": "149851b2df171d71223ce91e2164883bd74879b7841d9179755e1a78909bf24c",
+      "seconds": 1.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆ என்ற ஓரெழுத்துச் சொல் பசுவைக் குறிக்கும்",
+      "file": "assets/audio/commercial-phrases/d2b1faef8a73.mp3",
+      "bytes": 36676,
+      "sha256": "0eb32c8e3296bf022e151bafd7fa586ecfbc57bed63bd36d294ffde2b16d6419",
+      "seconds": 3.02,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆ எவ்வளவு அழகு உணர்ச்சிச் சொல்லியம்",
+      "file": "assets/audio/commercial-phrases/543be0558783.mp3",
+      "bytes": 31974,
+      "sha256": "cee33c10d1c33b79512f2859ca4649c864c6283095a97920b17a5fc01ddc6714",
+      "seconds": 2.62,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆகவே நாம் மரங்களை நட வேண்டும்",
+      "file": "assets/audio/commercial-phrases/eff61ea12a3c.mp3",
+      "bytes": 29153,
+      "sha256": "dba5fa151181a871f6b84226ca59d723e9c55780bcff417fec268ae2cb68824c",
+      "seconds": 2.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆசிரியர் நாளை வருவேன் என்றார்",
+      "file": "assets/audio/commercial-phrases/0229eea475f8.mp3",
+      "bytes": 27899,
+      "sha256": "606f5b1ded05649b78e7285c61cb2bff3377c4965ac0289c69dd65f3fd5a4d43",
+      "seconds": 2.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆடு குட்டி",
+      "file": "assets/audio/commercial-phrases/28a9df42f031.mp3",
+      "bytes": 10031,
+      "sha256": "20c5d1c3aac09aa13f018b245866d2b48c6c7477760f46c41c3e08c02fbd4221",
+      "seconds": 0.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆடுகள் மந்தையாக மேய்ந்தன",
+      "file": "assets/audio/commercial-phrases/a8c3dba7b252.mp3",
+      "bytes": 24137,
+      "sha256": "d664d4e27de2a8a583627e4d98a34d8e2933de73c92be8f5e74231d8fe5b39b9",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆண்டான் ஆள்",
+      "file": "assets/audio/commercial-phrases/d8e91a679233.mp3",
+      "bytes": 14733,
+      "sha256": "9ac166140f33a8457d803206d7459a7523e3f435bfae4a6a94290143de74ade4",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆந்தை இரவில் அலறும்",
+      "file": "assets/audio/commercial-phrases/16570dbc5f86.mp3",
+      "bytes": 20376,
+      "sha256": "5f6bf2deeec3c19b6cc850cc2eb08bd38fcdac2de5301611d60296996f116f41",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆனால் இடைச்சொல்",
+      "file": "assets/audio/commercial-phrases/dbbfaf7aeaf2.mp3",
+      "bytes": 16927,
+      "sha256": "de78dd9300a5317f8b0f2f47ff1027bd8cf7d32962927c5c8efffe5fa1f6f49c",
+      "seconds": 1.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆரம்பம் தொடக்கம்",
+      "file": "assets/audio/commercial-phrases/b6d8b7b7904e.mp3",
+      "bytes": 17868,
+      "sha256": "10a48ceed3f9c852c35c9cf0b6d8ad0956b0165d672345b47e51a0bfd0825e4c",
+      "seconds": 1.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆறாம் வேற்றுமை கிழமை வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/5a8d8d4fa05e.mp3",
+      "bytes": 32601,
+      "sha256": "297acfad2dc1d5792d1564c81d886b8c5bc946f6716f25a4fdec025c478f7ded",
+      "seconds": 2.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆற்றின் கரையில் மரங்கள் உள்ளன",
+      "file": "assets/audio/commercial-phrases/d72501ca8db2.mp3",
+      "bytes": 25705,
+      "sha256": "acdfc482d7bbcd612e50c642644bbf90cd97d255d4b002dd43de35b6df3bcfb7",
+      "seconds": 2.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆற்றில் நீர் சலசல என்று ஓடுகிறது",
+      "file": "assets/audio/commercial-phrases/e19a736768ad.mp3",
+      "bytes": 32601,
+      "sha256": "9ea9a2313462fb5d719f3df2a2ba3485414b69fdfabcad7a0b834aeaa679a21b",
+      "seconds": 2.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆலமரம் நிழல் தரும் அனைவருக்கும் இடம் தரும்",
+      "file": "assets/audio/commercial-phrases/5e8a37f13897.mp3",
+      "bytes": 37303,
+      "sha256": "f538e02d5ed128a3d072523b06558185f492567ce2f220903c1bbabde1b2ee27",
+      "seconds": 3.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆள் விகுதி",
+      "file": "assets/audio/commercial-phrases/db763501bb71.mp3",
+      "bytes": 12852,
+      "sha256": "e449addcd9bf5815281c1ab90b1395b89e7bac73f984371c96afc698999ba15a",
+      "seconds": 1.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஆழம் அறியாமல் காலை விடாதே முன்னெச்சரிக்கை",
+      "file": "assets/audio/commercial-phrases/ddd0ad8534f9.mp3",
+      "bytes": 38557,
+      "sha256": "565fade111d167d9d2fbe946f664d57e490ca139ea7edd8f1063b239d98a0ff9",
+      "seconds": 3.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இடைக்கழகம் கபாடபுரம்",
+      "file": "assets/audio/commercial-phrases/9d0c27394b22.mp3",
+      "bytes": 21629,
+      "sha256": "9570ff99338d99606a9314862e9c4b4bd0ed595308380454fbe3b9673c623be0",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இடைச்சொல் போல",
+      "file": "assets/audio/commercial-phrases/9431e4ba1c10.mp3",
+      "bytes": 18495,
+      "sha256": "93f2170c60be212009b211c346ded8d1adb5248a289b65c6327360d136abd705",
+      "seconds": 1.5,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இடைநிலை இன்",
+      "file": "assets/audio/commercial-phrases/3e81dd9b3dc0.mp3",
+      "bytes": 17868,
+      "sha256": "c8df62072242e1b8a71b32c8e8f50fdb7930d456b7220f5a40b4a2131ea79c79",
+      "seconds": 1.44,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இடையினம் ய் ர் ல் வ் ழ் ள்",
+      "file": "assets/audio/commercial-phrases/92e62f91c84c.mp3",
+      "bytes": 27272,
+      "sha256": "fd74884cad24cb40def5c16432bb106795f5884d8e0d3cb734543e0f129807b5",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இணைமொழி இரவும் பகலும்",
+      "file": "assets/audio/commercial-phrases/0f4c38c912f6.mp3",
+      "bytes": 25078,
+      "sha256": "fe27b69abe2e84e5b7eeae9670c37813aeda0297f4f5ae949dfcd8f9b048708f",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இது என்னுடைய பை",
+      "file": "assets/audio/commercial-phrases/102dfa1a0a51.mp3",
+      "bytes": 13793,
+      "sha256": "1030377f77d53b2694f38fdd7e9cc4cd717745969ad900a17c82a8bbab8d47d5",
+      "seconds": 1.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இந்தக் கோயில் மன்னனால் கட்டப்பட்டது",
+      "file": "assets/audio/commercial-phrases/c5c9fd3f722c.mp3",
+      "bytes": 29153,
+      "sha256": "73feb588ea0f2ecfac8ce24c895e2416dd12d1bd9c748ed008cdaf41eefb6976",
+      "seconds": 2.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இந்தச் சேலை நெசவாளரால் நெய்யப்பட்டது",
+      "file": "assets/audio/commercial-phrases/d0afd9b9c450.mp3",
+      "bytes": 32601,
+      "sha256": "63f1c419ecdad11eb17b86d58212368d77f4effc086a1d7e5cf29429571c3247",
+      "seconds": 2.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இனிமை ஒரு குணப்பெயர்",
+      "file": "assets/audio/commercial-phrases/1053a47e77a0.mp3",
+      "bytes": 20689,
+      "sha256": "d28d2b349945471d416acad7e931d8d0862c147d4f26fda986e7eed2eb11a368",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இனிய அடைமொழி",
+      "file": "assets/audio/commercial-phrases/8c0d5a739886.mp3",
+      "bytes": 15360,
+      "sha256": "a8941809f3360d0746f23e84214e0d77faea0646a7531234b8654b233784fa5c",
+      "seconds": 1.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இன்பம் துன்பம்",
+      "file": "assets/audio/commercial-phrases/cdaef96fa387.mp3",
+      "bytes": 16927,
+      "sha256": "77e39949ad1ae9eaf12c6981a3cc91483bd2cde9a921a5fe897d893b84015a06",
+      "seconds": 1.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இன்று சூரியன் பிரகாசிக்கிறது",
+      "file": "assets/audio/commercial-phrases/e0fb41c6977a.mp3",
+      "bytes": 24137,
+      "sha256": "dccdb53763a6339a862e85a7fc7abaa13ca5c0dd00a3386f5a0ebeb905e6a501",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இன்று வானம் நீலமாக உள்ளது",
+      "file": "assets/audio/commercial-phrases/fc420d2f042b.mp3",
+      "bytes": 25078,
+      "sha256": "d2ec762bb26f179ad84ef9a1080adb1f9604e374a7a45d26ea748a64f9aa911d",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இயக்கர் நாகர் முற்காலக் குடிகள்",
+      "file": "assets/audio/commercial-phrases/f035e407c346.mp3",
+      "bytes": 31033,
+      "sha256": "333e24c735121d323ec586cc7db2036d673251038437615b8f0c9a020c5270ac",
+      "seconds": 2.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இரட்டைக்கிளவி பளபள",
+      "file": "assets/audio/commercial-phrases/a929525081f3.mp3",
+      "bytes": 20376,
+      "sha256": "f8d9417f4935209b517ebba0c5364d9bcdb119d8089587eb476582ecc836090d",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இரண்டாம் வேற்றுமை செயப்படுபொருள் வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/b2779f5c723b.mp3",
+      "bytes": 35736,
+      "sha256": "f5a73fa07e13586e6b8801a631e1f71ed53f5321261840d406168e89a639e0cd",
+      "seconds": 2.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இரவில் இருள் சூழ்ந்தது",
+      "file": "assets/audio/commercial-phrases/4e7dd36cc412.mp3",
+      "bytes": 27899,
+      "sha256": "523350b83dc4fe496417dfbc91f62da9132ba850c6398bb56f36894af89acff6",
+      "seconds": 2.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இராமாயணம் கம்பரால் தமிழில் இயற்றப்பட்டது",
+      "file": "assets/audio/commercial-phrases/c3e6592d5c9f.mp3",
+      "bytes": 37930,
+      "sha256": "4566b02ab057f7775352ef09aff69e3fbdfe3f8132df439caf14686492310482",
+      "seconds": 3.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இராவண காவியம் புலவர் குழந்தை",
+      "file": "assets/audio/commercial-phrases/0443079d83ac.mp3",
+      "bytes": 26958,
+      "sha256": "269c5253c5ded16fbf698dafe5d72fc0a64f0941baf294f9c58bd57e9a8251df",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இரு இருந்தான்",
+      "file": "assets/audio/commercial-phrases/dd9d013093fb.mp3",
+      "bytes": 14733,
+      "sha256": "52cd99d6e5ea08a83ab96cfd5b78af6dcd4ec3d35723c6f6e7695e38794cdc85",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இறுதியில் முடிவுரை தேவை",
+      "file": "assets/audio/commercial-phrases/db6ffca712aa.mp3",
+      "bytes": 21316,
+      "sha256": "a383e4683e0d369909e60d099c96b7757e29e9403e0834c2dd79e4225b965ffd",
+      "seconds": 1.74,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இலை பச்சை நிறம்",
+      "file": "assets/audio/commercial-phrases/e11c88d6f3a0.mp3",
+      "bytes": 17241,
+      "sha256": "b85d21997fd8d81e83a6cca94d7bf08aeeb5ff85073427be5f5b7dc52781afa5",
+      "seconds": 1.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இலை மரத்திலிருந்து உதிர்ந்தது",
+      "file": "assets/audio/commercial-phrases/17017e44e227.mp3",
+      "bytes": 21629,
+      "sha256": "df0953ae8da1c166fab4da32a14b22219f6bb6e0130512fd2025850dbe9c298e",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இலை மரத்திலிருந்து விழுந்தது",
+      "file": "assets/audio/commercial-phrases/547dc9f7299d.mp3",
+      "bytes": 24764,
+      "sha256": "cddda2a20b2395a223ac9daa1c384dba03973fb72aca2cfb2e06fe10301fd51e",
+      "seconds": 2.02,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இளவேனிலில் மரங்கள் தளிர்க்கும்",
+      "file": "assets/audio/commercial-phrases/b468003a610f.mp3",
+      "bytes": 26331,
+      "sha256": "5d32f65c4d7e7ec7ef9480314a8d67b9ab8c6aa459d6d1089dd452e80a17bf56",
+      "seconds": 2.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "இளவேனில் காலப்பெயர்",
+      "file": "assets/audio/commercial-phrases/e6170d76e93c.mp3",
+      "bytes": 20689,
+      "sha256": "b7f3cb126286679b7e1dd5c41a45288ba18838bba0fd5caef1e9f72d09139267",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உடுக்கை இழந்தவன் கைபோல ஆங்கே இடுக்கண் களைவதாம் நட்பு",
+      "file": "assets/audio/commercial-phrases/64d548581cab.mp3",
+      "bytes": 54857,
+      "sha256": "a1b4b8306026aad70ebd823faca8f5559c0feeaabd4d76089876e5617cbc3d41",
+      "seconds": 4.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உண்டான் உண்பித்தான்",
+      "file": "assets/audio/commercial-phrases/90f45615d068.mp3",
+      "bytes": 18181,
+      "sha256": "42182f10e5e259c25b99184ecbfb5b70d8890d349c1097f5a21e4aae6751ff4e",
+      "seconds": 1.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உண்மை பொய்",
+      "file": "assets/audio/commercial-phrases/97a69b37b290.mp3",
+      "bytes": 15360,
+      "sha256": "2f3616a631c5dc1c5e9fcca1f36526ee5d162bc21ddeee50aa15fa87cb4e1276",
+      "seconds": 1.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உதைத்தான் பயனிலை",
+      "file": "assets/audio/commercial-phrases/5a53ccfba542.mp3",
+      "bytes": 17868,
+      "sha256": "c63901bf032f9a84c13805ada0586667f8ba38b05542af091377f8590a4c286f",
+      "seconds": 1.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உன் பெயர் என்ன",
+      "file": "assets/audio/commercial-phrases/997b30f3bb5e.mp3",
+      "bytes": 12852,
+      "sha256": "090e900023de510a618fd372ddefce55ec08d8a466725186a8100f9947fa1c40",
+      "seconds": 1.02,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உன் வீடு எங்கே இருக்கிறது",
+      "file": "assets/audio/commercial-phrases/a7be426ed4a2.mp3",
+      "bytes": 19122,
+      "sha256": "f2a0e7f2c9308760e5448bfb01efdb735364a8f36c818613ab1cee4330b99f0e",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உம்மைத்தொகை தாய்தந்தை",
+      "file": "assets/audio/commercial-phrases/0bfb1c71ef6b.mp3",
+      "bytes": 23197,
+      "sha256": "720c911de7e646a822e0a486d3a800f30f4b3bd02e670254454f243d9beda840",
+      "seconds": 1.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உயிரும் மெய்யும் சேர்ந்தால் உயிர்மெய் பிறக்கும்",
+      "file": "assets/audio/commercial-phrases/b06d0e5b2240.mp3",
+      "bytes": 35422,
+      "sha256": "3d0a5fbbf2cb6ac968581ffd6a8347816d588340773bb30dd91e1d1b4b91aebe",
+      "seconds": 2.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உயிரெழுத்துகள் பன்னிரண்டு மெய்யெழுத்துகள் பதினெட்டு",
+      "file": "assets/audio/commercial-phrases/c932b8f8427e.mp3",
+      "bytes": 47334,
+      "sha256": "184e00ae6c4d4c919bf8f640bca44587b6427a87db4207be775a3102e345af59",
+      "seconds": 3.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உரிச்சொல் நனி",
+      "file": "assets/audio/commercial-phrases/fa33c894afda.mp3",
+      "bytes": 21629,
+      "sha256": "acfb0efff71509b6ac2df3016cece61d67b05731e4e46276d9c8119d54710912",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உலகத் தமிழ் ஆராய்ச்சி மன்றம் தனிநாயகம் அடிகள்",
+      "file": "assets/audio/commercial-phrases/2d1670b137b8.mp3",
+      "bytes": 38243,
+      "sha256": "4b3b668728bfbbfeda900f357f7df68cf01f621437f24c151663931147ca45bc",
+      "seconds": 3.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உழவர் வயலில் களை பிடுங்கினார்",
+      "file": "assets/audio/commercial-phrases/0cc493a8f3ee.mp3",
+      "bytes": 26958,
+      "sha256": "fcb3c4df303d494e8ef78865e492f195afa0be9996de648a9ab43bc4c723bfe2",
+      "seconds": 2.22,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உழவர் வயலில் நெல் விதைத்தார்",
+      "file": "assets/audio/commercial-phrases/775e83962d69.mp3",
+      "bytes": 26958,
+      "sha256": "23da142b655698bd6e5e9cc6ddc23694384b458b7b603293861211495715de65",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உழவர்கள் அறுவடை செய்தார்கள்",
+      "file": "assets/audio/commercial-phrases/36c8ba6ecc25.mp3",
+      "bytes": 23824,
+      "sha256": "aea6912b3b68e47c791bc0ff015ff707cf66c58477b89f2b94140d0dcf6a6f76",
+      "seconds": 1.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உழவர்கள் வாய்க்கால் வெட்டினார்கள்",
+      "file": "assets/audio/commercial-phrases/c39e439403f0.mp3",
+      "bytes": 25078,
+      "sha256": "5183cbf271ffc99b9ec8532bff8ba3c7562f6673a82b0021d940c8f5043d2a89",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உவம உருபு போன்ற",
+      "file": "assets/audio/commercial-phrases/d558b6f4c9e4.mp3",
+      "bytes": 17554,
+      "sha256": "3cf65c0f6f068a4835d53007a05c9f6aa15277c2f44059588b02b3dcb6dc17f9",
+      "seconds": 1.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உவமானம் மலர்",
+      "file": "assets/audio/commercial-phrases/b7e5859ac555.mp3",
+      "bytes": 16927,
+      "sha256": "6cbf3c08f4afa9e6e4a95fd7f2262f18f27ba032e5d359898de9553b53672cc3",
+      "seconds": 1.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உவமானம் முத்து",
+      "file": "assets/audio/commercial-phrases/256709dc7595.mp3",
+      "bytes": 16927,
+      "sha256": "af22456893ab661eb7ce3b66192571b6adcdd1dc3164e28582e736e1adb242f0",
+      "seconds": 1.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உவமேயம் பற்கள்",
+      "file": "assets/audio/commercial-phrases/cfedcd6acd8f.mp3",
+      "bytes": 18808,
+      "sha256": "7a6a3c9ba105b21ecbdf7b990f9ecabf46607b04343db5882cb5e9dccba1510c",
+      "seconds": 1.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உவமேயம் முகம்",
+      "file": "assets/audio/commercial-phrases/99bdf5d967b6.mp3",
+      "bytes": 17554,
+      "sha256": "7fd90583a4b47635309ebefb9af1ea9b7c6915ce55943110fba1cdecbd68997f",
+      "seconds": 1.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "உவமைத்தொகை மலர்முகம்",
+      "file": "assets/audio/commercial-phrases/e2b1f4b0afec.mp3",
+      "bytes": 23510,
+      "sha256": "b90aee30732be43e7f860d6c278c61301cc33a44a65347ba0612b6b98ff1d060",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஊஞ்சல் ஆடு",
+      "file": "assets/audio/commercial-phrases/5976014ecb1f.mp3",
+      "bytes": 10971,
+      "sha256": "98bdf43aa382a762982ee6c2590f068a5b4a2f178034bc924d1fa1c0f14a12a4",
+      "seconds": 0.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஊரின் நடுவில் ஒரு கோயில் உள்ளது",
+      "file": "assets/audio/commercial-phrases/b4d321f66073.mp3",
+      "bytes": 27272,
+      "sha256": "f6a37fca826c5950f66612b2cd11b674ec132fca3fbafc2f8548739dea039783",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஊர் அவனைப் பாராட்டியது",
+      "file": "assets/audio/commercial-phrases/496ac67eee5d.mp3",
+      "bytes": 21943,
+      "sha256": "87165e44e9b1a5443515d9ff29a22c8feb547e93b9dc5adfb38db3222e363d6d",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஊர் சிரித்தது இடவாகுபெயர்",
+      "file": "assets/audio/commercial-phrases/c5e456fdb3d7.mp3",
+      "bytes": 26331,
+      "sha256": "9d3c971577e7863d8253c3230dc4cf089b7b4ae1f4582b85d24bfd1285a16dc9",
+      "seconds": 2.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஊர் பாராட்டியது இடவாகுபெயர்",
+      "file": "assets/audio/commercial-phrases/ab4276680c30.mp3",
+      "bytes": 27272,
+      "sha256": "b24da17c0ac7372a839701bc78324d5571d60a62a2c90968ebccea09b5f96cb9",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஊறுகாய் ஒரு வினைத்தொகை",
+      "file": "assets/audio/commercial-phrases/1c572e0a100e.mp3",
+      "bytes": 21629,
+      "sha256": "ee3a2a04241ccc72fadc33f3f535d14ea0ebfec623c5c21605d128783f689615",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எஃகு ஆய்தத்தொடர்",
+      "file": "assets/audio/commercial-phrases/d101026177ac.mp3",
+      "bytes": 19749,
+      "sha256": "4883739856e6e745c160baa8bbbcaf8762498b5002ab02145445a797a2ebb00c",
+      "seconds": 1.6,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எட்டாம் வேற்றுமை விளி வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/8eeb7903c0c8.mp3",
+      "bytes": 29780,
+      "sha256": "2bbf4b364a057ae0f96a650a45bf32261f05a02626e07fb116459472a2eabfcc",
+      "seconds": 2.44,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எத்தனை பழங்கள்",
+      "file": "assets/audio/commercial-phrases/74aff57f25aa.mp3",
+      "bytes": 14420,
+      "sha256": "fc24412a4644aade5e286c66d45546bca2652fec8d22e14a148f72bca02743ac",
+      "seconds": 1.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எனது புத்தகம் ஆறாம் வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/68186e8af091.mp3",
+      "bytes": 26331,
+      "sha256": "cfd14f24c19964f4443d033d317580adfac396073ae6b76d7b476fe17e5baf97",
+      "seconds": 2.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "என் கைகளில் பத்து விரல்கள் உள்ளன",
+      "file": "assets/audio/commercial-phrases/c6365f1b8fee.mp3",
+      "bytes": 28839,
+      "sha256": "663e0a1736e127af08c5d4bd1bdc85744f0d1e1ad9e8fb1c3782adb34857d67d",
+      "seconds": 2.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "என் தங்கை நேற்றுப் பள்ளிக்குச் சென்றாள்",
+      "file": "assets/audio/commercial-phrases/a276623884cc.mp3",
+      "bytes": 28212,
+      "sha256": "d52c5703d2f5cc11ffe25ba057f6f1b78dde224687b826484b756c95a15fb66d",
+      "seconds": 2.3,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "என் தங்கை பாடுகிறாள்",
+      "file": "assets/audio/commercial-phrases/7afd7437394e.mp3",
+      "bytes": 16927,
+      "sha256": "3db435734836473eaf765e0f3ecc779d053114e3d3841ced48519dc21978f643",
+      "seconds": 1.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எப்போதும் உண்மை பேசு",
+      "file": "assets/audio/commercial-phrases/1988101d979b.mp3",
+      "bytes": 19435,
+      "sha256": "5fe4a820aaa232ce9b66d40e3f822545d9185a4f38851d2c8c80e31021f20fbd",
+      "seconds": 1.58,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எறும்பு ஊரக் கல்லும் தேயும் விடாமுயற்சி",
+      "file": "assets/audio/commercial-phrases/c67748a77417.mp3",
+      "bytes": 37930,
+      "sha256": "73ab8e33a271d7e7e619c725f5dd230b054c7fe5921c4cbcee59abd26a974573",
+      "seconds": 3.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எறும்பு மூவறிவு",
+      "file": "assets/audio/commercial-phrases/74eb4afe6ba3.mp3",
+      "bytes": 17868,
+      "sha256": "f94981799bd4786ab4997810c43023c39a0e1ef85b1ed911c2a847de444b8632",
+      "seconds": 1.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எல்லாளன் அனுராதபுரம்",
+      "file": "assets/audio/commercial-phrases/c39d9765247f.mp3",
+      "bytes": 21316,
+      "sha256": "86fde3595da7a43bcf972947e2407fa69213e12e34610ba05a2de5bb3f41cd65",
+      "seconds": 1.74,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எல்லாளன் நாற்பத்து நான்கு ஆண்டுகள் நீதியுடன் ஆண்டான்",
+      "file": "assets/audio/commercial-phrases/61dca6088795.mp3",
+      "bytes": 44513,
+      "sha256": "47a8334ff4361264ca8417e5938a2786195bcc9529aa5fa793f50a31c21914bd",
+      "seconds": 3.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எல்லாளன் நீதி தவறாத மன்னன்",
+      "file": "assets/audio/commercial-phrases/b50c3945d09b.mp3",
+      "bytes": 28212,
+      "sha256": "9363694877fd27c688d0e2d36de1f7b64ee3e38b77da93cfc85e13bd3743716b",
+      "seconds": 2.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எல்லாளன் நீதியான மன்னன்",
+      "file": "assets/audio/commercial-phrases/6c552c9a1d9f.mp3",
+      "bytes": 24137,
+      "sha256": "0c3f60d83172eafea7f0f2db53c33fd635f3a0cc4761f3d5e2f103baac3c729b",
+      "seconds": 1.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எல்லோருக்கும் எளிதில் பொருள் விளங்கும் சொல் இயற்சொல்",
+      "file": "assets/audio/commercial-phrases/1fbc7bb693f1.mp3",
+      "bytes": 82129,
+      "sha256": "7294f95d79db0bb4512c7bafba8042fbbb8a72fc208cee81686879049d9942dd",
+      "seconds": 6.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எழுதினான் வினைச்சொல்",
+      "file": "assets/audio/commercial-phrases/c08c9a88c360.mp3",
+      "bytes": 19122,
+      "sha256": "be82e9d69e0f150b43f844f5b7899a6167d8b2befe802de2fa56c8e5fd1656ea",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "எழுதினாள் என்பதன் வினையடி எழுது",
+      "file": "assets/audio/commercial-phrases/4a9b1dcd5056.mp3",
+      "bytes": 32287,
+      "sha256": "2aaad8184b04c56a15c88d4c7105b85e5591c0fb2e73ac0c7e5ae62f4e2b1515",
+      "seconds": 2.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஏற்றுமதி இறக்குமதி",
+      "file": "assets/audio/commercial-phrases/09adea1e3e9d.mp3",
+      "bytes": 21629,
+      "sha256": "be1233d41348980e167e3de2591eab8d018d2db5a9915c0e250852ddd11d23e6",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஐ என்ற எழுத்தின் இனம் இ",
+      "file": "assets/audio/commercial-phrases/181e512accb1.mp3",
+      "bytes": 21943,
+      "sha256": "ea032f444badbb697a042d2b8e2fc1fd93d9fc4de954db15524dd35e43ddc5e2",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஐந்தாம் வேற்றுமை நீங்கல் வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/f5ab230f26e6.mp3",
+      "bytes": 30093,
+      "sha256": "f6c9b680fbc65799cf37a3d92c3d6b666a914e9e60a85176eabf554cd3da3493",
+      "seconds": 2.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஐரோப்பியர் கடல் வழியாக வந்தனர்",
+      "file": "assets/audio/commercial-phrases/c2118295efe7.mp3",
+      "bytes": 26958,
+      "sha256": "3d1b4db359c0511c0a462c2d6bf98b1142ee100409d257571e70fdd1dad97cf5",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒரு மரம் உயரமாக உள்ளது",
+      "file": "assets/audio/commercial-phrases/f207c1f84e60.mp3",
+      "bytes": 25078,
+      "sha256": "48a2b5d30d9a0c3eefbd7a7a229baceee81cc216bd1f9e3606d8b2e91cc333c5",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒற்றுமை வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/1ba531ef034c.mp3",
+      "bytes": 18808,
+      "sha256": "d23abeda59d311ab39417c1866723f4bb70b9ab3b909fb1263583c02d8a2f74d",
+      "seconds": 1.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒற்றுமையே நமது பலம்",
+      "file": "assets/audio/commercial-phrases/c4c518e93441.mp3",
+      "bytes": 18808,
+      "sha256": "a2b3942b1f53c0ce79c3f2e1a57cda8ffa5240936df6d63e229da77ff0e998a0",
+      "seconds": 1.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒற்றுமையே நம் வலிமை",
+      "file": "assets/audio/commercial-phrases/b1d9c41b7616.mp3",
+      "bytes": 20376,
+      "sha256": "db2b15fbc41a61d63bb3e35e3cb0da2ae03c26381ea501299a01488753c3b5c2",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒல்லாந்தர் போர்த்துக்கேயருக்குப் பின் வந்தவர்கள்",
+      "file": "assets/audio/commercial-phrases/f76129f99a7a.mp3",
+      "bytes": 34168,
+      "sha256": "a41201660a2f11cb1b515c22be199d9b630180a13496d543992e923353df3c38",
+      "seconds": 2.82,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒளி இருள்",
+      "file": "assets/audio/commercial-phrases/b391d983e3c4.mp3",
+      "bytes": 14733,
+      "sha256": "c133fa2daa1186cac53bf12cad1d87b4db1525e4ee72e268a46a1e2bd9643306",
+      "seconds": 1.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒழுக்கம் விழுப்பந் தரலான் ஒழுக்கம் உயிரினும் ஓம்பப் படும்",
+      "file": "assets/audio/commercial-phrases/f2b3721c4079.mp3",
+      "bytes": 50782,
+      "sha256": "4d8456b96aef5b8f49a5c59ae959d8bcdccab3e455e66d222f4f7f3b1ec57b6f",
+      "seconds": 4.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஒவ்வொரு பந்தியிலும் ஒரு கருத்து",
+      "file": "assets/audio/commercial-phrases/dd0f52d4657b.mp3",
+      "bytes": 25391,
+      "sha256": "f0fa1c6c1b302c1b7a137b5a484d0af77682639b89eb9b692ef7b13a9146cf87",
+      "seconds": 2.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓடி ஓடி",
+      "file": "assets/audio/commercial-phrases/aa7a061d0c78.mp3",
+      "bytes": 10971,
+      "sha256": "9ebc2be5a6b3fa0d9249aa4a2261eb1ac707d0adeea948dc16c14ffa8649f4d3",
+      "seconds": 0.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓடினான் ஓட்டினான்",
+      "file": "assets/audio/commercial-phrases/aa4943f5c18c.mp3",
+      "bytes": 20062,
+      "sha256": "7974d3106d09c47e7a9591ef5c7bbed05dffc9572d135b8701772d6cf73435d3",
+      "seconds": 1.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓடியது ஒன்றன்பால்",
+      "file": "assets/audio/commercial-phrases/d1c0e11c30ac.mp3",
+      "bytes": 19749,
+      "sha256": "d8c0f4f2dcc112b11f16caada3cb316cf1bb4d837d6764ccea4d3fd4ed91c8fb",
+      "seconds": 1.6,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓடுதல் ஒரு தொழிற்பெயர்",
+      "file": "assets/audio/commercial-phrases/b95946b6d6f3.mp3",
+      "bytes": 21943,
+      "sha256": "1192137f4630c84ee18ee5298eaaa453e0e6ed3b74e656716bdf1e6b80fdf87e",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓடும் குதிரை வேகமானது",
+      "file": "assets/audio/commercial-phrases/559ac1118fb0.mp3",
+      "bytes": 24137,
+      "sha256": "aac927e1dd9a6fd22444864c35044714797ea26fc2d8df8ff896ca2dd7b9cd6b",
+      "seconds": 1.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓடுவான் என்பதில் வ் எதிர்கால இடைநிலை",
+      "file": "assets/audio/commercial-phrases/fb63621aeb1b.mp3",
+      "bytes": 40124,
+      "sha256": "b30f1440183a4239b1b491a26273a1ee40a657ffca1cc5cdd4f095039ead1034",
+      "seconds": 3.3,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓடையில் நீர் சலசல என்று ஓடியது",
+      "file": "assets/audio/commercial-phrases/33e5e09ca009.mp3",
+      "bytes": 31033,
+      "sha256": "27b0619626848cdce70fae24b1e494b7651b0f7f0ef4f48c9666a4e3347069c6",
+      "seconds": 2.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓட்டம் தொழிற்பெயர்",
+      "file": "assets/audio/commercial-phrases/b89646bb2d5b.mp3",
+      "bytes": 18495,
+      "sha256": "3fccc7878a86f8745410f18e36bbc0723783f31fbce4f583efa63a5cc7f486f3",
+      "seconds": 1.5,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஓர் ஆடு புல் தின்கிறது",
+      "file": "assets/audio/commercial-phrases/b57554f206ab.mp3",
+      "bytes": 23510,
+      "sha256": "e4e93ffc7d61b68b2ca9d2d5e49250f0d6222105b88713e2dc5fe4f3fdda1f31",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கடலும் கடற்கரையும் நெய்தல் நிலம்",
+      "file": "assets/audio/commercial-phrases/7cc494a67f81.mp3",
+      "bytes": 30407,
+      "sha256": "4e17f30891705869349f62c86c05b9f72d0164867d3fbf92e95e0971bcbc55dd",
+      "seconds": 2.5,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கடல் கரை",
+      "file": "assets/audio/commercial-phrases/5ad2613307fe.mp3",
+      "bytes": 13793,
+      "sha256": "751cec9f8906207be55e74ee6426a85f9564e2f4b9a1e39f414aa49fc71e08ff",
+      "seconds": 1.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கடல் போல பரந்த மனம்",
+      "file": "assets/audio/commercial-phrases/f259f75c0938.mp3",
+      "bytes": 22256,
+      "sha256": "a1b53e8f6cc930bfa6b555c9be246e7091c2923dea1444d01cce464fba67c04b",
+      "seconds": 1.82,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கடை மூடியுள்ளது",
+      "file": "assets/audio/commercial-phrases/b5ae7f2d8b1c.mp3",
+      "bytes": 15673,
+      "sha256": "996ee7be28a98ebf06c3d135452562bb45b54f372b6904f8e2be7f51f86ab662",
+      "seconds": 1.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கடைக்கழகம் மதுரை",
+      "file": "assets/audio/commercial-phrases/26ec152d13fc.mp3",
+      "bytes": 18808,
+      "sha256": "b1281ec0ab09442188d0f1bd6066a8f1fdc260054f2f2523295af72bc986199f",
+      "seconds": 1.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கட்டினான் கட்டுவித்தான்",
+      "file": "assets/audio/commercial-phrases/6f62b49bc524.mp3",
+      "bytes": 21002,
+      "sha256": "0b2d3eeae341a01a7c1f18b6d14ea43efe94f80c2ddec3a0f54a117aa23038bc",
+      "seconds": 1.72,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கட்டுரையின் இறுதியில் முடிவுரை எழுதுவோம்",
+      "file": "assets/audio/commercial-phrases/dff3103cf4e6.mp3",
+      "bytes": 30720,
+      "sha256": "8ee12958595a5fd63f437d7063bca2fe8e9401689269c971d701cc1e04ac16b7",
+      "seconds": 2.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கட்டுரையின் தொடக்கம் முன்னுரை",
+      "file": "assets/audio/commercial-phrases/e6334d786402.mp3",
+      "bytes": 23510,
+      "sha256": "8d804da15c371212f1801d07f2223db579afa1c4fc56f8a4919cb7fbcf0e062d",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கண் ஒளி",
+      "file": "assets/audio/commercial-phrases/2a5d0ae3579b.mp3",
+      "bytes": 9718,
+      "sha256": "6ebe50b27749e3bff96dbd6385fce0ef361213de7e5bdef151b1534c87b1ecce",
+      "seconds": 0.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கண்டான் காண்",
+      "file": "assets/audio/commercial-phrases/6ccc566009b2.mp3",
+      "bytes": 14733,
+      "sha256": "781b775ce1a57b43fa17f34c7a48fbd7cda6ec3d34b535928bd0c6e41f6b9ef3",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கண்ணகியின் தந்தை மாநாய்கன்",
+      "file": "assets/audio/commercial-phrases/9c48013acf6f.mp3",
+      "bytes": 25078,
+      "sha256": "64599ee8f51409d145e28cb4c8870dba9010c0359892b94ded019242a119dd2c",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கண்ணன் நல்ல மாணவன் அவன் தினமும் படிக்கிறான்",
+      "file": "assets/audio/commercial-phrases/02fcced73e26.mp3",
+      "bytes": 38557,
+      "sha256": "b28f4bf6942ca2b2fac0aff53aff008c445b41541a94985d6f60bc6efed41bc0",
+      "seconds": 3.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கண்ணா இங்கே வா",
+      "file": "assets/audio/commercial-phrases/2930d395d4fe.mp3",
+      "bytes": 14106,
+      "sha256": "e5d751b318c0aeaa48b40e2da16d10d524fc32937aa6c66581e2fe926037c818",
+      "seconds": 1.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கண்ணா எட்டாம் வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/064f28fa9896.mp3",
+      "bytes": 21629,
+      "sha256": "2856dc1fc376ef1f4ab563414f3f0d0e4210ecc36548bf4eaa89441b73d16226",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கதவு காற்றால் திறக்கப்பட்டது",
+      "file": "assets/audio/commercial-phrases/777f0a195b3f.mp3",
+      "bytes": 26958,
+      "sha256": "c91650b57ab72cf638ceabc50a8a3b40b00731512b4535376214f408d8c8076f",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கதவைத் திற ஏவல் சொல்லியம்",
+      "file": "assets/audio/commercial-phrases/d4701760884b.mp3",
+      "bytes": 24137,
+      "sha256": "b6a542553b71b71bbbd1404ce86ce6a07547c27a30dd9efe7fa667996f98de96",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கதிரவன் சூரியன்",
+      "file": "assets/audio/commercial-phrases/3301d6784cc1.mp3",
+      "bytes": 18181,
+      "sha256": "3240cbd2535240e64bb6a8192a1ce361e09794c0a49501de1accede4846d3392",
+      "seconds": 1.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக",
+      "file": "assets/audio/commercial-phrases/2fa5a446a2be.mp3",
+      "bytes": 49215,
+      "sha256": "6f555744860e109274e6d501b1a04d68c2374000533b02585da0780bf84d8887",
+      "seconds": 4.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கற்றது கைம்மண் அளவு கல்லாதது உலகளவு",
+      "file": "assets/audio/commercial-phrases/d1157c886845.mp3",
+      "bytes": 41378,
+      "sha256": "e58fc72bc7c248520ec68c5051ef664ded0e24bfcbb409f204966fff12ce8645",
+      "seconds": 3.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கற்றான் கற்பித்தான்",
+      "file": "assets/audio/commercial-phrases/a26125dd7b63.mp3",
+      "bytes": 19122,
+      "sha256": "4f58d37085f8e3d39632108a01ac9d4fe27e66e956b1503416fdda7a23e0a189",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கல்வி செல்வம்",
+      "file": "assets/audio/commercial-phrases/10aa675504fb.mp3",
+      "bytes": 12225,
+      "sha256": "df3051d3c40864dff59fba8816c9ed7a9dab3ebd3083daee4be78b836b906a77",
+      "seconds": 0.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காகம் கா கா என்று கரையும்",
+      "file": "assets/audio/commercial-phrases/8561864b76a4.mp3",
+      "bytes": 32287,
+      "sha256": "59323b7ff940a16b6b83a24d03dbd27296cd01d0bccf296680b3a04d03e5b6bd",
+      "seconds": 2.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காண் கண்டான்",
+      "file": "assets/audio/commercial-phrases/33cbe58270f5.mp3",
+      "bytes": 11598,
+      "sha256": "e89e2387b67e72be8ee45f9a9342c6995869734d3ae4795d7028dc348818edfb",
+      "seconds": 0.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காது நெடிற்றொடர்",
+      "file": "assets/audio/commercial-phrases/b5be68a6c583.mp3",
+      "bytes": 16614,
+      "sha256": "df2e1ef1f0a9a45653eec57e813d80a47f1da17e77d26b9edf51cd6e41f21634",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காரணம் கரணியம்",
+      "file": "assets/audio/commercial-phrases/25ecf2cdea2e.mp3",
+      "bytes": 18808,
+      "sha256": "7dbe322d7f95204da364258d80e75ee2b26a8df0ac3fcd784274eae716195375",
+      "seconds": 1.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கார்த்திகை பூத்தது காலவாகுபெயர்",
+      "file": "assets/audio/commercial-phrases/17c27dda8841.mp3",
+      "bytes": 28839,
+      "sha256": "4b3ea87b2043c48029688884e28c741e0dd900b4487b635ddba406b935d0873a",
+      "seconds": 2.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காற்றால் மரம் சாய்ந்தது",
+      "file": "assets/audio/commercial-phrases/d0e32883988f.mp3",
+      "bytes": 21629,
+      "sha256": "594b75c59ee9133b6524578ab236ac4ed7b394bc44dd61817401889f715e0db8",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காலை காலப்பெயர்",
+      "file": "assets/audio/commercial-phrases/d37d409edc1b.mp3",
+      "bytes": 18808,
+      "sha256": "1ba4e06015f7c79cdbb8e43f92ddacb70dc060ad9c0fbeb10532459798e26e99",
+      "seconds": 1.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காலை மாலை",
+      "file": "assets/audio/commercial-phrases/285356105eea.mp3",
+      "bytes": 15987,
+      "sha256": "15d90bb83221c5bc596ea3b5e5f18ee07cc39782dffc3dcefa779d4264fc1fe5",
+      "seconds": 1.3,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காலையில் புல்லில் பனி இருந்தது",
+      "file": "assets/audio/commercial-phrases/23abd8cf44c6.mp3",
+      "bytes": 26331,
+      "sha256": "ec443bda29fb9d44cfbc97ca1359481025eb5b597cb0901980504cbbebeb7a7e",
+      "seconds": 2.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "காலையில் பொங்கல் உண்டோம் தொழிலாகுபெயர்",
+      "file": "assets/audio/commercial-phrases/661f97eb9239.mp3",
+      "bytes": 32287,
+      "sha256": "d05a9d2404b53f08519ffc77343bd821ad45d67c28b702f3ac7e76a8a95c8c1a",
+      "seconds": 2.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கிறு இடைநிலை",
+      "file": "assets/audio/commercial-phrases/ca709ced035e.mp3",
+      "bytes": 14420,
+      "sha256": "dd9ec980a7fb195e5706c9e5028ce7301447cf0de75499c19978515cf4ac6247",
+      "seconds": 1.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கிளை சினைப்பெயர்",
+      "file": "assets/audio/commercial-phrases/a18901802757.mp3",
+      "bytes": 16927,
+      "sha256": "5a9468d402d12d2b2257373f728055635db020580d9d2cf8d0f74e7723cf5905",
+      "seconds": 1.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "குடும்பத்துடன் தொலைக்காட்சி பார்த்தோம்",
+      "file": "assets/audio/commercial-phrases/0f702eb9c174.mp3",
+      "bytes": 25078,
+      "sha256": "fb2f75d3e7be2177b6aed65843abdf3723e8946f4962a955969afa6416e014ff",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "குயவர் பானை செய்வார்",
+      "file": "assets/audio/commercial-phrases/d9fefe57e2ec.mp3",
+      "bytes": 20376,
+      "sha256": "ba6e079b1bf1606cb1b7f0bc7f97098ce4fa5bfb2cc4f4cb7338e600b95efeb3",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "குயில் இனிமையாகக் கூவும்",
+      "file": "assets/audio/commercial-phrases/b83e319e9e5a.mp3",
+      "bytes": 22256,
+      "sha256": "93c6efbb9df0b3016427162908d508ebe6cc02aee68a724ccda1394b4c0ee9e5",
+      "seconds": 1.82,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "குரங்கு மரத்தில் இருக்கிறது",
+      "file": "assets/audio/commercial-phrases/908595859c6e.mp3",
+      "bytes": 21002,
+      "sha256": "264f16eebde486b257abd8ca7a89a899b685f0be2945252d0de646ba833aaa5d",
+      "seconds": 1.72,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "குறிஞ்சி மலை",
+      "file": "assets/audio/commercial-phrases/643db0ab1554.mp3",
+      "bytes": 10658,
+      "sha256": "0f78031d8bc72a2c4496fb0102c1b60cc27366df6acd7d965308ccf3baac2cf8",
+      "seconds": 0.84,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "குழந்தைகள் கலகல என்று சிரித்தார்கள்",
+      "file": "assets/audio/commercial-phrases/3cf58e01768f.mp3",
+      "bytes": 30093,
+      "sha256": "9af187e84309a6e60f3d81f98f99f8f14e5226a2ece1829780f45be0238e929b",
+      "seconds": 2.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கை சினைப்பெயர்",
+      "file": "assets/audio/commercial-phrases/3785df574b9a.mp3",
+      "bytes": 16927,
+      "sha256": "bf4e3282150bba3e9bc2cf8cf5443568a5822492b64cdf2e0078272a1699d0c5",
+      "seconds": 1.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கொண்டல் கிழக்கு",
+      "file": "assets/audio/commercial-phrases/a7f97229b349.mp3",
+      "bytes": 15987,
+      "sha256": "26467ddb4f35fe175ed440d2ea7583d03d0e6a2ca1e8a25dd40f5a75506635b9",
+      "seconds": 1.3,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கோடை மேற்கு",
+      "file": "assets/audio/commercial-phrases/e932a21fa60c.mp3",
+      "bytes": 14733,
+      "sha256": "e1f783c7ea15adf37235d5eac24e91ee70c3e6f3232517fd33120b7240d14401",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கோடைகாலத்தில் வெயில் அதிகம்",
+      "file": "assets/audio/commercial-phrases/27c15d188208.mp3",
+      "bytes": 24137,
+      "sha256": "462a905523cfea5496fa698c5426564be87157ca7995990aad298067dbd37af9",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கோட்டை உயரமாக இருந்தது",
+      "file": "assets/audio/commercial-phrases/2d94d0b5a1c5.mp3",
+      "bytes": 22883,
+      "sha256": "d4f2b6ac3f32412c276720e87d1242811c6bd8d29e38fdd0600fb3c19b34e364",
+      "seconds": 1.86,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கோழி குஞ்சு",
+      "file": "assets/audio/commercial-phrases/47267b7165b8.mp3",
+      "bytes": 11598,
+      "sha256": "3c135e750858b6db321d66de002e64ad96b58d7d83607ae0405993845a5b73a0",
+      "seconds": 0.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "கோவலனின் தந்தை மாசாத்துவான்",
+      "file": "assets/audio/commercial-phrases/96c3f9512fba.mp3",
+      "bytes": 26645,
+      "sha256": "7e3c2a5c4ee481ffb98170d0827ce9d6a935f8f812d0ad40889919f28d9b5aee",
+      "seconds": 2.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சங்கிலியன் யாழ்ப்பாணத்தின் மன்னன்",
+      "file": "assets/audio/commercial-phrases/17e27eb94879.mp3",
+      "bytes": 27272,
+      "sha256": "50ced4bfa2a3fa5b2eb8434809709536bb7b7981c3da62a6106a150decf43906",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சட்டையில் கறை படிந்தது",
+      "file": "assets/audio/commercial-phrases/09cadbaf8eb0.mp3",
+      "bytes": 21002,
+      "sha256": "893c8020946fbe83129d942cd95aa97cbd4b49d01a7b358c19127a2d4570dab3",
+      "seconds": 1.72,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சந்தோஷம் மகிழ்ச்சி",
+      "file": "assets/audio/commercial-phrases/84692b6a0ba5.mp3",
+      "bytes": 19435,
+      "sha256": "60b1f2c494f59930d67adacb922f8abcb439497d18437e38408ed52792f579e4",
+      "seconds": 1.58,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சமுதாயம் குமுகாயம்",
+      "file": "assets/audio/commercial-phrases/7a99c7b07870.mp3",
+      "bytes": 21316,
+      "sha256": "c9caa13739bc76885532f86dfc2c99427d439573c1577b20165203f0589c5220",
+      "seconds": 1.74,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சமைத்தாள் பயனிலை",
+      "file": "assets/audio/commercial-phrases/1889eea08f17.mp3",
+      "bytes": 19749,
+      "sha256": "07b1da4c26b4758eb5034e030473234a31a07359b589b13770bc0e96a9500f7e",
+      "seconds": 1.6,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சால உரிச்சொல்",
+      "file": "assets/audio/commercial-phrases/827ce1ccb848.mp3",
+      "bytes": 16927,
+      "sha256": "37b1ce39b74818de55c7fd7db9e8871a5f2c65865d90e328b1f1e5260b9e306e",
+      "seconds": 1.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சால என்பது ஓர் உரிச்சொல்",
+      "file": "assets/audio/commercial-phrases/5ad4678b85ca.mp3",
+      "bytes": 24764,
+      "sha256": "d3dcef6f0a0e8c272af110ce04a3f8a49363a2171a87bc41cad419e88f219d73",
+      "seconds": 2.02,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிங்கம் குருளை",
+      "file": "assets/audio/commercial-phrases/7ff7a6353d11.mp3",
+      "bytes": 16300,
+      "sha256": "f2b17406aed16ea92a4cbf44ee730bd5ebda1d6b4bf97adc2d0bba08e6996f97",
+      "seconds": 1.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சித்திரமும் கைப்பழக்கம் செந்தமிழும் நாப்பழக்கம்",
+      "file": "assets/audio/commercial-phrases/2cbb3112de2d.mp3",
+      "bytes": 39497,
+      "sha256": "6626f6ca842f26379a77f12071ca6f2fa3a8355b504ef302e5f1c324b8e5ba9a",
+      "seconds": 3.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிரித்தனர் பலர்பால்",
+      "file": "assets/audio/commercial-phrases/c280067923e0.mp3",
+      "bytes": 18808,
+      "sha256": "ba8c2eba1fa3b6a528d9457e3a317ee23f1411c865cae8145ca70b02c3f42233",
+      "seconds": 1.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிறுதுளி பெருவெள்ளம் சேமிப்பு",
+      "file": "assets/audio/commercial-phrases/bc67a9da1a83.mp3",
+      "bytes": 28212,
+      "sha256": "1c4b33001ea4cac77d91b1c6275591f2628e256ec922801424ecd261ded7d5b4",
+      "seconds": 2.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிறுவன் சிறுமி",
+      "file": "assets/audio/commercial-phrases/ec6f8c00e5f9.mp3",
+      "bytes": 17554,
+      "sha256": "2950f94fd4c275ba487afa6ec2c807cc7dfeaa5803b3223bf8dcbe9dd41b8c38",
+      "seconds": 1.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிலப்பதிகார ஆசிரியர் இளங்கோவடிகள்",
+      "file": "assets/audio/commercial-phrases/7fe4c07c952b.mp3",
+      "bytes": 31347,
+      "sha256": "284b026fe7b33e503fa28587629761857178c63921b1da9f8c3fec3025f0801b",
+      "seconds": 2.58,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிலப்பதிகாரம் இளங்கோவடிகள்",
+      "file": "assets/audio/commercial-phrases/129d93235cbf.mp3",
+      "bytes": 25078,
+      "sha256": "26aba75f09b62493175e822ddb1061f2a8e852940c0a15ed92c411d9bc3911f0",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிலை சிற்பியால் செதுக்கப்பட்டது",
+      "file": "assets/audio/commercial-phrases/0c5f495553e6.mp3",
+      "bytes": 27272,
+      "sha256": "49a4e9bc5307edbd368f768e279ed67f219db5333eb537e874ad301ec258eafe",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சிவப்பு மலர் மலர்ந்தது",
+      "file": "assets/audio/commercial-phrases/934d751b5b02.mp3",
+      "bytes": 21943,
+      "sha256": "615acf111cca51e28e897591488688fecc7a4c4961be43889cf6660e0f9a62f0",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சீவகசிந்தாமணி திருத்தக்கதேவர்",
+      "file": "assets/audio/commercial-phrases/7036b0ae90be.mp3",
+      "bytes": 27585,
+      "sha256": "b07ae25ec62f70172193dcac97674fc6ec261da2e943cb0fad09f74c00cf3598",
+      "seconds": 2.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சுட்டெழுத்து அ இ உ",
+      "file": "assets/audio/commercial-phrases/658f9e07fa75.mp3",
+      "bytes": 26018,
+      "sha256": "385d5b7331de422059f7d4b0562178b724d9c0b789c36412f94278cbacb146a6",
+      "seconds": 2.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சுவருக்கு வெள்ளை அடித்தார் பண்பாகுபெயர்",
+      "file": "assets/audio/commercial-phrases/de48d5ff101b.mp3",
+      "bytes": 31974,
+      "sha256": "c3e96de7455260514bf3b918aa89e109aa12fb21a31820e33a4bd3e12263d62b",
+      "seconds": 2.62,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சூடு கண்ட பூனை அடுப்பங்கரையை நாடாது",
+      "file": "assets/audio/commercial-phrases/e840a46b8d85.mp3",
+      "bytes": 33541,
+      "sha256": "9b671cac732d35f627ed18c26c89c3495b9218ca749146b60e03ae38e4583989",
+      "seconds": 2.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சூழல் மாசடைவதால் நோய்கள் பெருகுகின்றன",
+      "file": "assets/audio/commercial-phrases/e67926877cab.mp3",
+      "bytes": 35422,
+      "sha256": "613c751dc7f893eee9d9181b87f628a8106a063df400f64146133e60aa33e87e",
+      "seconds": 2.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "செய்தான் செய்வித்தான்",
+      "file": "assets/audio/commercial-phrases/9ff2fd8540dc.mp3",
+      "bytes": 20062,
+      "sha256": "f08178434bcb0223baf5cfb86fdc7a5151af3f96f6c1bad0c1df23171a9e0003",
+      "seconds": 1.62,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "செய்யும் தொழிலே தெய்வம்",
+      "file": "assets/audio/commercial-phrases/ba7ac829ad28.mp3",
+      "bytes": 22256,
+      "sha256": "968dc748b3dc86500497e3b41a1aa07a472da1db96d0c4fb3cf5641bb4cf1c6a",
+      "seconds": 1.82,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "செவி ஓசை",
+      "file": "assets/audio/commercial-phrases/420faf0489a0.mp3",
+      "bytes": 12225,
+      "sha256": "65889ad8224e90e866362ad53c1e7920d7aa52dc4fe8141ac4e9b45ce12f03d8",
+      "seconds": 0.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சேரர் வில்",
+      "file": "assets/audio/commercial-phrases/2145dc9ee6e1.mp3",
+      "bytes": 10971,
+      "sha256": "a03e6efcf22c65e65172385e40b5ec5607aff090f3b1e382f904c8da2a7ad6f4",
+      "seconds": 0.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சோறு செயப்படுபொருள்",
+      "file": "assets/audio/commercial-phrases/0b25ce798a37.mp3",
+      "bytes": 20376,
+      "sha256": "1c5ea754dc71e9ce14be2ffc887edce3c033bffa24b4a1f9bb258422dd871640",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சோழர் ஆட்சியில் பொலநறுவை தலைநகரானது",
+      "file": "assets/audio/commercial-phrases/02c285440b2f.mp3",
+      "bytes": 35736,
+      "sha256": "ec66bbdcb1f8fe7981b0b4d496197063ea5f85c8b8b7063f28cff2a19d63411d",
+      "seconds": 2.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "சோழர் புலி",
+      "file": "assets/audio/commercial-phrases/35afc533b4c7.mp3",
+      "bytes": 12539,
+      "sha256": "9660d8483b216642466ec1681c6c1be9a6b83fa09d96c19d4af3a4a77304f05b",
+      "seconds": 1.0,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "ஞாபகம் நினைவு",
+      "file": "assets/audio/commercial-phrases/88b18336dd3e.mp3",
+      "bytes": 18181,
+      "sha256": "490314cca333fa7f53ac75dc0d64bafc1ffe5362b8a76620858234a36a790605",
+      "seconds": 1.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தங்கை பாடினாள் என்பது பெண்பால்",
+      "file": "assets/audio/commercial-phrases/58cf75b19223.mp3",
+      "bytes": 27899,
+      "sha256": "c96579362ca8ef6f04f7b7683f502a7351cecb6b0d763e1c42d2d367a3f3b563",
+      "seconds": 2.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தச்சர் மேசை செய்வார்",
+      "file": "assets/audio/commercial-phrases/2a87b44bf6bc.mp3",
+      "bytes": 20376,
+      "sha256": "9b676f77bd851636617a33b75ee58948667a86978841ade236cf28e3098c9ed5",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தமிழில் பதினெட்டு மெய்யெழுத்துகள் உள்ளன",
+      "file": "assets/audio/commercial-phrases/e9f12a93fe9e.mp3",
+      "bytes": 30093,
+      "sha256": "3f6994a4fa17853abb247492108d35fede89271e7a0f920070631b890aee5969",
+      "seconds": 2.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தமிழில் பன்னிரண்டு உயிரெழுத்துகள் உள்ளன",
+      "file": "assets/audio/commercial-phrases/98d613f03575.mp3",
+      "bytes": 30720,
+      "sha256": "5f274f0c8ba134beebc87c5e18f18fb87d5a60a8a9e7216b1a48bd72f97dbad3",
+      "seconds": 2.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தமிழ் தந்தை",
+      "file": "assets/audio/commercial-phrases/a0f695bc3397.mp3",
+      "bytes": 11598,
+      "sha256": "6eede572b017c4a7ec89b18bfc2fd454cc6f8c813ac57d2f92126c5b037e3685",
+      "seconds": 0.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தமிழ் வாழ்க",
+      "file": "assets/audio/commercial-phrases/d26caf237148.mp3",
+      "bytes": 14106,
+      "sha256": "44c01770be484bbcd140a7cd160ce39a3776017d705623a87559b4e66cc11c69",
+      "seconds": 1.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தமிழ்நாடு இயல்புப்புணர்ச்சி",
+      "file": "assets/audio/commercial-phrases/3686f13cfcd3.mp3",
+      "bytes": 24137,
+      "sha256": "9d16592309a09bd467d3a706c735a8e51cde35e40db223a57d272dfe45c4fab0",
+      "seconds": 1.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தம்பி எழுவாய்",
+      "file": "assets/audio/commercial-phrases/a06baedcea97.mp3",
+      "bytes": 15673,
+      "sha256": "499ea197b948ad3441003d446a85f5f0aac6febd03eae87bbee480d6469a36aa",
+      "seconds": 1.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தம்பி பந்தை உதைத்தான்",
+      "file": "assets/audio/commercial-phrases/aa7fed600e07.mp3",
+      "bytes": 20062,
+      "sha256": "2a8ce756186852883239329af91ae76eb6322a81a00ad2163250fea39dec2d6d",
+      "seconds": 1.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தலைக்கு இரண்டு லட்டு கொடுத்தார்கள்",
+      "file": "assets/audio/commercial-phrases/cd50499e980d.mp3",
+      "bytes": 25391,
+      "sha256": "7e2dbe5072e47aea245b645542e2b0b623532b3f406cedb19c3c567ec6a1e266",
+      "seconds": 2.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தலைக்கு ஒரு பழம் சினையாகுபெயர்",
+      "file": "assets/audio/commercial-phrases/91eb2852be6c.mp3",
+      "bytes": 27585,
+      "sha256": "24d5e7ecb123494036cc28454c24a4722bf2a039899cbf0026e81c19828c0b73",
+      "seconds": 2.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தாத்தா கோடரியால் விறகு வெட்டினார்",
+      "file": "assets/audio/commercial-phrases/151fbb59e863.mp3",
+      "bytes": 27899,
+      "sha256": "cac40d872b68779d634c91bceeab75fd45ec91b038554ca00b14dd4fb01a44ce",
+      "seconds": 2.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தாத்தாவின் தென்னந்தோப்பில் நூறு மரங்கள் உள்ளன",
+      "file": "assets/audio/commercial-phrases/910330ddcf82.mp3",
+      "bytes": 35422,
+      "sha256": "d618f925005f7338bd74bcf78d95597578d4f02559f18bb8769873947ae0813c",
+      "seconds": 2.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தாய்தந்தை உம்மைத்தொகை",
+      "file": "assets/audio/commercial-phrases/4eb178161cb3.mp3",
+      "bytes": 21943,
+      "sha256": "85442c440b226d0bea56e54fda829ecf70d2500005ee21369ef89b049fce9ffa",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தாய்மொழி நம் அடையாளத்தின் வேர்",
+      "file": "assets/audio/commercial-phrases/0529a9d15b48.mp3",
+      "bytes": 27899,
+      "sha256": "5322ea15b012b3f72e0775c15a269b038574d9701bb1d51abe9f290f8364c20c",
+      "seconds": 2.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தாய்மொழி நம் அடையாளம்",
+      "file": "assets/audio/commercial-phrases/d043930e424f.mp3",
+      "bytes": 20689,
+      "sha256": "f45ff71b4e05d33107317373489dae38894f7228b984e7a2ff9b89f7aa5cccba",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தினமும் உடற்பயிற்சி செய்",
+      "file": "assets/audio/commercial-phrases/c686deff0120.mp3",
+      "bytes": 20376,
+      "sha256": "0367d4a5b1ecd79c8c9c6016b2d7054b4d1cb6d659e215495adba6c20b3243d5",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "திருக்குறளை எழுதியவர் திருவள்ளுவர்",
+      "file": "assets/audio/commercial-phrases/9adefeb4e309.mp3",
+      "bytes": 27585,
+      "sha256": "eeca4f949959270b8d6109938d5cdb4348c141f64b1e85c2c21edd231a7c197c",
+      "seconds": 2.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "திருக்குறள் உலகுக்கு வழிகாட்டுகிறது",
+      "file": "assets/audio/commercial-phrases/c8905570d8f8.mp3",
+      "bytes": 29153,
+      "sha256": "35d0f12d27a0b22564f1f131a4e168addda405fc64bf2044434a6562cf24383e",
+      "seconds": 2.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "திருக்குறள் திருவள்ளுவரால் எழுதப்பட்டது",
+      "file": "assets/audio/commercial-phrases/0461b28131c1.mp3",
+      "bytes": 30720,
+      "sha256": "ee49eb61f706a35cf73b3c85229cfddc5c815f81ec5d06a6511a6fdc7649b569",
+      "seconds": 2.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "திருக்குறள் திருவள்ளுவர்",
+      "file": "assets/audio/commercial-phrases/d3064e235e20.mp3",
+      "bytes": 20689,
+      "sha256": "45f9d603accf98edd72246b15f88ccf5d57f67afbf0aa187b3a62fcbd6b3c6e0",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "திருக்குறள் வாழ்க்கைக்கு வழிகாட்டும் நூல்",
+      "file": "assets/audio/commercial-phrases/3f8cf71627fc.mp3",
+      "bytes": 31974,
+      "sha256": "7377bd3057fab6c19ddbb0b20a836653515143f8d594eef54f3aaa1ab4abc321",
+      "seconds": 2.62,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "திருந்தினான் திருத்தினான்",
+      "file": "assets/audio/commercial-phrases/ed68c11bd873.mp3",
+      "bytes": 21629,
+      "sha256": "df94d0866470310864678c51fd04b9d219df42d665a93e8d4b5ca26f214dee46",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "திருமணத்துக்கு உற்றார் உறவினர் வந்தார்கள்",
+      "file": "assets/audio/commercial-phrases/07ff0dbd4f7c.mp3",
+      "bytes": 33228,
+      "sha256": "54fe2941c8a492db77487b62fc252b6de7be172d5e795cc43e7e3946c9088633",
+      "seconds": 2.72,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "துன்பத்தில் நண்பன் கைகொடுத்தான்",
+      "file": "assets/audio/commercial-phrases/4f97587a6e13.mp3",
+      "bytes": 25078,
+      "sha256": "388fa2f90ab6df4604ca4822161c036328480c64094e78dea443c861d2e104ea",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தெங்கு தென்னை",
+      "file": "assets/audio/commercial-phrases/5176ac996b28.mp3",
+      "bytes": 15673,
+      "sha256": "6db6a6af05b053eed013543d29698aa42025f3810f13ab2819e6884007064feb",
+      "seconds": 1.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தென்னையில் தேங்காய்கள் குலைகுலையாகத் தொங்கின",
+      "file": "assets/audio/commercial-phrases/c347277c9b95.mp3",
+      "bytes": 35736,
+      "sha256": "190f53973fa8a9e011d0b78f351b889cfb41970780a86c7b9e52371734e15b9d",
+      "seconds": 2.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தென்புலத்தார் தெய்வம் விருந்தொக்கல் தானென்றாங்கு ஐம்புலத்தாறு ஓம்பல் தலை",
+      "file": "assets/audio/commercial-phrases/cd6db87d47a6.mp3",
+      "bytes": 57992,
+      "sha256": "981823e9a31e70304d17d1d3d180a643b4785486e371a63ef3343d242bc01741",
+      "seconds": 4.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தென்றல் தெற்கு",
+      "file": "assets/audio/commercial-phrases/ed479150b8c8.mp3",
+      "bytes": 15360,
+      "sha256": "08189e99f2e1bf8f4add6876f24da8120796e9c3fb8a0f162cedfb3537826de4",
+      "seconds": 1.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தெருவோரம் தோன்றற்புணர்ச்சி",
+      "file": "assets/audio/commercial-phrases/64b0ec80d0bc.mp3",
+      "bytes": 23510,
+      "sha256": "6b471c5785ebb8e2ded88d4b12ebfe95b21ae0f2123d25b8f46447dde33d6a17",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தேன் போல இனிய மொழி",
+      "file": "assets/audio/commercial-phrases/39bc05176e25.mp3",
+      "bytes": 20689,
+      "sha256": "cdb68bd5540b8bba5c7af9b0805f47bef5b58d5fc51164ccbe6d18ce5145fc1e",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தேன்மொழி மொழித்தேன்",
+      "file": "assets/audio/commercial-phrases/289ce7cc8c20.mp3",
+      "bytes": 20062,
+      "sha256": "1d15bc26169ef6a50c60a861a93a89b9db8b3b4eec37679f2d6969fd92a6e1ea",
+      "seconds": 1.62,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தொல்காப்பியம் ஓர் இலக்கண நூல்",
+      "file": "assets/audio/commercial-phrases/6617f24ac611.mp3",
+      "bytes": 25078,
+      "sha256": "b5469f8f9e5f067a2c939082b16756eb8f73316bb3a323511a0f9d4ac61e7b57",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தோட்டத்தில் பல பூக்கள் உள்ளன",
+      "file": "assets/audio/commercial-phrases/ac7c01dcde3c.mp3",
+      "bytes": 25391,
+      "sha256": "81e0fa37c84cf7b07c7d0105085d5a3eb7dfa8bee652bc5962ad952a19789a75",
+      "seconds": 2.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "தோழன் தோழி",
+      "file": "assets/audio/commercial-phrases/cd2adeb3bb7c.mp3",
+      "bytes": 15047,
+      "sha256": "daca691f535963c6d84056b4421722503547f8a721a0a86e2f74a3ae492b1dd1",
+      "seconds": 1.22,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நடந்தான் நடத்தினான்",
+      "file": "assets/audio/commercial-phrases/2c2a69f48140.mp3",
+      "bytes": 22883,
+      "sha256": "0af78251619c44b4c351caa3626c7232df373d80a8263cd4fba4ee5eb83f4f29",
+      "seconds": 1.86,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நடந்தான் நடப்பித்தான்",
+      "file": "assets/audio/commercial-phrases/5a6cea04ca46.mp3",
+      "bytes": 20062,
+      "sha256": "08a0240437885963c9c7cd03d8b2abfc7693246eb6d8956a00e4e915a69180b4",
+      "seconds": 1.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நண்டு நாலறிவு",
+      "file": "assets/audio/commercial-phrases/9830c962dd31.mp3",
+      "bytes": 19122,
+      "sha256": "515ff18e5ed7185659a09f18d631807ea14b8067f6ae491995449db6f46064ce",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நத்தை ஈரறிவு",
+      "file": "assets/audio/commercial-phrases/5f7abfcf28b1.mp3",
+      "bytes": 18495,
+      "sha256": "371fe9438feb7885538203b60bd8240b88bf6b92909f41b45fc3f76754505d91",
+      "seconds": 1.5,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நனி என்பது ஓர் உரிச்சொல்",
+      "file": "assets/audio/commercial-phrases/3b8444e7f3af.mp3",
+      "bytes": 24137,
+      "sha256": "ff60561fc0e81f86074f9fd29263e47e8762de935106e4af88e7dc7e1e03490e",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நம் அணிக்கு வெற்றி கிடைத்தது",
+      "file": "assets/audio/commercial-phrases/21e44afc6074.mp3",
+      "bytes": 22883,
+      "sha256": "0e734b40c3669e94e640a1bf6e9cd529bcfe06ac4a12eccb7fad5157f1b16585",
+      "seconds": 1.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாகதீபம் இலங்கையின் வடபகுதி",
+      "file": "assets/audio/commercial-phrases/aed3820274ec.mp3",
+      "bytes": 29780,
+      "sha256": "47a94419f7a33f7dab2efd05bb30c769c2301edef0e6296a47bfacf1f1c62086",
+      "seconds": 2.44,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாங்கள் என்பது தன்மைப் பன்மை",
+      "file": "assets/audio/commercial-phrases/6d9b66a368e1.mp3",
+      "bytes": 29153,
+      "sha256": "84aa321b1ccbde41d8a68275d31043c7d23938f09897748edade20ee61087f49",
+      "seconds": 2.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாங்கள் கடற்கரைக்குச் சுற்றுலா சென்றோம்",
+      "file": "assets/audio/commercial-phrases/e73825446d94.mp3",
+      "bytes": 28839,
+      "sha256": "367f3b39848ff6c3c70affa060f72ae0a4f73b03023184d80cb3f99caaa7005d",
+      "seconds": 2.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாங்கள் சுற்றுலா சென்றோம்",
+      "file": "assets/audio/commercial-phrases/5d5d7e70bfa4.mp3",
+      "bytes": 19122,
+      "sha256": "be48555a1a667444ede85ae92625caad5e301fa038ef8953ea4013770c97a4fd",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாங்கள் சூரியனுக்கு நன்றி சொல்கிறோம்",
+      "file": "assets/audio/commercial-phrases/4da8e767cf88.mp3",
+      "bytes": 27585,
+      "sha256": "e4d29d4bb211974f5bb6e1dfa9da1338caf035aad09ed8e7798272f002394fcf",
+      "seconds": 2.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாங்கள் சென்றோம்",
+      "file": "assets/audio/commercial-phrases/19779742c478.mp3",
+      "bytes": 14420,
+      "sha256": "b7e323cae193ff3862428a78c6fd43557308ba38044004e19f14614f8615a91f",
+      "seconds": 1.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாங்கள் பூங்காவில் விளையாடுகிறோம்",
+      "file": "assets/audio/commercial-phrases/7d55a2d725e3.mp3",
+      "bytes": 25391,
+      "sha256": "1e3293dd1cbe3b551201a0c52c56e2af451be66d2a41fae88584fbd4b44eb86a",
+      "seconds": 2.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாங்கள் பொங்கல் விழாவைக் கொண்டாடினோம்",
+      "file": "assets/audio/commercial-phrases/b4746a6a8e87.mp3",
+      "bytes": 27585,
+      "sha256": "3e0a96290bc7b694442e05224cbffd5bd0b2dbfc83b0a412dcc40e86d69abff9",
+      "seconds": 2.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாடு நெடில்தொடர்",
+      "file": "assets/audio/commercial-phrases/498321176af9.mp3",
+      "bytes": 18181,
+      "sha256": "c6e97ad2f5c86eb6c6dc1d5e990cfb94618dc09e5891a127ae93bb23f04f9025",
+      "seconds": 1.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் அம்மாவுக்குப் பூ கொடுத்தேன்",
+      "file": "assets/audio/commercial-phrases/ae53436ef6a5.mp3",
+      "bytes": 23197,
+      "sha256": "05f4ee6cb4477b07c331a994f51b5d9c7cd1e8b77f0202bfd6319931b0551b9c",
+      "seconds": 1.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் அம்மாவுடன் கடைக்குச் சென்றேன்",
+      "file": "assets/audio/commercial-phrases/5be7828ff2cd.mp3",
+      "bytes": 24451,
+      "sha256": "6f0ee373822e34b170b0b3b7d87f03076612597486d007e0b93258f78e64a648",
+      "seconds": 2.0,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் எழுதுகிறேன்",
+      "file": "assets/audio/commercial-phrases/4eb7a9d5a9d8.mp3",
+      "bytes": 15987,
+      "sha256": "e96451ae2a9c4e00bc39b8b69ab7adbce523ce816afd8be0877b80531928a94d",
+      "seconds": 1.3,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் ஒரு கனவு கண்டேன்",
+      "file": "assets/audio/commercial-phrases/a72b7ef42e0c.mp3",
+      "bytes": 16300,
+      "sha256": "b57e0d1c65777c60ff21d2128dcfd5a45428d09c5d499cb9ca11ba7e0a252c31",
+      "seconds": 1.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் கண்ட காட்சி அழகானது",
+      "file": "assets/audio/commercial-phrases/422bd8549341.mp3",
+      "bytes": 26645,
+      "sha256": "06a55cbe051518ee81187c89025f9d9fe363c812c0f24f264218152036de13fb",
+      "seconds": 2.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் குடை எடுத்தேன்",
+      "file": "assets/audio/commercial-phrases/3e2addcac6fa.mp3",
+      "bytes": 15673,
+      "sha256": "c750e341f758d7d022d7b2d5ff5d1f593261344c33c40cb4b5f987819875b976",
+      "seconds": 1.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் சென்றாய் இடவழு",
+      "file": "assets/audio/commercial-phrases/34d197aa61d9.mp3",
+      "bytes": 21629,
+      "sha256": "8609a596d76037e00721de7eb669c4681d51a8a38a85c69b45d341f6937089b7",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் தன்மை",
+      "file": "assets/audio/commercial-phrases/a62e14b02cdd.mp3",
+      "bytes": 15047,
+      "sha256": "0550996a67e5615ed1af048190a9dc28bd0e721d51d6d2fe0a73a1c91b3ec957",
+      "seconds": 1.22,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் தினமும் தமிழ் படிக்கிறேன்",
+      "file": "assets/audio/commercial-phrases/795bb519b4e1.mp3",
+      "bytes": 20689,
+      "sha256": "38854ad3c01064bc20623ddf11286c77c4c602bce6f42f46d7e2b47c9b5dfb6a",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் நேற்று ஒரு கனவு கண்டேன்",
+      "file": "assets/audio/commercial-phrases/13380685c318.mp3",
+      "bytes": 24137,
+      "sha256": "171917bbd6dda2f634ccd66001505b4b05b7770d298c436982c704e7dec972d4",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் பள்ளிக்குச் செல்கிறேன்",
+      "file": "assets/audio/commercial-phrases/e34c2b54669e.mp3",
+      "bytes": 17868,
+      "sha256": "71bd98d2177bd37d649ff370849ab33d8f84a7e076b894b848ec7ec7272bc661",
+      "seconds": 1.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் வந்தேன்",
+      "file": "assets/audio/commercial-phrases/e0175d9dfd0d.mp3",
+      "bytes": 11912,
+      "sha256": "0dfaa9d00a01f72bd8461e08605e4815a78a7cbacff16ed612444651c8799405",
+      "seconds": 0.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நான் வேகமாக ஓடினேன் ஆனால் தோற்றேன்",
+      "file": "assets/audio/commercial-phrases/447c6b468650.mp3",
+      "bytes": 32601,
+      "sha256": "48117f51b6e29a82c78835d02ed4fb5ed3cdce5562f7e9fdb0c9c88b49f320e9",
+      "seconds": 2.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாம் இயற்கையைப் பாதுகாக்க வேண்டும்",
+      "file": "assets/audio/commercial-phrases/3833a21874d8.mp3",
+      "bytes": 26018,
+      "sha256": "4248f01065a0722649399157f8300b5410cbd4d4e444058de331e2c14d4e3fbf",
+      "seconds": 2.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாய் வேகமாக ஓடுகிறது",
+      "file": "assets/audio/commercial-phrases/21e43e87bf78.mp3",
+      "bytes": 25391,
+      "sha256": "509ba4133e49a8360fe4cf6596101382e7f814c15b4efe59d639ad614d7a0b5c",
+      "seconds": 2.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாரை வானில் பறந்தது",
+      "file": "assets/audio/commercial-phrases/8a21e97289ca.mp3",
+      "bytes": 21943,
+      "sha256": "fb7872a82c11cf1308aa9cc60fbd2d0006e0a8a9f1b7e8a4c3d07cf0e7902b85",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாளை என் பிறந்தநாள்",
+      "file": "assets/audio/commercial-phrases/fbed8852d56f.mp3",
+      "bytes": 19435,
+      "sha256": "980505382afb56e6a4d683cf657c29f916cf938d1c81bb9adb3a369c4a21865c",
+      "seconds": 1.58,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாளை நாங்கள் பூங்காவுக்குச் செல்வோம்",
+      "file": "assets/audio/commercial-phrases/37adf273376a.mp3",
+      "bytes": 26958,
+      "sha256": "b8b5a01e29f781df6c481668eb4eb9d5c90a9746f7bb22276aabd3bc1948d225",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாளை நான் பாட்டி வீட்டுக்குப் போவேன்",
+      "file": "assets/audio/commercial-phrases/333e2089a114.mp3",
+      "bytes": 26958,
+      "sha256": "ba9793704c5d685f64e65bef9b4baa3d71f814a29f4a2ef2aea4bc5e97edfae5",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நாளை வந்தேன் காலவழு",
+      "file": "assets/audio/commercial-phrases/9d78d9b389bc.mp3",
+      "bytes": 22883,
+      "sha256": "eb52e3628794c8b23e0df215d7eee72e5ac06f1b3d393902b7bfa97b2c266312",
+      "seconds": 1.86,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நிறைகுடம் தளும்பாது",
+      "file": "assets/audio/commercial-phrases/1166f918f355.mp3",
+      "bytes": 19435,
+      "sha256": "cdd37430e75554cf7f885b403cec8485e77233a34cfd8cd618f527994faaf0fb",
+      "seconds": 1.58,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நிற்கின்றன நில்",
+      "file": "assets/audio/commercial-phrases/7d41a7a17075.mp3",
+      "bytes": 16614,
+      "sha256": "2b1878db41a7d8edb503e73a97c869273eaf77f03d1e373dad246d2460166068",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நிலவு போல ஒளிரும் முகம்",
+      "file": "assets/audio/commercial-phrases/1c5c08330c32.mp3",
+      "bytes": 22883,
+      "sha256": "41486c22ea38a2701c77ee27988bfe14e869ee80ac85c9c937a0ca40e44a99f6",
+      "seconds": 1.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நில் நின்றான்",
+      "file": "assets/audio/commercial-phrases/ac0fcb33624f.mp3",
+      "bytes": 14733,
+      "sha256": "e32e10c04ae212f664edd83450c33169909609da9325ba452096d0d305fc7c41",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீ எங்கே போகிறாய்",
+      "file": "assets/audio/commercial-phrases/90a17a91922b.mp3",
+      "bytes": 14733,
+      "sha256": "a5ef66ba07df0d4df9dae7ca0e65e8f0c35353292a6e09ad3a2827cb4b7df027",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீ எங்கே போகிறாய் வினாச் சொல்லியம்",
+      "file": "assets/audio/commercial-phrases/96d19d0cb810.mp3",
+      "bytes": 24137,
+      "sha256": "90ab7347810702139bafb7579fc176ac5234fd7e9425e22b85b1f907c3924ab6",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீ என்பது முன்னிலை",
+      "file": "assets/audio/commercial-phrases/35f54610dc81.mp3",
+      "bytes": 20689,
+      "sha256": "d5d18a9d3f9d9ff693c4284f4edfd25eeb575cebc164f1ccec5f72bc524a09be",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீ எப்போது ஊருக்குத் திரும்புவாய்",
+      "file": "assets/audio/commercial-phrases/cf4477e72e26.mp3",
+      "bytes": 23510,
+      "sha256": "28329dd2474d92e22be36d125dd50d6e1aabf0444b0a619275c745f99ebdc095",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீ எழுதுகிறாய்",
+      "file": "assets/audio/commercial-phrases/96e63241ddfd.mp3",
+      "bytes": 14106,
+      "sha256": "7191e58d0ec30d6724eee6539114e6c57a3fa1429f1ed434743801929932a79d",
+      "seconds": 1.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீ ஏன் அழுகிறாய்",
+      "file": "assets/audio/commercial-phrases/e0a11dc9bc06.mp3",
+      "bytes": 14733,
+      "sha256": "e3381e0bf206e47b581b8722e3497aa6152de8e8f8da2ac62bba0d59ba87369e",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீ செதுக்கினாய்",
+      "file": "assets/audio/commercial-phrases/a9760b1a31da.mp3",
+      "bytes": 13793,
+      "sha256": "76d385a02cbdc2c43f45c3f05671ef229b1bd7eb1742cc6ccd3b77a8feda765e",
+      "seconds": 1.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீங்கள் எப்போது வந்தீர்கள்",
+      "file": "assets/audio/commercial-phrases/46e12906cc2c.mp3",
+      "bytes": 20689,
+      "sha256": "dfd7918ea9bdcd0b74c0829da32cab87f0409100d17c43f070a22184121e393a",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீங்கள் செதுக்கினீர்கள்",
+      "file": "assets/audio/commercial-phrases/bcc7ddca8b0b.mp3",
+      "bytes": 18181,
+      "sha256": "be332fde3f12c1e999cf6152a7ff7334b826bc11b96826bd6ee52164f28a238a",
+      "seconds": 1.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீங்கள் சென்றீர்கள்",
+      "file": "assets/audio/commercial-phrases/432d8e6fddde.mp3",
+      "bytes": 16927,
+      "sha256": "2af14252844d9052dbe254f0ea0c0fda6fec5edbf71ce1c675af773a9752e577",
+      "seconds": 1.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நீங்கள் முன்னிலை",
+      "file": "assets/audio/commercial-phrases/cede551a782d.mp3",
+      "bytes": 17868,
+      "sha256": "b7977ba0c480f94d00d0a95b97970405abd822c2ac7a3bf979f71de5940f1f6b",
+      "seconds": 1.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நூல் பெயர்ச்சொல்",
+      "file": "assets/audio/commercial-phrases/392e9e43b7ae.mp3",
+      "bytes": 14420,
+      "sha256": "e8f6a093fc3748013197ace3d7de33c898545146ff1bd2389c638e7f7a279f10",
+      "seconds": 1.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நெகிழிப் பைகளைத் தவிர்ப்போம்",
+      "file": "assets/audio/commercial-phrases/271fc984b116.mp3",
+      "bytes": 21629,
+      "sha256": "c879e6bd36f7bb930bad245cf24cf3e96344e3e2abd1e09139aeda7d70b03eec",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நெசவாளர் துணி நெய்வார்",
+      "file": "assets/audio/commercial-phrases/bf0835f51ba0.mp3",
+      "bytes": 21943,
+      "sha256": "3eb8f48658e0aecc534e024321ad54ced383d33d8dde2aee861ecdd022679482",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நெடில் இரண்டு மாத்திரை அளவு ஒலிக்கும்",
+      "file": "assets/audio/commercial-phrases/75ad0e4e8d8b.mp3",
+      "bytes": 27272,
+      "sha256": "8cd4111dd7e8786b891afdf711e850e65121229060089e11d2fcd7dadb1aaaa2",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நெய்தல் கடல்",
+      "file": "assets/audio/commercial-phrases/2c4478a9ab8e.mp3",
+      "bytes": 12852,
+      "sha256": "242a0c79531de9919caf8bf050fc3263005fb7582c889ee66b5fb72edad9f626",
+      "seconds": 1.02,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நெல் உழவர்களால் விளைவிக்கப்பட்டது",
+      "file": "assets/audio/commercial-phrases/8901a2f19703.mp3",
+      "bytes": 27272,
+      "sha256": "757a7da74e75f6e92b3644f83fd3c65b93fbca291679d01feef68bf6e148372d",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நேற்று அவள் பள்ளிக்கு வந்தாள்",
+      "file": "assets/audio/commercial-phrases/84227b245359.mp3",
+      "bytes": 24137,
+      "sha256": "5b38fbaa61dcb0c1e165e672394f4e73aebe98765a592b764611bdf0156c5478",
+      "seconds": 1.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நேற்று நான் பாடினேன்",
+      "file": "assets/audio/commercial-phrases/a73db12f51ab.mp3",
+      "bytes": 19122,
+      "sha256": "65e9a7bf31c1724960c3d43f4ba1d17523f4fea277d3d6acae14612d8af42fa7",
+      "seconds": 1.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நேற்று நீங்கள் எங்கே விளையாடினீர்கள்",
+      "file": "assets/audio/commercial-phrases/51bbb0fe3506.mp3",
+      "bytes": 26018,
+      "sha256": "2ad8ba12b7b64ef3a4b84a2b2576fb26357bfdcee89a78de7b7d50b37ebeef4f",
+      "seconds": 2.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "நேற்று மழை பெய்தது",
+      "file": "assets/audio/commercial-phrases/a750ff929def.mp3",
+      "bytes": 19749,
+      "sha256": "fba2f693319fb69c1f7a0477cdba2c54bf7b5de45b90883bbb2c046adaf44119",
+      "seconds": 1.6,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பகல் இரவு",
+      "file": "assets/audio/commercial-phrases/4435892b56c9.mp3",
+      "bytes": 15047,
+      "sha256": "7f2ed4f5dbd89dfcbef0f437d4c117723f159c326bfc18c0b339f8032448b17f",
+      "seconds": 1.22,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பகுதி ஓடு",
+      "file": "assets/audio/commercial-phrases/48e12c8a2927.mp3",
+      "bytes": 16300,
+      "sha256": "c2a19f1e1d9ee0076133c5aa492f07c0b6c026fb01a24a7e2ed17989511516f0",
+      "seconds": 1.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பசு அஃறிணையைச் சேர்ந்தது",
+      "file": "assets/audio/commercial-phrases/b089e879cd34.mp3",
+      "bytes": 24451,
+      "sha256": "ab01c0fdca4887fd51ecea494e1b719d23d4cc3658fa47f3de01418c803180fb",
+      "seconds": 2.0,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பசு கத்தினாள் திணைவழு",
+      "file": "assets/audio/commercial-phrases/29a052018a29.mp3",
+      "bytes": 22883,
+      "sha256": "731019e0a74b1392b331349e1f33c0ad0cd7eed36f991ccfb66e1b87867a7660",
+      "seconds": 1.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பசு கன்று",
+      "file": "assets/audio/commercial-phrases/cedabd586f78.mp3",
+      "bytes": 10971,
+      "sha256": "c96fa87d0977d1d7b25edb27b538101b8c84b6293e8aa02549cbba0e95c0a5bd",
+      "seconds": 0.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பசுக்கள் புல் மேய்ந்தன",
+      "file": "assets/audio/commercial-phrases/ccd22f660208.mp3",
+      "bytes": 20376,
+      "sha256": "ed32d6c73283439758d7057e70eaae5601d0883aeaa9ea85fd5644271386df61",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பஞ்சு மென்தொடர்",
+      "file": "assets/audio/commercial-phrases/8908ad861742.mp3",
+      "bytes": 16300,
+      "sha256": "784f1961a74cc6ca137cb1a25286e1183df7ce0a97f31a188041873d32c09af6",
+      "seconds": 1.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "படித்தான் படிப்பித்தான்",
+      "file": "assets/audio/commercial-phrases/02d9f7f948a1.mp3",
+      "bytes": 20062,
+      "sha256": "e9ad4128d8f635f1c08115a18291658d65a68e432677f9036894f88212dd9f1b",
+      "seconds": 1.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பட்டம் வட்டம்",
+      "file": "assets/audio/commercial-phrases/2439356be162.mp3",
+      "bytes": 14733,
+      "sha256": "1ec6b9e2602ce2937fc35cb80492176e41e615d96b3c832c176b87a509d3f7a6",
+      "seconds": 1.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பட்டம் விடு",
+      "file": "assets/audio/commercial-phrases/0ee441f54fac.mp3",
+      "bytes": 10031,
+      "sha256": "c8b37160eb95d901a86138d9523cf9470b606c29a8c9ec9f2882166191ee63ac",
+      "seconds": 0.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பட்டிமன்றத்தில் இரண்டு அணிகள் பேசும்",
+      "file": "assets/audio/commercial-phrases/c14fa50466fa.mp3",
+      "bytes": 28839,
+      "sha256": "695169158771ee822c671d88e1939e2f2c5b509ffc78c0f072cf43bc41b87e3b",
+      "seconds": 2.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பண்டாரவன்னியன் வன்னி",
+      "file": "assets/audio/commercial-phrases/76cd8330ad12.mp3",
+      "bytes": 21002,
+      "sha256": "60b20e0065ae59af5dff25ca5792948dfcdea9846ff758439da78f0f4de20876",
+      "seconds": 1.7,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பண்டாரவன்னியன் வன்னியின் வீரத் தலைவன்",
+      "file": "assets/audio/commercial-phrases/0be21677d96b.mp3",
+      "bytes": 33228,
+      "sha256": "d1b88a1b78403194d21f73f20f935460b8065b79bac376af52ceddb817f82d0f",
+      "seconds": 2.72,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பண்பாடு ஓர் இனத்தின் அடையாளம்",
+      "file": "assets/audio/commercial-phrases/9512c5166b47.mp3",
+      "bytes": 26645,
+      "sha256": "73ff6057deb63fca0d0ec24e6cb40785163ce5207045cca277767d88519d4b58",
+      "seconds": 2.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பண்புத்தொகை வெண்ணிலா",
+      "file": "assets/audio/commercial-phrases/ed91454c8ac2.mp3",
+      "bytes": 21002,
+      "sha256": "8610bd70c4c1a2bc0cb41731d592c4f9eb1b72f4bc9d5ca8fea8d416892c0767",
+      "seconds": 1.72,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பந்து மென்றொடர்",
+      "file": "assets/audio/commercial-phrases/ddf547451dcc.mp3",
+      "bytes": 16300,
+      "sha256": "de1ecff32018ef3ec1b85dbe7693ce19c7326b2f086471d35510cd7894330c98",
+      "seconds": 1.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பந்தை செயப்படுபொருள்",
+      "file": "assets/audio/commercial-phrases/30a427f82e48.mp3",
+      "bytes": 18808,
+      "sha256": "9e3f57e232de3c9273828eabdf45e201cfac546a4c07ae53a07506c78f732b53",
+      "seconds": 1.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பறந்தன பலவின்பால்",
+      "file": "assets/audio/commercial-phrases/ca3a59f09759.mp3",
+      "bytes": 19435,
+      "sha256": "61c6812b87af5a56044972a587df94c70aabf5c8c363abeea6e52d61eac1f503",
+      "seconds": 1.58,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பறவை தன் குஞ்சுக்கு இரை கொடுத்தது",
+      "file": "assets/audio/commercial-phrases/340379a7ca72.mp3",
+      "bytes": 29153,
+      "sha256": "a32bc7095fc1b26ee4693104e0f7c62c54337e5b906455c4d1a55e81195f5590",
+      "seconds": 2.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பறவை வானத்தில் பறக்கிறது",
+      "file": "assets/audio/commercial-phrases/cc85e7a4f3b4.mp3",
+      "bytes": 26018,
+      "sha256": "fc62f32c0ad5fce1209754a1a18c8d0e7f9502b9285153f6dfa3a2eaf9847a71",
+      "seconds": 2.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பறவைகள் கூட்டங்கூட்டமாகப் பறந்தன",
+      "file": "assets/audio/commercial-phrases/da37b4a7f36b.mp3",
+      "bytes": 30093,
+      "sha256": "799232a25bfee89e454ef168f9cc51dc88f0eece60408af6e78246f341543c85",
+      "seconds": 2.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பற்பொடி திரிதற்புணர்ச்சி",
+      "file": "assets/audio/commercial-phrases/535451554df4.mp3",
+      "bytes": 22883,
+      "sha256": "af79355b1501ccefe2df2c27be0e19e3eb99d52ae3de383f4bcc44042c44aaec",
+      "seconds": 1.86,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பல தமிழர்கள் கப்பலில் புதிய நாடுகளுக்குச் சென்றார்கள்",
+      "file": "assets/audio/commercial-phrases/0560e7320379.mp3",
+      "bytes": 39811,
+      "sha256": "f7f216e8d7a37007819fd4d78f578c14a931b369ac3356242886b8571a3d0d06",
+      "seconds": 3.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பழனம் வயல்",
+      "file": "assets/audio/commercial-phrases/09aa4e43cae6.mp3",
+      "bytes": 15673,
+      "sha256": "75673c7cd44067157c7ee45d78847e520f574930da14887c16e2a7da7e1fac43",
+      "seconds": 1.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பழுக்காத பழம் புளிக்கும்",
+      "file": "assets/audio/commercial-phrases/d69d7ba1700a.mp3",
+      "bytes": 21943,
+      "sha256": "1c22825f47adfbadaf880006bcae35e9deaeb86608bcb4aa50abc08d9a244bf1",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பவளவாய் வாய்ப்பவளம்",
+      "file": "assets/audio/commercial-phrases/51dbb3a15b99.mp3",
+      "bytes": 20689,
+      "sha256": "107b4287a4b4ea69a03cbf18375d8a555a27aaf48b00a06d9a933b62fe4d4b21",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாகற்காய் கசக்கும்",
+      "file": "assets/audio/commercial-phrases/531dd845bdcb.mp3",
+      "bytes": 18808,
+      "sha256": "bd84e1239c6081d2e4cae8d4b8a602db2c6bb0e6dc9c837d27b3db75a35398f5",
+      "seconds": 1.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாக்கு வன்தொடர்",
+      "file": "assets/audio/commercial-phrases/4ce630aca746.mp3",
+      "bytes": 16927,
+      "sha256": "2946e7caef0d3c13c0818274eac5de693dd999ef0663e13640d7014c46f11912",
+      "seconds": 1.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாடம் படித்தவன் பரிசு பெற்றான்",
+      "file": "assets/audio/commercial-phrases/b30337f94bd2.mp3",
+      "bytes": 25078,
+      "sha256": "c7b56d493c59e9853e6181f24770bd16b5c4a6de88e77cf82fe5426c9a3674f7",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாடம் படித்து விளையாடினான்",
+      "file": "assets/audio/commercial-phrases/81f09a184bcd.mp3",
+      "bytes": 21002,
+      "sha256": "761ccd628cd41afa0d228edb51010b5766c2b31f3b1c22c35e3c58608eeb83a2",
+      "seconds": 1.7,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாடல் செயப்படுபொருள்",
+      "file": "assets/audio/commercial-phrases/bf63fb93f819.mp3",
+      "bytes": 20062,
+      "sha256": "30d83359d69389beb0a76bd3ca3fc375ec0032afde8726330ecdee4d137dbc6b",
+      "seconds": 1.62,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாடல் மாணவர்களால் பாடப்பட்டது",
+      "file": "assets/audio/commercial-phrases/aeb01a62e738.mp3",
+      "bytes": 28212,
+      "sha256": "54d6303e6671ab07942d82f7a9cd2fc0958069ea70eaa3573de8042a047debde",
+      "seconds": 2.3,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாடினான் பயனிலை",
+      "file": "assets/audio/commercial-phrases/90c65f294c76.mp3",
+      "bytes": 18808,
+      "sha256": "0ee611edebf76848e775b8ab4bd3511da8fc2b1459b4052a9aa74643451338ce",
+      "seconds": 1.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாடினாள் பெண்பால்",
+      "file": "assets/audio/commercial-phrases/d2e35fc8c8cf.mp3",
+      "bytes": 17241,
+      "sha256": "bbaff64076d034481c17c6085162b9a868228031952ae72d350889a7abdfb4ac",
+      "seconds": 1.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாடு பகுதி",
+      "file": "assets/audio/commercial-phrases/35bda5587409.mp3",
+      "bytes": 13793,
+      "sha256": "dc4fbd0e072126b4ba3d7904ccb3f4d615cefa20881b0eef124ea7d6943a6a14",
+      "seconds": 1.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாட்டு பாடு",
+      "file": "assets/audio/commercial-phrases/173ed7709aeb.mp3",
+      "bytes": 10971,
+      "sha256": "bac096a30c00a3e735f740df6d2d443fdd6bd54de3b97661dac6be29918865b9",
+      "seconds": 0.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாட்டு வன்றொடர்",
+      "file": "assets/audio/commercial-phrases/4b2bd6bb7e5e.mp3",
+      "bytes": 16614,
+      "sha256": "6632dfda319a4cc18403cd07010a49474dd91f178660117843739b862c722947",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பாண்டியர் மீன்",
+      "file": "assets/audio/commercial-phrases/12e2f7549363.mp3",
+      "bytes": 14106,
+      "sha256": "26dbfb4323f4e1b32d0f5da8540620659274d4c642af789d0a63fd5e356180f2",
+      "seconds": 1.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பானையில் பொங்கல் பொங்குகிறது",
+      "file": "assets/audio/commercial-phrases/71aee668dce1.mp3",
+      "bytes": 25705,
+      "sha256": "6e8516e9bb62b33b248f527200a0853ce4d1c0cb029c5b2ed8516303fa7472bc",
+      "seconds": 2.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பார்த்துப் பார்த்து",
+      "file": "assets/audio/commercial-phrases/b549e8649d16.mp3",
+      "bytes": 12852,
+      "sha256": "c88118ac71ecd4199f6640d73e26e8b677ca123e87d2b534637b6e56e42fb32a",
+      "seconds": 1.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பால் வெள்ளை நிறம்",
+      "file": "assets/audio/commercial-phrases/9dca716d7854.mp3",
+      "bytes": 16927,
+      "sha256": "5f5a36fb575c48ad4fd5dcb6606cdee7a6fb1ad804e37ceae319ee16252e14ff",
+      "seconds": 1.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பிரயாணம் பயணம்",
+      "file": "assets/audio/commercial-phrases/bfa2f348f1c8.mp3",
+      "bytes": 16614,
+      "sha256": "a89d8425b22063103387da67b37910e5e3f6c8c7139fb28ff5b6b19d7c6ca06e",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "புகழ் என்பதன் எதிர்ச்சொல் இகழ்",
+      "file": "assets/audio/commercial-phrases/3b633783b853.mp3",
+      "bytes": 27899,
+      "sha256": "5f5d8e4a27ecd65f7ac474b9e28ada006c3f23de4adf010b570ab4f7e5823a8e",
+      "seconds": 2.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "புதிய நூலகம் ஊர்த்தலைவரால் திறக்கப்பட்டது",
+      "file": "assets/audio/commercial-phrases/8713bde3703e.mp3",
+      "bytes": 35422,
+      "sha256": "fa9c279302a500582be3c666e86f702863aa90c42dddc4fd50074e5a7957a91f",
+      "seconds": 2.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "புத்தகம் படி",
+      "file": "assets/audio/commercial-phrases/95ed5a6a30f4.mp3",
+      "bytes": 10658,
+      "sha256": "21c9385f4f6b4ac7dc6755347418b48bcdf6b8163e8a2482fe9fa50fc8fa08b4",
+      "seconds": 0.86,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "புத்தகம் பொருட்பெயர்",
+      "file": "assets/audio/commercial-phrases/111e75224cf9.mp3",
+      "bytes": 18495,
+      "sha256": "af595a0867961a26638dab336432166ed641a3b0445de1ad79ac3cb024ea53e6",
+      "seconds": 1.5,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "புலவர் வறுமையில் வாடினார்",
+      "file": "assets/audio/commercial-phrases/9ab474fc28fd.mp3",
+      "bytes": 21943,
+      "sha256": "9adadd57d2e58da73847200b524c0245f3c525cd1744f738245399ddde925c4e",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "புல் ஓரறிவு",
+      "file": "assets/audio/commercial-phrases/afd71c6f5070.mp3",
+      "bytes": 14106,
+      "sha256": "ede88c62c221e9cb7c594d69ad98fab14365a70c2b56851e9c9bf81d85905e5e",
+      "seconds": 1.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பூனை பாலைக் குடித்தது",
+      "file": "assets/audio/commercial-phrases/dab29a741c7f.mp3",
+      "bytes": 19749,
+      "sha256": "426247671e1ede2604cc195eaa46da8d77393258a297533226d57cced78082d9",
+      "seconds": 1.6,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பூனைகள் பால் குடித்தன அவை தூங்கின",
+      "file": "assets/audio/commercial-phrases/788556be4c12.mp3",
+      "bytes": 34482,
+      "sha256": "0d6c7aa69e939e50dca536f36378345c5f0ca7cdbaccc22a8f27f0d1a42a1adf",
+      "seconds": 2.84,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பூவின் மணம் இனிமையானது",
+      "file": "assets/audio/commercial-phrases/d982f1fb5e9b.mp3",
+      "bytes": 23197,
+      "sha256": "9e3fe19274712ecf82c543222d4154ba1313662f28a1abbe41fc8985a33c1af0",
+      "seconds": 1.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பெயர்ச்சொல் மரம்",
+      "file": "assets/audio/commercial-phrases/b5c1a66161d7.mp3",
+      "bytes": 26331,
+      "sha256": "f4e87c4ae626f643e5f5b7eb9573242aac86c55a94e86ca09e2a4c54253a92ca",
+      "seconds": 2.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பெரிய சிறிய",
+      "file": "assets/audio/commercial-phrases/1650fd0fc8f1.mp3",
+      "bytes": 15673,
+      "sha256": "3527f3e32755a9ec44a1b34fb9584a033bb3d4f05547e10c5f9232f204bf1f6f",
+      "seconds": 1.28,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பொற்றொடி அன்மொழித்தொகை",
+      "file": "assets/audio/commercial-phrases/6d9e7097801a.mp3",
+      "bytes": 21629,
+      "sha256": "44958b50e3db120afe058364affe1ebf999abfad923c10902afc25f81e5e5c81",
+      "seconds": 1.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "பொலநறுவை சோழர் காலத் தலைநகர்",
+      "file": "assets/audio/commercial-phrases/6254b57a37d2.mp3",
+      "bytes": 29153,
+      "sha256": "b6b877deb244f86acca8cae7ab3113ef55b7c092efe54b44fd4c60fcecf43820",
+      "seconds": 2.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "போட்டியில் வென்றவன் பரிசு பெற்றான்",
+      "file": "assets/audio/commercial-phrases/e321369ddcdd.mp3",
+      "bytes": 26018,
+      "sha256": "cf5eb38b0e1d321e4421b9c0fbaec8b4ab3b51ff396e672c8e3b33ea279cc5c7",
+      "seconds": 2.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "போய் வருகிறேன்",
+      "file": "assets/audio/commercial-phrases/21511186c0ad.mp3",
+      "bytes": 10031,
+      "sha256": "f373de6d21aaf92ecb882fdce75e125ab9e1340a9982f4d75313ca5847932727",
+      "seconds": 0.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "போற்றுவர் போற்று",
+      "file": "assets/audio/commercial-phrases/1093ad3bd9af.mp3",
+      "bytes": 16300,
+      "sha256": "6009e32ad92b8fa42427bef0844292ee362f6300b414ba7af56d4ef56acf5c05",
+      "seconds": 1.32,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மணிபல்லவம் நயினாதீவு",
+      "file": "assets/audio/commercial-phrases/84662a81f85b.mp3",
+      "bytes": 23510,
+      "sha256": "0e0d9916bf69745ea904681c633378ebc576e4c2b97445be95048903ba6ce437",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மணிமேகலை சீத்தலைச் சாத்தனார்",
+      "file": "assets/audio/commercial-phrases/377ca81e4d95.mp3",
+      "bytes": 26331,
+      "sha256": "7bab6132693b1923696f70b2dcd4a4b823dbf5b5b452246371d3a6ac623e9a46",
+      "seconds": 2.16,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மதி நிலா",
+      "file": "assets/audio/commercial-phrases/7e2db972dc8b.mp3",
+      "bytes": 10031,
+      "sha256": "2ca9fa74702386fa55714a01b737e623c09b1c4d71e7d8631cb971edda446c2b",
+      "seconds": 0.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மதிமுகம் உவமைத்தொகை",
+      "file": "assets/audio/commercial-phrases/c28dd1159cd1.mp3",
+      "bytes": 21943,
+      "sha256": "d5de24782fbe35f771bd5cd5b40dabb84fa7d96c487fed6ffde9f78ceaad9b6c",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மதிமுகம் முகமதி",
+      "file": "assets/audio/commercial-phrases/e80de03ab0e8.mp3",
+      "bytes": 19749,
+      "sha256": "678be4c4187a334223643235829f7cc2e41213b27c829a2c5e66824ee8d47f63",
+      "seconds": 1.6,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மதுரை இடப்பெயர்",
+      "file": "assets/audio/commercial-phrases/4dadd6ab0441.mp3",
+      "bytes": 18808,
+      "sha256": "8bb24b469f0425b28c7ac84d9798754da1c4833f739efa61d7e1024cbfe1d1ff",
+      "seconds": 1.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மனிதர்கள் உயர்திணையைச் சேர்ந்தவர்கள்",
+      "file": "assets/audio/commercial-phrases/7668a9ea9b55.mp3",
+      "bytes": 29153,
+      "sha256": "32879b9751dc5343b382ed61866ccf6b78a30fa4333b0ec65a760be4234b30b6",
+      "seconds": 2.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மன்னன் புலவருக்குப் பரிசு கொடுத்தான்",
+      "file": "assets/audio/commercial-phrases/5f1193a61de0.mp3",
+      "bytes": 27272,
+      "sha256": "dc9c9f7fdf80368a15893a056a9329505a2c280bff07c502ef7dd6d2ce5359af",
+      "seconds": 2.24,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மயில் இந்தியாவின் தேசியப் பறவை",
+      "file": "assets/audio/commercial-phrases/bbd0e4792f66.mp3",
+      "bytes": 27585,
+      "sha256": "943be1ca573b1f93a03f1d2d75c750810e377fb8a05d042892b6ed64c34dc4b0",
+      "seconds": 2.26,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மயில்கள் அழகாக ஆடின",
+      "file": "assets/audio/commercial-phrases/0827b37afa0c.mp3",
+      "bytes": 24137,
+      "sha256": "e6601ae49f2c7c8cc2949b77d776375968987219999f147d5e540003083cf96c",
+      "seconds": 1.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மரங்களை நட்டுச் சூழலைப் பாதுகாப்போம்",
+      "file": "assets/audio/commercial-phrases/47249a6e8cf4.mp3",
+      "bytes": 30720,
+      "sha256": "6299fd105780a1487aa4a30715768284431510529e59aa384300a9cef4a795c7",
+      "seconds": 2.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மரங்கள் நமக்கு நிழல் தருகின்றன",
+      "file": "assets/audio/commercial-phrases/09c6c848b018.mp3",
+      "bytes": 26958,
+      "sha256": "af72aeb1777df563e06d26203adb29be8ed3b4aa6246f361698e94842058d6c1",
+      "seconds": 2.2,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மரத்தின் நிழலில் அமர்ந்தோம்",
+      "file": "assets/audio/commercial-phrases/5872d27e2728.mp3",
+      "bytes": 22570,
+      "sha256": "554fa0c21c9611e12e0ee8596f9d0a388400d04394fed2aacf63622d97305591",
+      "seconds": 1.84,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மரவேர் கெடுதற்புணர்ச்சி",
+      "file": "assets/audio/commercial-phrases/f3c5f6052be4.mp3",
+      "bytes": 22883,
+      "sha256": "05d5937332ca8dfdf46fb8f905ef22ac0e7bd5adee01f5707f794b9c8a5a3e6d",
+      "seconds": 1.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மருதம் வயல்",
+      "file": "assets/audio/commercial-phrases/06cb8b0837b6.mp3",
+      "bytes": 12539,
+      "sha256": "97c597f2a383f65d6ced1654f019b2bfb2130c324928a82e835276bc7eb4805e",
+      "seconds": 1.0,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மறைமலையடிகள் தனித்தமிழ் இயக்கத்தைத் தொடங்கினார்",
+      "file": "assets/audio/commercial-phrases/4ef6629ce08a.mp3",
+      "bytes": 37303,
+      "sha256": "0d5f7d050931ea0eb17cf93a34ca32a199af6aa7413b49cc7a96236537e82a25",
+      "seconds": 3.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மலர் பூ",
+      "file": "assets/audio/commercial-phrases/290728ce0766.mp3",
+      "bytes": 7523,
+      "sha256": "3a0b6da66351985686f244629fcd9dc47eecd62b34a99c1243722c8843b420a9",
+      "seconds": 0.6,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மலர் போன்ற முகம் உவமை அணி",
+      "file": "assets/audio/commercial-phrases/f7ddf9333f97.mp3",
+      "bytes": 26645,
+      "sha256": "601722a739df258371d34cc40b2a510bd06ee2ad31a041c8cf4321ebbf3d4d13",
+      "seconds": 2.18,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மலர்க்கண் கண்மலர்",
+      "file": "assets/audio/commercial-phrases/bbf3353f4aeb.mp3",
+      "bytes": 20062,
+      "sha256": "cb68e14200540173ce9fc47f667a51a4ccfb03e5341404b4785f83339190f444",
+      "seconds": 1.62,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மலை மயில்",
+      "file": "assets/audio/commercial-phrases/7ad6525ff6fe.mp3",
+      "bytes": 15047,
+      "sha256": "369265bb0bba494b894ae72ceb96394033085edc243b0fe810cc58e4f674f0b8",
+      "seconds": 1.22,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மலையிலிருந்து அருவி வீழ்கிறது",
+      "file": "assets/audio/commercial-phrases/7b82d96dd9dd.mp3",
+      "bytes": 26958,
+      "sha256": "8fcd45d6762bb2ecd8365b7671b1dc67c782c948412848cba92e47d154e3caee",
+      "seconds": 2.22,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மலையிலிருந்து ஐந்தாம் வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/b454d1e6963f.mp3",
+      "bytes": 25705,
+      "sha256": "8bc63851186b5f44a2c0f9456b91c62b020b1db4e34e781960108b6e8c9f9c1f",
+      "seconds": 2.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மல்லிகையின் மணம் இனிமையானது",
+      "file": "assets/audio/commercial-phrases/ce7fc892954a.mp3",
+      "bytes": 25391,
+      "sha256": "2b3edd38e775438ca2c1c8841d96da459fd859e62734a3a1be53d09eeca0b140",
+      "seconds": 2.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மழை பெய்கிறது",
+      "file": "assets/audio/commercial-phrases/73d27dca74d6.mp3",
+      "bytes": 13793,
+      "sha256": "8e840acbf8241cbeec8f926dfd0d2376cfc223e773df5a44de87c9a375e17974",
+      "seconds": 1.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மழை பெய்ததால் நான் வரவில்லை",
+      "file": "assets/audio/commercial-phrases/784c9de6dedd.mp3",
+      "bytes": 24137,
+      "sha256": "307604f23a4b125fb5b179691d90e9c8eef37fa4f5cd4d4d538335275ce2f928",
+      "seconds": 1.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மழை பெய்ததால் நான் வரவில்லை கலப்புச் சொல்லியம்",
+      "file": "assets/audio/commercial-phrases/3f62f29451cd.mp3",
+      "bytes": 37930,
+      "sha256": "f9343674c4d72d7d6ec85282bc4b2a0ee13bf91bc4bd2b646f186c17fa7246a7",
+      "seconds": 3.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மழை பெய்தது அதனால் ஆற்றில் வெள்ளம் வந்தது",
+      "file": "assets/audio/commercial-phrases/42b7d4578d59.mp3",
+      "bytes": 37616,
+      "sha256": "c7c40753c74a5e014e2508366eb718c2ef990a998ba05f52bf12a58ee8d294ab",
+      "seconds": 3.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மழை பெய்தது எனவே விளையாடவில்லை",
+      "file": "assets/audio/commercial-phrases/e99a7146c276.mp3",
+      "bytes": 28526,
+      "sha256": "4b1dadfe1d81d994bfdf2d44bd21ca437f61a0766f4656fb45ccde1e509262db",
+      "seconds": 2.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மழைநாளில் வீட்டில் இருந்தோம்",
+      "file": "assets/audio/commercial-phrases/b433195da980.mp3",
+      "bytes": 22883,
+      "sha256": "d208d60753d297cd53d7e4b89e1795b51dc96530816dc3b246ee3268567722bd",
+      "seconds": 1.86,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாடுகள் மேய்ந்தன என்பது பலவின்பால்",
+      "file": "assets/audio/commercial-phrases/626d627e6480.mp3",
+      "bytes": 35109,
+      "sha256": "8c2d3df8aa7272bf7c497430156c977643ed9c3b33e65516c6962dac41d8c516",
+      "seconds": 2.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாணவன் மாணவி",
+      "file": "assets/audio/commercial-phrases/69ec0bf296da.mp3",
+      "bytes": 17554,
+      "sha256": "b609acef16bc1187efc392c25745430b3e12e5f5b1954bdd5e8d8c6121950fb1",
+      "seconds": 1.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாணவர்கள் ஆசிரியரை வணங்கினார்கள்",
+      "file": "assets/audio/commercial-phrases/64fe42560b10.mp3",
+      "bytes": 29466,
+      "sha256": "76774b7640cffd8603765c0d140480afd6262e7d4b6389ba03abe36850c0d43b",
+      "seconds": 2.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாணவர்கள் பாடம் படித்தார்கள்",
+      "file": "assets/audio/commercial-phrases/4e67bdd307bb.mp3",
+      "bytes": 25078,
+      "sha256": "a7e44ba25cb94985e62f86e2ffa9546320d2926e5a8f0a548a05a27a426f8e32",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மான்கள் வேகமாக ஓடின",
+      "file": "assets/audio/commercial-phrases/6a31cfa8ea43.mp3",
+      "bytes": 25078,
+      "sha256": "e0029d06c9588dfbcf9df99bc8f064575422febd1990d22b15a288c9c7d77a77",
+      "seconds": 2.06,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாமழை போற்றுதும்",
+      "file": "assets/audio/commercial-phrases/4c3a92e3fabb.mp3",
+      "bytes": 17868,
+      "sha256": "9715345d15b4d74b0a52884fb201ec8897ea04848744e7f051b2c1ca51177eec",
+      "seconds": 1.44,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாம்பழம் இனிக்கும்",
+      "file": "assets/audio/commercial-phrases/86531befe799.mp3",
+      "bytes": 18181,
+      "sha256": "d13a3d46a323663b7448af03a9f941e964a36297d217d7260b3b08fb6860b31f",
+      "seconds": 1.48,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மார்பு இடைத்தொடர்",
+      "file": "assets/audio/commercial-phrases/cc38424f403c.mp3",
+      "bytes": 17868,
+      "sha256": "c9ceabb3d9850a04fe5f7fa57a3eef8e6c3daf55aef73d6595500e543bdefd7b",
+      "seconds": 1.44,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாலா வந்தாள் அவள் சிரித்தாள்",
+      "file": "assets/audio/commercial-phrases/4724aeab98b1.mp3",
+      "bytes": 29466,
+      "sha256": "0f36e888f5c8fd883ef0a3445ac5644fd245f424bea16c22825f26c54eb0a0b5",
+      "seconds": 2.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மாலையில் இனிய தென்றல் வீசியது",
+      "file": "assets/audio/commercial-phrases/23705ff8d638.mp3",
+      "bytes": 28526,
+      "sha256": "802685d0f66dce093a116d723d42435f933164a71acf8dff6c4614b624f0ab7d",
+      "seconds": 2.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மீனவர் மீன் பிடிப்பார்",
+      "file": "assets/audio/commercial-phrases/d6d38d91281d.mp3",
+      "bytes": 21002,
+      "sha256": "7e4bc31767cc1cd34757725ada56b73612d58730b7ddf1908f71eab3a139c1a2",
+      "seconds": 1.7,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மீனவர்கள் கடலில் வலை வீசினார்கள்",
+      "file": "assets/audio/commercial-phrases/ea12dc953eaf.mp3",
+      "bytes": 30407,
+      "sha256": "76ebeaaee06390f9e3562ec0c832f82f0b7ba24fb1b75edb6b695fa905c94b24",
+      "seconds": 2.5,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மீன் கடலில் நீந்துகிறது",
+      "file": "assets/audio/commercial-phrases/ad99bb896e4c.mp3",
+      "bytes": 23510,
+      "sha256": "8d101f87d0caba24fa5e0efb619d59cd329e9300db66b91489a3883bc59f8463",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மீன் நீரில் நீந்தும்",
+      "file": "assets/audio/commercial-phrases/ed51a620dd73.mp3",
+      "bytes": 20376,
+      "sha256": "7e9473325f4123963ba696755615ca9438a3165d82aeaadfbfb389cc302d26e5",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முகமலர் உருவக அணி",
+      "file": "assets/audio/commercial-phrases/d04655fb5f9c.mp3",
+      "bytes": 21943,
+      "sha256": "a2491a7b939546e391cc16e36285816cdd2217985c74951e1497af71b32d8c4d",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முகில் மேகம்",
+      "file": "assets/audio/commercial-phrases/64bc950ca2ec.mp3",
+      "bytes": 11912,
+      "sha256": "7e8315d4dde994bc80074766b212275cf2cf3e29f47ba832d8408fe1da48d6bb",
+      "seconds": 0.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முடிவுரையில் கருத்தைச் சுருக்கமாகக் கூறு",
+      "file": "assets/audio/commercial-phrases/38f7e370ce09.mp3",
+      "bytes": 30720,
+      "sha256": "03e8824c4651d6a97333ed21da4e167263bcc9730023b280800e95ae16808218",
+      "seconds": 2.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முதற்கழகம் தென்மதுரை",
+      "file": "assets/audio/commercial-phrases/1bb0d8a0f48b.mp3",
+      "bytes": 20376,
+      "sha256": "def44cbf614e35be11b00aa8b3c5337f827dcd2d192f3bf00c3253457f26930b",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முதலில் முன்னுரை எழுது",
+      "file": "assets/audio/commercial-phrases/b69d209ca62d.mp3",
+      "bytes": 20062,
+      "sha256": "7550aed65651744a4015c70cece38ef49d6c3efb3509f37f215c57e6d8264a4e",
+      "seconds": 1.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முதியோரை மதித்து நடக்க வேண்டும்",
+      "file": "assets/audio/commercial-phrases/dcf3930d3636.mp3",
+      "bytes": 24137,
+      "sha256": "2fcc3b5a04790c4fbd1bd28edb73e793bf14d94a14a75abc7359eb2bb28e1a2b",
+      "seconds": 1.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மும்முடிச்சோழமண்டலம் சோழர் ஆட்சியில் இலங்கை",
+      "file": "assets/audio/commercial-phrases/4387e90ce3b1.mp3",
+      "bytes": 37616,
+      "sha256": "1eab6027e1425859d0015b2426e02ce962ffdd3d0d1d1a5037ed21552ce2bd6b",
+      "seconds": 3.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை இன்மை புகுத்தி விடும்",
+      "file": "assets/audio/commercial-phrases/7f8734cfc844.mp3",
+      "bytes": 47334,
+      "sha256": "487af7054dc136a44b9b4888424eaa6fbcd5708d9589fd87c504caa6ac66d1cc",
+      "seconds": 3.9,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "முல்லை காடு",
+      "file": "assets/audio/commercial-phrases/74ffd774d403.mp3",
+      "bytes": 11598,
+      "sha256": "08647f114510eb0e1ed2d01c03575eb07ef47464191e1565d0b44ff627fc87ce",
+      "seconds": 0.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மூக்கு நாற்றம்",
+      "file": "assets/audio/commercial-phrases/3d2c6245ecbe.mp3",
+      "bytes": 12225,
+      "sha256": "1a0188a1a3b921955b83398c88e2755c05140f8b999ae88e8f99dc7e8fb8e4f3",
+      "seconds": 0.98,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மென்மையான வளி வீசியது",
+      "file": "assets/audio/commercial-phrases/c3ac559cfc65.mp3",
+      "bytes": 21316,
+      "sha256": "268a1269551158a4417bdd0ca6b50c57ea04a1f7ae36d2ea3d0c58427b1918b6",
+      "seconds": 1.74,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மெல்லினம் ங் ஞ் ண் ந் ம் ன்",
+      "file": "assets/audio/commercial-phrases/569a0bf422a6.mp3",
+      "bytes": 26018,
+      "sha256": "c45a25a843daabbdf8f4fb1cd81f776a09d7a29c22b3b546dcd3e3c5baaf5f12",
+      "seconds": 2.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மேதி எருமை",
+      "file": "assets/audio/commercial-phrases/66b3a87f7676.mp3",
+      "bytes": 12852,
+      "sha256": "c09de5c6dfa4d0e3dd65e6783e9522fe9f0cd221949122babc078045c8752134",
+      "seconds": 1.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "மேல் கீழ்",
+      "file": "assets/audio/commercial-phrases/83adb027203a.mp3",
+      "bytes": 13793,
+      "sha256": "57ae103e462c8ee23c4dadc1f5090ad21573ae496076b631a840b79fc01857cd",
+      "seconds": 1.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "யாகாவா ராயினும் நாகாக்க காவாக்கால் சோகாப்பர் சொல்லிழுக்குப் பட்டு",
+      "file": "assets/audio/commercial-phrases/12daf3b9e76d.mp3",
+      "bytes": 57678,
+      "sha256": "7ac5b8f18feb9fbb521dd4506f5b8fbc014489f4358e930ee6fd2a771064c2a1",
+      "seconds": 4.76,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "யாதும் ஊரே யாவரும் கேளிர்",
+      "file": "assets/audio/commercial-phrases/f293b732f562.mp3",
+      "bytes": 28839,
+      "sha256": "1253aae237fc00e598daa84fd42d6132bb7f12c43a147b997ae3432e18037d6b",
+      "seconds": 2.36,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "யானைக்கும் அடி சறுக்கும்",
+      "file": "assets/audio/commercial-phrases/667443a909d7.mp3",
+      "bytes": 21943,
+      "sha256": "9449c546f5c1df6af47ade795c63bb3923b13d89c2814d57e2b048684439b07c",
+      "seconds": 1.78,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "யானைத்தந்தம் வேற்றுமைத்தொகை",
+      "file": "assets/audio/commercial-phrases/e3a755d661aa.mp3",
+      "bytes": 26018,
+      "sha256": "15870952e7b276e9c9110b972b09e9f7abf830b98d16b0687265a6a5300826f5",
+      "seconds": 2.12,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "யாழ் நூல் விபுலானந்த அடிகள்",
+      "file": "assets/audio/commercial-phrases/49701a59d488.mp3",
+      "bytes": 25078,
+      "sha256": "60eb5d0fc1474c628ad7f368dd86326f684c8508db84ea41349fd8875f32fba2",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "யாழ்ப்பாண அரசு நல்லூர்",
+      "file": "assets/audio/commercial-phrases/07f018cae1ef.mp3",
+      "bytes": 20689,
+      "sha256": "31da42ffb83b7725850522c61d71405f47a05addde8f50cdb4ff023879a0319b",
+      "seconds": 1.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "யாழ்ப்பாணம் இடப்பெயர்",
+      "file": "assets/audio/commercial-phrases/7c381dc955e5.mp3",
+      "bytes": 20062,
+      "sha256": "3f9c2c23ec0ef669d4235fe410eb8249f32490a9e187b2c040782483e5fb8ae4",
+      "seconds": 1.64,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வகுப்பு முழுவதும் சிரித்தது",
+      "file": "assets/audio/commercial-phrases/64e52179ff88.mp3",
+      "bytes": 21943,
+      "sha256": "1a3563ba0f39d73aa0dbc0028ed7b3d7cf2a24fede0f8012c03322e32de0a49d",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வயது அகவை",
+      "file": "assets/audio/commercial-phrases/16dca9bbc42e.mp3",
+      "bytes": 17241,
+      "sha256": "e3682ef619de135a2230bc750f9daa7fddf7c6164c2382af8f00b37df504ccca",
+      "seconds": 1.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வயலும் வயலைச் சார்ந்த இடமும் மருதம்",
+      "file": "assets/audio/commercial-phrases/8955aa67cfbc.mp3",
+      "bytes": 34168,
+      "sha256": "2d13421d37a8d466b32f87fdb0117df2756f255b7471bc1b94fb552c8fee460c",
+      "seconds": 2.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வருக வருக",
+      "file": "assets/audio/commercial-phrases/dd37aea316db.mp3",
+      "bytes": 12852,
+      "sha256": "240bd49c451650f47be473ffe9cbf32134bed0a7f94077720f090c3e65471c35",
+      "seconds": 1.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வல்லின மெய் சொல்லின் இறுதியில் வராது",
+      "file": "assets/audio/commercial-phrases/5579dc6fd1bb.mp3",
+      "bytes": 31033,
+      "sha256": "6d6d8f9aa3e5df58c9f60808d6ab5d081b2c7205ecec49f74e4fcfa04cf6efc1",
+      "seconds": 2.54,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வல்லினம் க் ச் ட் த் ப் ற்",
+      "file": "assets/audio/commercial-phrases/07b3520f1568.mp3",
+      "bytes": 42005,
+      "sha256": "59711c69113b5e837381013a66dbb09a1c351adeaec13b74562b53aea211df7c",
+      "seconds": 3.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வளி காற்று",
+      "file": "assets/audio/commercial-phrases/607e549ff99a.mp3",
+      "bytes": 16927,
+      "sha256": "1105e5568bcb8de8ff1625e9314f5ff78c47074a38446a15cf6e73ee6508ce06",
+      "seconds": 1.38,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வா வந்தான்",
+      "file": "assets/audio/commercial-phrases/ade7e95c2451.mp3",
+      "bytes": 11598,
+      "sha256": "e0a5b4db7999986b238b27b0a3ea6a44479e5b5c24c7bb0f51d6b7dda812a29d",
+      "seconds": 0.94,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வாசிப்பு அறிவை வளர்க்கும்",
+      "file": "assets/audio/commercial-phrases/fd93b5971b49.mp3",
+      "bytes": 25078,
+      "sha256": "6d1a00c17ec2d09396d66a44cfa2dd723321bbd708b509065f41c8ec276c8fdf",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வாடை வடக்கு",
+      "file": "assets/audio/commercial-phrases/854bf5557096.mp3",
+      "bytes": 16614,
+      "sha256": "526604333d03aa8490d40b582649e195bfa5d44ac3678e513af420d8e7126ea6",
+      "seconds": 1.34,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வானைத் தொடும் மாளிகை உயர்வுநவிற்சி அணி",
+      "file": "assets/audio/commercial-phrases/2056d60c4de6.mp3",
+      "bytes": 35109,
+      "sha256": "289e79a4723b4119b39c6c8127a39f4eb0196487e2c0d676aba18e3a655b82c6",
+      "seconds": 2.88,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வாய் சுவை",
+      "file": "assets/audio/commercial-phrases/9e19b469c557.mp3",
+      "bytes": 11912,
+      "sha256": "677f4590c35ed1b52369efcf3cd3572a7a80013036cd9c02166b7d1fddedf6cb",
+      "seconds": 0.96,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வாழ்க வாழ்க",
+      "file": "assets/audio/commercial-phrases/b272ba7e5baf.mp3",
+      "bytes": 14106,
+      "sha256": "cca5d7e74575f0c14e866985935bf59ebf2c519d125704d7d0fd4cfb5b032b1d",
+      "seconds": 1.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வாழ்க்கையில் மேடும் பள்ளமும் உண்டு",
+      "file": "assets/audio/commercial-phrases/bf88a1bd4a1a.mp3",
+      "bytes": 31033,
+      "sha256": "938e33dd2f8e7e05152a9da2678e94545b5b3ebe7664bcb4831d1d39293e9a48",
+      "seconds": 2.56,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "விகுதி ஆன்",
+      "file": "assets/audio/commercial-phrases/9fe1ac8ec350.mp3",
+      "bytes": 17241,
+      "sha256": "3b5a097669f44e9f99042bed2212d399eda346cd39580725dc2c34bf8b661129",
+      "seconds": 1.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வினைச்சொல் ஓடினான்",
+      "file": "assets/audio/commercial-phrases/b92dec125f86.mp3",
+      "bytes": 30093,
+      "sha256": "2f1714cf75da23e156f87e2a398350e3121806498c02ec39e3dcb01574fb66ed",
+      "seconds": 2.46,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வினைத்தொகை குடிநீர்",
+      "file": "assets/audio/commercial-phrases/d0bb600de9a3.mp3",
+      "bytes": 20376,
+      "sha256": "1b5ae6fda59f005465c4ed3f1dc6073d4c000a1351cf92d025a73a8b411bc072",
+      "seconds": 1.66,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "விருந்தினரை வரவேற்போம்",
+      "file": "assets/audio/commercial-phrases/539b47457ec7.mp3",
+      "bytes": 18808,
+      "sha256": "5d2eb89157a1bbeb693161ac698973680d0a6442738ed27e839b1a28e93f7a66",
+      "seconds": 1.52,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "விருந்தோம்பல் தமிழரின் பண்பு",
+      "file": "assets/audio/commercial-phrases/330ec8a8c51b.mp3",
+      "bytes": 25391,
+      "sha256": "5ad87f7c009f94a46a30832a56851df1d04e7e8e5447b9059d18f604c3e1174d",
+      "seconds": 2.08,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "விளையாட்டுகள் உடல்நலத்துக்கு உதவுகின்றன",
+      "file": "assets/audio/commercial-phrases/da89551f3d9a.mp3",
+      "bytes": 32601,
+      "sha256": "1e752e31fc4f5b33c9d4c2b92fdf84c83626dbeb013e6878a972c6e5b1c37ce4",
+      "seconds": 2.68,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "விழாவில் முரசு முழங்கியது",
+      "file": "assets/audio/commercial-phrases/d6b21d7904ac.mp3",
+      "bytes": 25078,
+      "sha256": "cfba5c874a589996dc551c9cd9733108ca6944ec8a1e904548f25afd0daab487",
+      "seconds": 2.04,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "விழாவில் விடியவிடிய கூத்து நடந்தது",
+      "file": "assets/audio/commercial-phrases/388c34274c9e.mp3",
+      "bytes": 29466,
+      "sha256": "d23685b331ce99a8609b9d63b90b991a28e67d4cf0b4e9d6e9c511160293e79f",
+      "seconds": 2.42,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வீட்டில் ஏழாம் வேற்றுமை",
+      "file": "assets/audio/commercial-phrases/fa9ebc72e2c0.mp3",
+      "bytes": 21943,
+      "sha256": "d93876552dc3655f5c8f45af3f1a0d1c9da7572438f23dd5f69f9d17a66387da",
+      "seconds": 1.8,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வீரன் வாளால் போரிட்டான்",
+      "file": "assets/audio/commercial-phrases/c52c6550cf3c.mp3",
+      "bytes": 23510,
+      "sha256": "b068f03d1d54cbb02df4cb826289fdbf9ce6744c42c9084d84fbfa2f3e7f99a2",
+      "seconds": 1.92,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வென்ற மாணவன் பாராட்டப்பட்டான்",
+      "file": "assets/audio/commercial-phrases/1602add960e9.mp3",
+      "bytes": 25705,
+      "sha256": "761969a81002b1205bc80c638ceb55c1951afb66b41fdaf80a33bb9fccb140a9",
+      "seconds": 2.1,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வெற்றி தோல்வி",
+      "file": "assets/audio/commercial-phrases/7497107dc8d9.mp3",
+      "bytes": 17868,
+      "sha256": "f0032b24a6e34ad494b8b8b6f6bf48f100d3eb509ccc30039209c9a0e446d71e",
+      "seconds": 1.44,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வேலை மளமள என்று நடந்தது",
+      "file": "assets/audio/commercial-phrases/0b53277b9d0f.mp3",
+      "bytes": 26018,
+      "sha256": "3a12fca557c1e280c61afa8d7495dedff370390fc96c30033cdb4168b4f24fd1",
+      "seconds": 2.14,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    },
+    {
+      "text": "வையகம் உலகம்",
+      "file": "assets/audio/commercial-phrases/c7341f3511d6.mp3",
+      "bytes": 17241,
+      "sha256": "12478db3373526dad44f1e306f2a05c78b0744bcc1a6b51f24b69569f5c781b2",
+      "seconds": 1.4,
+      "addedOn": "2026-11-12",
+      "take": "1 of 1"
+    }
+  ]
+}

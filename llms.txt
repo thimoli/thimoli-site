@@ -1,0 +1,21 @@
+# Thimoli
+
+> Thimoli est une application iPhone gratuite pour apprendre le tamoul, en français ou en anglais, pour les enfants comme pour les adultes qui partent de zéro. Elle mène des premiers sons et de l’alphabet tamoul jusqu’à la lecture de phrases, à travers 12 villages de progression, des thèmes du quotidien et un atelier consacré aux 1 330 Tirukkural.
+
+Thimoli fonctionne sans compte, sans publicité et sans connexion une fois installée : la progression reste sur l’appareil. Les sons des lettres, syllabes et mots sont enregistrés à l’avance avec une même voix tamoule. L’éditeur est Kandasamy Abinash Anushan (entrepreneur individuel, France) ; contact : contact.thimoli@gmail.com.
+
+## Pages principales
+
+- [Accueil](https://thimoli.com/): présentation de l’application, de la méthode et du parcours
+- [Démo web](https://thimoli.com/demo/): version de démonstration jouable dans le navigateur
+- [Assistance](https://thimoli.com/support.html): aide et contact
+
+## Informations légales
+
+- [Mentions légales](https://thimoli.com/legal-notice.html): éditeur, hébergeur, droits sur les sons, textes et illustrations
+- [Confidentialité](https://thimoli.com/privacy.html): données gardées sur l’appareil, e-mails, hébergement, droits
+- [Conditions d’utilisation](https://thimoli.com/terms.html): règles d’utilisation, propriété intellectuelle, droit applicable
+
+## English
+
+Thimoli is a free iPhone app to learn Tamil (in French or English), for children and adult beginners, from first sounds and the Tamil alphabet to reading sentences, with 12 learning villages, everyday themes and a workshop on the 1,330 Tirukkural couplets. No account, no ads, works offline; progress stays on the device. Legal pages are available in English with `?lang=en`.
