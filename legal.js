@@ -123,7 +123,7 @@ const legalCopy = {
           "Kandasamy Abinash Anushan, entrepreneur individuel (EI) sous le régime de la micro-entreprise.",
           "SIRET : 981 541 881 00026.",
           "Adresse : 18 rue Honoré de Balzac, 95140 Garges-lès-Gonesse, France.",
-          "E-mail : contact.thimoli@gmail.com — téléphone : [À COMPLÉTER].",
+          "E-mail : contact.thimoli@gmail.com.",
           "Directeur de la publication : Kandasamy Abinash Anushan."
         ]
       ],
@@ -277,7 +277,7 @@ const legalCopy = {
           "Kandasamy Abinash Anushan, sole trader (entrepreneur individuel, EI) under the French micro-enterprise scheme.",
           "SIRET: 981 541 881 00026.",
           "Address: 18 rue Honoré de Balzac, 95140 Garges-lès-Gonesse, France.",
-          "Email: contact.thimoli@gmail.com — phone: [TO BE COMPLETED].",
+          "Email: contact.thimoli@gmail.com.",
           "Publication director: Kandasamy Abinash Anushan."
         ]
       ],
@@ -327,7 +327,7 @@ if (CLOUD_BACKUP_ENABLED) for (const language of ['fr','en']) {
 
 const params=new URLSearchParams(location.search),lang=['fr','en'].includes(params.get('lang'))?params.get('lang'):'fr',copy=legalCopy[lang],fileView=((location.pathname||'').split('/').pop()||'').replace(/\.html$/,'').replace('legal-notice','notice'),requestedView=params.get('view')||fileView,view=['privacy','terms','notice'].includes(requestedView)?requestedView:'privacy';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// Publisher: Kandasamy Abinash Anushan EI, micro-entrepreneur, SIRET 981 541 881 00026 (legal review 29 Nov 2026; phone still to complete).
+// Publisher: Kandasamy Abinash Anushan EI, micro-entrepreneur, SIRET 981 541 881 00026 (legal review 29 Nov 2026; phone number to add when available).
 document.documentElement.lang=lang;document.title=`Thimoli — ${copy.titles[view]}`;
 const isPublicLegalPage=['privacy','terms','notice'].includes(fileView),backHref=isPublicLegalPage?'./':'./?page=settings',backLabel=isPublicLegalPage?'Thimoli':copy.back,publicFiles={privacy:'privacy.html',terms:'terms.html',notice:'legal-notice.html'},legalHref=(id,language)=>isPublicLegalPage?`${publicFiles[id]}?lang=${language}`:`?view=${id}&lang=${language}`;
 document.querySelector('#legal').innerHTML=`<a href="${backHref}">← ${backLabel}</a><nav aria-label="${copy.language}">${['fr','en'].map(l=>`<a href="${legalHref(view,l)}" lang="${l}" ${l===lang?'aria-current="true"':''}>${{fr:'Français',en:'English',de:'Deutsch'}[l]}</a>`).join('')}</nav><h1>${copy.titles[view]}</h1><small>${copy.date}</small><nav aria-label="${lang==='en'?'Legal pages':'Pages légales'}">${Object.entries(copy.titles).map(([id,title])=>`<a href="${legalHref(id,lang)}" ${id===view?'aria-current="page"':''}>${title}</a>`).join('')}</nav>${copy[view].map(([h,p])=>`<section><h2>${esc(h)}</h2>${Array.isArray(p)?`<ul>${p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p>${esc(p)}</p>`}</section>`).join('')}${view==='privacy'?`<section><h2>${copy.tools}</h2><button id="export">${copy.export}</button><button id="erase" class="danger">${copy.erase}</button><p id="message" role="status"></p><a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener noreferrer">${copy.cnil}</a></section>`:''}`;
