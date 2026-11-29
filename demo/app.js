@@ -927,7 +927,8 @@ function vmapLockIcon() {
 }
 function levels() {
   const nextLocked = villages.findIndex((village, index) => !isVillageUnlocked(index))
-  const guideText = nextLocked > 0 ? `Encore <strong>${Math.max(0, 10 - state.lessonProgress[nextLocked - 1])} leçons</strong> et ${villages[nextLocked].name.replace("Village ", "")} s’ouvrira à toi.` : "Explore chaque monde et découvre un nouveau thème du tamoul."
+  const lessonsLeft = nextLocked > 0 ? Math.max(0, 10 - state.lessonProgress[nextLocked - 1]) : 0, nextName = nextLocked > 0 ? villages[nextLocked].name : ""
+  const guideText = nextLocked > 0 ? fq(`Encore <strong>${lessonsLeft} ${lessonsLeft === 1 ? "leçon" : "leçons"}</strong> et le ${nextName} s’ouvrira à toi.`, `<strong>${lessonsLeft} more ${lessonsLeft === 1 ? "lesson" : "lessons"}</strong> and ${translateUiText(nextName, "en")} will open for you.`, `Noch <strong>${lessonsLeft} ${lessonsLeft === 1 ? "Lektion" : "Lektionen"}</strong>, dann öffnet sich ${translateUiText(nextName, "de")}.`) : fq("Explore chaque monde et découvre un nouveau thème du tamoul.", "Explore each world and discover a new Tamil theme.", "Entdecke jede Welt und ein neues Tamil-Thema.")
   const points = villages.map((village, index) => vmapPoint(index))
   const trailHeight = points[points.length - 1].y + 200
   const segments = points.slice(0, -1).map((point, index) => {
