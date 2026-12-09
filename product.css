@@ -218,3 +218,13 @@
 
 /* Le contenu reste visible même si JavaScript ou les animations sont bloqués. */
 .reveal { opacity: 1; transform: none; }
+
+.store-badge { display: inline-block; line-height: 0; border-radius: 12px; transition: transform .2s ease; }
+.store-badge:hover { transform: translateY(-2px); }
+.store-badge:focus-visible { outline: 3px solid var(--coral-strong); outline-offset: 4px; }
+.store-badge img { height: 56px; width: auto; display: block; }
+.store-note { margin: -14px 0 26px; color: var(--muted); font-weight: 800; font-size: 15px; }
+.launch-card .store-badge-card { grid-column: 1 / -1; justify-self: center; }
+.launch-card .store-badge-card:focus-visible { outline-color: #fff; }
+.launch-card .light-link { grid-column: 1 / -1; justify-self: center; color: #fff; }
+@media (max-width: 850px) { .store-note { text-align: center; } }
